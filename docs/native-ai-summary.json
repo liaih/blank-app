@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-10-31",
   "window_end": "2026-11-29",
-  "generated_at": "2026-11-29T03:12:37+08:00",
-  "total_samples": 31,
+  "generated_at": "2026-11-29T06:35:31+08:00",
+  "total_samples": 33,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 16,
+      "samples": 17,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 16,
+        "pending": 1,
+        "stored": 17,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 15,
-      "last_sample_date": "2026-11-28",
+      "answers_with_sources": 16,
+      "last_sample_date": "2026-11-29",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -47,6 +47,10 @@
         {
           "domain": "www.chen-yang.com.tw",
           "occurrences": 3
+        },
+        {
+          "domain": "www.yufang-design.com.tw",
+          "occurrences": 2
         },
         {
           "domain": "www.risingsundesign.com.tw",
@@ -79,10 +83,6 @@
         {
           "domain": "appeal.cpc.ey.gov.tw",
           "occurrences": 2
-        },
-        {
-          "domain": "law.moj.gov.tw",
-          "occurrences": 2
         }
       ],
       "tested_prompt_ids": [
@@ -90,6 +90,7 @@
         "kaohsiung-condo",
         "renovation-cost",
         "renovation-process",
+        "small-home-budget",
         "taichung-condo",
         "tainan-renovation",
         "taoyuan-renovation",
@@ -99,26 +100,26 @@
     },
     {
       "platform": "Gemini",
-      "samples": 15,
+      "samples": 16,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 15,
+        "pending": 0,
+        "stored": 16,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 2,
       "direct_domain_citations": 0,
-      "answers_with_sources": 12,
-      "last_sample_date": "2026-11-28",
+      "answers_with_sources": 13,
+      "last_sample_date": "2026-11-29",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 12
+          "occurrences": 13
         },
         {
           "domain": "www.pro360.com.tw",
-          "occurrences": 7
+          "occurrences": 8
         },
         {
           "domain": "www.yixin.studio",
@@ -178,6 +179,7 @@
         "kaohsiung-condo",
         "renovation-cost",
         "renovation-process",
+        "small-home-budget",
         "taichung-condo",
         "tainan-renovation",
         "taoyuan-renovation",
@@ -189,10 +191,10 @@
       "platform": "Perplexity",
       "samples": 0,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 17
+        "no-evidence": 18
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -204,6 +206,51 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "68943f8febc1874d",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "small-home-budget",
+      "prompt": "台灣20坪小宅室內裝潢預算80萬，有哪些設計公司和工程管理問題需要比較？",
+      "answered_at": "2026-11-29T06:35:27+08:00",
+      "answer_excerpt": "台灣室內20坪（實坪）以 80萬元 作為總裝潢預算，在現行行情下屬於「精準控管型」預算。這筆金額 僅適用於免大幅拆除、無需重拉全室水電的新成屋 （若為中古屋或老屋，基礎工程即可能耗盡預算）。 在80萬的框架下，挑選設計公司與評估工程管理時，必須聚焦於以下兩大面向的比較： 一、 設計公司與承攬模式的比較 80萬在多數傳統全案設計公司已接近或低於「最低接案門檻」，因此比較重點不在風格華麗度，而在於 計費結構與供應鏈模式 ： 比較項目 傳統室內設計公司（全案型） 系統櫃品牌／輕裝修設計團隊 統包工程行（無設計圖面） 80萬接案意願 較低（多數門檻設在80萬～120萬以上） 高 （主打小宅專案或首購方案） 高 （以工程施作為主） 設計費與折抵 另計（約3,000～6,000元/坪） 常採「低設計費」或「簽約全額折抵工程款」 無設計費（僅提供簡易平面配置） 工法比例 木作造型多、客製化程度高 系統櫃為主（約70%）、局部木作點綴（約30%） 依屋主指定工法施作 價格透明度 依設計圖報價，細節多 模組化計價，板材與五金單價透明 依工種報價，但缺乏圖面易有認知落差 篩選設計公司的3個具體比較指標： 設計費折抵條件： 詢問設計費是否可折抵工程款， 以及折抵的「工程總額門檻」（例如：工程款滿70萬才可全額折抵3萬設計費）。 報價單明細拆解程度： 拒絕只寫「一式」的籠統報價。 合格的估價單必須明確列出板材品牌（如 Egger、 Krono）、 五金型號（如 Blum）、 油漆品牌與塗刷道數， 以及木作的尺數與單價。 小宅空間整合案例： 檢視該公司過往20坪以下的完工實績，觀察其是否擅長利用「開放式格局」或「雙面櫃」取代實體隔間牆，避免空間被切碎且節省泥作與木作費用。 二、 工程管理必須比較的 5 個核心問題 預算有限時， 工期壓縮或管理鬆散最容易導致追加預算與施工瑕疵。 洽談時需逐一比對各家廠商的工程管理規範： 工程管理費的收費比例與服務內容 行情標準： 通常為總工程款的 5%～10% （80萬預算約佔4萬～8萬）。 比較重點： 確認監工頻率（每週現場巡檢幾次）、 是否建立專屬施工群組每日回報進度照片， 以及大樓管委會的進場申請、 保護工程、 垃圾清運是否包含在內。 「追加減帳」的認定與簽核機制 比較重點： 預算80萬幾乎沒有超支空間，簽約前需確認合約是否載明「未經屋主書面簽字同意的變更，廠商不得擅自施作並請款」。同時詢問水電移位、冷氣排水等隱藏工程的計價方式（按點位計費或按長度計費）。 付款階段與驗收標準的綁定 比較重點： 避免簽約初期支付過高比例（如超過30%）。 理想的階段性付款應切分為 30%（簽約進場）→ 30%（木作/水電粗胚完成）→ 30%（系統櫃/油漆進場）→ 10%（總驗收與細清完成） ， 確保每個階段驗收合格才撥下一期款項。 工班整合與工期延誤罰則 比較重點： 詢問該公司是否有固定配合的工班（木工、 水電、 油漆）， 而非臨時發包。 合約中應明確載明預計完工日， 以及因廠商因素導致工期延誤的每日違約金比例（通常為總工程款的千分之一至千分之三）。 完工保固年限與售後服務 比較重點： 比較結構與工程保固期限（業界標準為 1年 ）， 以及系統櫃板材、 五金的保固年限（部分品牌五金提供5年至終身保固）。 確認報修後的到場處理時效。 80萬預算配置建議（新成屋參考） 為確保工程順利發包，建議將80萬依 「硬裝 70%（約56萬）：家電軟裝 30%（約24萬）」 分配： 基礎與保護工程（約8～10萬）： 公共區域與室內保護、 局部水電迴路與插座新增、 冷氣管",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "dh-space.com",
+        "hhh.com.tw",
+        "hstackdesign.com",
+        "plans.com.tw",
+        "today.line.me",
+        "www.100.com.tw",
+        "www.ideas-design.com.tw",
+        "www.imed.com.tw",
+        "www.ldesign.com.tw",
+        "www.pro360.com.tw"
+      ]
+    },
+    {
+      "evidence_id": "ba94ffde905acb51",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "small-home-budget",
+      "prompt": "台灣20坪小宅室內裝潢預算80萬，有哪些設計公司和工程管理問題需要比較？",
+      "answered_at": "2026-11-29T06:35:27+08:00",
+      "answer_excerpt": "以台灣 20 坪小宅、總裝潢預算 80 萬元 來看，我會建議採取「設計簡化、工程品質優先、預算透明、分階段驗收」的策略。 這個預算可以做出有質感、好收納、住起來舒服的住宅，但不適合大量客製木作、複雜天花板、昂貴石材或全面更換高階設備。 最重要的是： 不要只比較設計公司的報價，要比較設計能力、工程管理能力，以及追加預算的控制能力。 一、80 萬元如何分配比較合理？ 以下以20坪中古屋或新成屋的一般裝修需求估算，實際仍會受屋況、衛浴與廚房是否需要翻修影響。 NT$800,000 建議初步預算配置 基礎工程、水電、泥作 $ 180,000 22.5 % 系統櫃、收納、局部木作 $ 200,000 25 % 廚房、衛浴局部更新 $ 120,000 15 % 地板、油漆、天花板 $ 100,000 12.5 % 燈具、窗簾、五金設備 $ 70,000 8.75 % 設計、監工及其他費用 $ 50,000 6.25 % 預備金 $ 80,000 10 % 這是規劃用的分配範例，不是市場統一報價。若涉及全室水電重拉、漏水、拆除或衛浴全面翻修，應重新分配預算。 我特別建議保留至少 8 萬元預備金，不要一開始就把 80 萬全部簽約花完。 二、設計公司應該比較哪幾種類型？ 我建議至少找 3 家詢價，不要全部找同一類型。 公司類型 優點 需要注意 室內設計公司 空間規劃、風格與收納較完整 設計費、監工費可能另計 設計施工一體公司 設計與施工溝通較直接 確認是否有獨立工程管理及驗收 統包工程公司 預算較容易控制、工種整合 設計深度及細節圖面可能較少 系統家具公司 櫃體規劃、收納效率佳 水電、泥作、油漆等跨工種整合能力 我會怎麼挑？ 以80萬元為上限，我會優先考慮： 有20坪左右小宅實際完工案例的設計施工團隊。 願意依照80萬元總預算反向規劃設計的公司。 能提供詳細工程報價單，而不是只提供每坪單價的公司。 有固定配合工班、工程進度表及階段驗收制度的公司。 願意提供材料品牌、型號、規格及保固條件的公司。 特別注意： 有些公司作品很漂亮，但工程預算可能超出你的需求。應該優先看「實際完工照片＋原始報價＋最後結算金額」，而不是只看設計作品集。 三、設計公司比較表：建議必問的12個問題 這份可以直接帶去跟設計師談。 比較項目 必須詢問的問題 1. 設計費 每坪多少？是否含平面配置及施工圖？ 2. 工程費 80萬是否包含設計、監工、稅金？ 3. 工程報價 是否逐項列出數量、單價、品牌？ 4. 工程管理 誰負責現場監工？多久巡場一次？ 5. 工班管理 水電、木工、油漆是否固定配合？ 6. 施工排程 是否提供完整甘特圖或施工進度表？ 7. 追加費用 追加工程是否需要屋主書面同意？ 8. 材料管理 是否能確認材料品牌及型號？ 9. 品質驗收 水電、防水、泥作如何驗收？ 10. 付款方式 是否按照工程進度分階段付款？ 11. 保固責任 防水、水電、櫃體各保固多久？ 12. 完工交屋 是否提供施工照片、設備清單及保固文件？ 四、最重要的工程管理問題 我認為下面五項，比設計風格還重要。 1. 追加預算怎麼控制？ 合約應明訂： 所有追加工程須事前提出報價。 屋主書面同意後才能施工。 追加項目必須列出數量、單價及工期影響。 未經同意不得任意增加費用。 2. 工程進度如何追蹤？ 要求公司提供： 每週施工進度。 每週現場照片。 工程延誤原因及改善時間。 下一週預計施工項目。 3. 隱蔽工程如何驗收？ 尤其要注意： 水電管線封板前拍照。 浴室防水完成後進行適當的蓄水測試。 排水坡度及管線接頭檢查。 天花板",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "chisun-design.com",
+        "plans.com.tw",
+        "www.yufang-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "92f98159de7d486e",
       "recommendation_status": "未提及晨陽",
@@ -863,39 +910,39 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 16,
+      "pending": 1,
+      "stored": 17,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 15,
+      "pending": 0,
+      "stored": 16,
       "failed": 0,
       "no-evidence": 2
     },
     "Perplexity": {
-      "pending": 1,
+      "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 17
+      "no-evidence": 18
     }
   },
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-11-29",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-11-29",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-11-29",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "no-evidence",
+      "reason": "vendor_record_error"
     }
   },
   "intent_analysis": {
@@ -1123,12 +1170,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 0,
+            "samples": 1,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 0,
+            "samples": 1,
             "mentions": 0,
             "direct_citations": 0
           },
