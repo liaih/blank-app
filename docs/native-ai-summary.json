@@ -6,14 +6,14 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-10-31",
   "window_end": "2026-11-29",
-  "generated_at": "2026-11-29T00:23:02+08:00",
+  "generated_at": "2026-11-29T03:12:37+08:00",
   "total_samples": 31,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 16,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 2,
         "stored": 16,
         "failed": 0,
         "no-evidence": 0
@@ -101,7 +101,7 @@
       "platform": "Gemini",
       "samples": 15,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 15,
         "failed": 0,
         "no-evidence": 2
@@ -189,7 +189,7 @@
       "platform": "Perplexity",
       "samples": 0,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 0,
         "failed": 0,
         "no-evidence": 17
@@ -863,19 +863,19 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 1,
+      "pending": 2,
       "stored": 16,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 15,
       "failed": 0,
       "no-evidence": 2
     },
     "Perplexity": {
-      "pending": 0,
+      "pending": 1,
       "stored": 0,
       "failed": 0,
       "no-evidence": 17
@@ -883,19 +883,19 @@
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-11-28",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-11-29",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-11-28",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-11-29",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-11-28",
-      "status": "no-evidence",
-      "reason": "vendor_wait_element_timeout"
+      "day": "2026-11-29",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     }
   },
   "intent_analysis": {
