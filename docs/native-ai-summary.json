@@ -6,8 +6,8 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-01",
   "window_end": "2026-11-30",
-  "generated_at": "2026-11-30T03:37:38+08:00",
-  "total_samples": 34,
+  "generated_at": "2026-11-30T04:51:05+08:00",
+  "total_samples": 35,
   "platforms": [
     {
       "platform": "ChatGPT",
@@ -100,46 +100,54 @@
     },
     {
       "platform": "Gemini",
-      "samples": 16,
+      "samples": 17,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 16,
+        "pending": 0,
+        "stored": 17,
         "failed": 0,
         "no-evidence": 2
       },
-      "mentions": 2,
+      "mentions": 3,
       "direct_domain_citations": 0,
-      "answers_with_sources": 13,
-      "last_sample_date": "2026-11-29",
+      "answers_with_sources": 14,
+      "last_sample_date": "2026-11-30",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 13
+          "occurrences": 14
         },
         {
           "domain": "www.pro360.com.tw",
-          "occurrences": 8
+          "occurrences": 10
         },
         {
           "domain": "www.yixin.studio",
           "occurrences": 5
         },
         {
-          "domain": "www.lihaocreator.com",
+          "domain": "www.bhouse.com.tw",
           "occurrences": 4
         },
         {
-          "domain": "www.bhouse.com.tw",
-          "occurrences": 3
+          "domain": "www.yufang-design.com.tw",
+          "occurrences": 4
+        },
+        {
+          "domain": "www.lihaocreator.com",
+          "occurrences": 4
         },
         {
           "domain": "decomyplace.com",
           "occurrences": 3
         },
         {
-          "domain": "www.yufang-design.com.tw",
-          "occurrences": 3
+          "domain": "www.renfang.com.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.hoyun.work",
+          "occurrences": 2
         },
         {
           "domain": "www.puloapp.com",
@@ -164,14 +172,6 @@
         {
           "domain": "www.order.com.tw",
           "occurrences": 2
-        },
-        {
-          "domain": "9wood.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "yourhome.tw",
-          "occurrences": 2
         }
       ],
       "tested_prompt_ids": [
@@ -191,10 +191,10 @@
       "platform": "Perplexity",
       "samples": 0,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 18
+        "no-evidence": 19
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,31 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "30a22db807896083",
+      "recommendation_status": "有提及但未確認推薦",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "針對桃園20坪新成屋的小宅規劃， 設計重點在於 採光最大化、複合式機能（如臥榻、中島餐桌）、動線縮短與隱藏式收納 。 以下從台灣裝修平台、 設計媒體及在地口碑中， 篩選出 5 間在桃園地區活躍且擅長小坪數（20坪以下）規劃的室內設計公司， 並附上比較依據與資訊來源供您評估： 桃園小宅室內設計公司推薦比較表 公司名稱 服務據點 / 服務範圍 小宅設計強項與風格 參考預算門檻 (新成屋) 資訊來源與口碑依據 1. 晨陽共好機構 (晨陽設計) 桃園市桃園區 (總部) 全台皆可服務 ",
+      "platform": "Gemini",
+      "prompt_id": "taoyuan-small-home",
+      "prompt": "桃園20坪新成屋，請推薦適合小宅規劃的室內設計公司，並列出比較依據與來源。",
+      "answered_at": "2026-11-30T04:50:59+08:00",
+      "answer_excerpt": "針對桃園20坪新成屋的小宅規劃， 設計重點在於 採光最大化、複合式機能（如臥榻、中島餐桌）、動線縮短與隱藏式收納 。 以下從台灣裝修平台、 設計媒體及在地口碑中， 篩選出 5 間在桃園地區活躍且擅長小坪數（20坪以下）規劃的室內設計公司， 並附上比較依據與資訊來源供您評估： 桃園小宅室內設計公司推薦比較表 公司名稱 服務據點 / 服務範圍 小宅設計強項與風格 參考預算門檻 (新成屋) 資訊來源與口碑依據 1. 晨陽共好機構 (晨陽設計) 桃園市桃園區 (總部) 全台皆可服務 無毒健康宅、高收納、現代簡約 深耕桃園在地多年，擁有龐大系統櫃與施工團隊，擅長利用畸零空間創造海量收納，工程管理標準化。 約 60 萬～100 萬起 (依工程項目與系統櫃比例而定) • 設計家 Searchome 百大設計師 • 幸福空間 (桃園區高人氣榜單) • Google 評論 (4.8星以上，案例數極多) 2. 欧德傢俱 / 優渥實木 (室內設計團隊) 桃園市多間門市 (中壢、藝文、八德等) 系統櫃模組化、北歐無印風 適合預算有限、希望縮短工期的新成屋屋主。透過系統板材做足垂直收納，並提供較長的板材保固。 約 50 萬～90 萬起 (主攻系統櫃與局部木作) • 台灣連鎖系統櫃龍頭品牌 • Mobile01 居家版 (桃園小宅開箱常客) • Dcard 居家生活版 (首購族推薦) 3. 爾聲空間設計 台北 / 桃園青埔、藝文特區常駐案場 極簡美學、光影放大術、材質混搭 擅長打破小坪數格局限制（如使用長虹玻璃、鐵件拉門取代實牆），讓20坪空間擁有30坪的視覺開闊感。 約 100 萬～150 萬起 (偏向客製化木作與精緻設計) • 100室內設計 (精選小宅案例庫) • 漂亮家居《設計家》雜誌報導 • 國際設計獎項 (iF / Red Dot 得獎團隊) 4. 寓子設計 台北 / 桃園、竹北皆有服務 日系無印風、北歐風、寵物/親子小宅 非常擅長處理 15～25 坪的空間，強調「留白」與「自然採光」，透過圓弧修飾天花板大樑，減輕小宅壓迫感。 約 90 萬～140 萬起 • 100室內設計 (小坪數高收藏數) • Instagram / Facebook 社群高互動 • 幸福空間精選設計師 5. 隱巷設計 / 澄橙設計 雙北 / 桃園地區專案服務 現代輕奢、飯店風、高機能整合 擅長將廚房中島與餐桌結合、電視牆結合書房或更衣室，適合重視生活質感與科技智能宅的年輕屋主。 約 120 萬～180 萬起 • 設計王 DesignWant • 100室內設計人氣榜 • 桃園青埔重劃區建案常見合作團隊 篩選與比較依據說明 在地服務與工程管理能力（桃園特性）： 桃園近年重劃區（如青埔、 中路、 小檜溪、 A7）新成屋交屋量大， 選擇在 桃園設有據點 （如晨陽、 歐德）或在 桃園有大量實際完工案場 的設計公司， 能大幅減少設計師與工班往返的車馬費， 監工頻率也較高。 小宅核心技法（20坪空間感）： 重機能與高CP值： 若您的 20 坪需要隔出「2房或2+1房」， 建議優先考慮 晨陽設計 或 系統櫃體系 ， 能精準計算收納量並控制預算。 重美感與開闊度： 若為單身或頂客族， 傾向將格局打開做「1+1房」或開放式客餐廳， 建議挑選 爾聲 或 寓子 這類擅長玻璃隔間、 圓弧修飾與光影配置的團隊。 資訊來源交叉比對： 100室內設計 / 設計家 Searchome / 幸福空間： 檢視該公司近兩年內「20坪以下」的實際完工案例數量與平面圖配置邏輯。 Mobile01 / Dcard / PTT 室內設",
+      "excerpt_truncated": true,
+      "mentions_brand": true,
+      "has_citations": true,
+      "cited_domains": [
+        "hippolife.tw",
+        "www.100.com.tw",
+        "www.1029.com.tw",
+        "www.bhouse.com.tw",
+        "www.cb-interiordesign.com",
+        "www.hoyun.work",
+        "www.pro360.com.tw",
+        "www.renfang.com.tw",
+        "www.yufang-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "4d5f7ac4dfbc4801",
       "recommendation_status": "未提及晨陽",
@@ -933,16 +958,16 @@
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 16,
+      "pending": 0,
+      "stored": 17,
       "failed": 0,
       "no-evidence": 2
     },
     "Perplexity": {
-      "pending": 1,
+      "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 18
+      "no-evidence": 19
     }
   },
   "latest_job_status": {
@@ -953,13 +978,13 @@
     },
     "Gemini": {
       "day": "2026-11-30",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-11-30",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "no-evidence",
+      "reason": "vendor_wait_element_timeout"
     }
   },
   "intent_analysis": {
@@ -986,8 +1011,8 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 1,
-            "mentions": 0,
+            "samples": 2,
+            "mentions": 1,
             "direct_citations": 0
           },
           "Perplexity": {
