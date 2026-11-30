@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T16:39:43+08:00",
+  "generated_at": "2026-11-30T17:32:56+08:00",
   "source": "Google Search Console Search Analytics API；僅使用原有唯讀 GSC 授權",
   "property": "https://chen-yang.com.tw/",
   "site_id": "chen-yang-site",
@@ -19,33 +19,33 @@
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
         "page_metrics": {
-          "clicks": 17.0,
-          "impressions": 375.0,
-          "ctr": 0.04533,
-          "position": 8.25
+          "clicks": 10.0,
+          "impressions": 319.0,
+          "ctr": 0.03135,
+          "position": 7.31
         },
         "devices": {
           "DESKTOP": {
-            "clicks": 11.0,
-            "impressions": 185.0,
-            "ctr": 0.05946,
-            "position": 7.66
+            "clicks": 7.0,
+            "impressions": 168.0,
+            "ctr": 0.04167,
+            "position": 7.07
           },
           "MOBILE": {
-            "clicks": 6.0,
-            "impressions": 188.0,
-            "ctr": 0.03191,
-            "position": 8.76
+            "clicks": 3.0,
+            "impressions": 150.0,
+            "ctr": 0.02,
+            "position": 7.51
           },
           "TABLET": {
             "clicks": 0.0,
-            "impressions": 2.0,
+            "impressions": 1.0,
             "ctr": 0.0,
-            "position": 14.5
+            "position": 19.0
           }
         },
         "query_rows_partial": false,
@@ -53,73 +53,96 @@
           {
             "query": "允將大聚",
             "metrics": {
-              "clicks": 12.0,
-              "impressions": 287.0,
-              "ctr": 0.04181,
-              "position": 9.64
+              "clicks": 4.0,
+              "impressions": 218.0,
+              "ctr": 0.01835,
+              "position": 8.93
             },
             "devices": {
               "DESKTOP": {
-                "clicks": 8.0,
-                "impressions": 139.0,
-                "ctr": 0.05755,
-                "position": 8.65
+                "clicks": 3.0,
+                "impressions": 114.0,
+                "ctr": 0.02632,
+                "position": 8.31
               },
               "MOBILE": {
-                "clicks": 4.0,
-                "impressions": 146.0,
-                "ctr": 0.0274,
-                "position": 10.51
+                "clicks": 1.0,
+                "impressions": 103.0,
+                "ctr": 0.00971,
+                "position": 9.52
               },
               "TABLET": {
                 "clicks": 0.0,
-                "impressions": 2.0,
+                "impressions": 1.0,
                 "ctr": 0.0,
-                "position": 14.5
+                "position": 19.0
               }
             }
           },
           {
             "query": "允將大聚格局圖",
             "metrics": {
-              "clicks": 5.0,
-              "impressions": 55.0,
-              "ctr": 0.09091,
-              "position": 1.09
+              "clicks": 4.0,
+              "impressions": 54.0,
+              "ctr": 0.07407,
+              "position": 1.07
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 3.0,
-                "impressions": 23.0,
-                "ctr": 0.13043,
-                "position": 1.13
+                "impressions": 24.0,
+                "ctr": 0.125,
+                "position": 1.08
               },
               "MOBILE": {
-                "clicks": 2.0,
-                "impressions": 32.0,
-                "ctr": 0.0625,
-                "position": 1.06
+                "clicks": 1.0,
+                "impressions": 30.0,
+                "ctr": 0.03333,
+                "position": 1.07
               }
             }
           },
           {
             "query": "允將大聚 格局圖",
             "metrics": {
+              "clicks": 2.0,
+              "impressions": 11.0,
+              "ctr": 0.18182,
+              "position": 1.0
+            },
+            "devices": {
+              "DESKTOP": {
+                "clicks": 1.0,
+                "impressions": 6.0,
+                "ctr": 0.16667,
+                "position": 1.0
+              },
+              "MOBILE": {
+                "clicks": 1.0,
+                "impressions": 5.0,
+                "ctr": 0.2,
+                "position": 1.0
+              }
+            }
+          },
+          {
+            "query": "允將大聚平面圖",
+            "metrics": {
               "clicks": 0.0,
-              "impressions": 9.0,
+              "impressions": 8.0,
               "ctr": 0.0,
               "position": 1.0
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 6.0,
+                "impressions": 7.0,
                 "ctr": 0.0,
                 "position": 1.0
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 3.0,
+                "impressions": 1.0,
                 "ctr": 0.0,
                 "position": 1.0
               }
@@ -129,40 +152,40 @@
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": {
-          "clicks": 52.0,
-          "impressions": 1732.0,
-          "ctr": 0.03002,
-          "position": 9.19
+          "clicks": 55.0,
+          "impressions": 1643.0,
+          "ctr": 0.03348,
+          "position": 9.25
         },
         "devices": {
           "DESKTOP": {
-            "clicks": 22.0,
-            "impressions": 555.0,
-            "ctr": 0.03964,
-            "position": 7.63
+            "clicks": 21.0,
+            "impressions": 524.0,
+            "ctr": 0.04008,
+            "position": 7.81
           },
           "MOBILE": {
-            "clicks": 29.0,
-            "impressions": 1168.0,
-            "ctr": 0.02483,
-            "position": 9.93
+            "clicks": 33.0,
+            "impressions": 1109.0,
+            "ctr": 0.02976,
+            "position": 9.92
           },
           "TABLET": {
             "clicks": 1.0,
-            "impressions": 9.0,
-            "ctr": 0.11111,
+            "impressions": 10.0,
+            "ctr": 0.1,
             "position": 10.0
           }
         },
         "query_rows_partial": false
       },
       "comparison": {
-        "ctr_change_percentage_points": 1.53,
-        "click_change": -35.0
+        "ctr_change_percentage_points": -0.21,
+        "click_change": -45.0
       }
     },
     {
@@ -173,31 +196,31 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
         "page_metrics": {
-          "clicks": 8.0,
-          "impressions": 1113.0,
-          "ctr": 0.00719,
-          "position": 8.35
+          "clicks": 10.0,
+          "impressions": 1160.0,
+          "ctr": 0.00862,
+          "position": 8.41
         },
         "devices": {
           "DESKTOP": {
-            "clicks": 2.0,
-            "impressions": 471.0,
-            "ctr": 0.00425,
-            "position": 7.49
+            "clicks": 3.0,
+            "impressions": 486.0,
+            "ctr": 0.00617,
+            "position": 7.52
           },
           "MOBILE": {
-            "clicks": 6.0,
-            "impressions": 636.0,
-            "ctr": 0.00943,
-            "position": 8.98
+            "clicks": 7.0,
+            "impressions": 670.0,
+            "ctr": 0.01045,
+            "position": 9.06
           },
           "TABLET": {
             "clicks": 0.0,
-            "impressions": 6.0,
+            "impressions": 4.0,
             "ctr": 0.0,
             "position": 8.5
           }
@@ -207,22 +230,22 @@
           {
             "query": "丹佛花都",
             "metrics": {
-              "clicks": 7.0,
-              "impressions": 847.0,
-              "ctr": 0.00826,
-              "position": 9.34
+              "clicks": 8.0,
+              "impressions": 901.0,
+              "ctr": 0.00888,
+              "position": 9.28
             },
             "devices": {
               "DESKTOP": {
-                "clicks": 2.0,
-                "impressions": 378.0,
-                "ctr": 0.00529,
-                "position": 8.42
+                "clicks": 3.0,
+                "impressions": 403.0,
+                "ctr": 0.00744,
+                "position": 8.29
               },
               "MOBILE": {
                 "clicks": 5.0,
-                "impressions": 466.0,
-                "ctr": 0.01073,
+                "impressions": 495.0,
+                "ctr": 0.0101,
                 "position": 10.1
               },
               "TABLET": {
@@ -237,45 +260,22 @@
             "query": "丹佛花都格局圖",
             "metrics": {
               "clicks": 1.0,
-              "impressions": 85.0,
-              "ctr": 0.01176,
-              "position": 1.0
+              "impressions": 82.0,
+              "ctr": 0.0122,
+              "position": 1.01
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 31.0,
+                "impressions": 34.0,
                 "ctr": 0.0,
                 "position": 1.0
               },
               "MOBILE": {
                 "clicks": 1.0,
-                "impressions": 54.0,
-                "ctr": 0.01852,
-                "position": 1.0
-              }
-            }
-          },
-          {
-            "query": "丹佛花都建商",
-            "metrics": {
-              "clicks": 0.0,
-              "impressions": 40.0,
-              "ctr": 0.0,
-              "position": 5.83
-            },
-            "devices": {
-              "DESKTOP": {
-                "clicks": 0.0,
-                "impressions": 16.0,
-                "ctr": 0.0,
-                "position": 3.5
-              },
-              "MOBILE": {
-                "clicks": 0.0,
-                "impressions": 24.0,
-                "ctr": 0.0,
-                "position": 7.38
+                "impressions": 48.0,
+                "ctr": 0.02083,
+                "position": 1.02
               }
             }
           },
@@ -285,49 +285,66 @@
               "clicks": 0.0,
               "impressions": 34.0,
               "ctr": 0.0,
-              "position": 6.5
+              "position": 6.26
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 9.0,
+                "impressions": 8.0,
                 "ctr": 0.0,
-                "position": 5.56
+                "position": 5.38
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 24.0,
+                "impressions": 26.0,
                 "ctr": 0.0,
-                "position": 6.79
-              },
-              "TABLET": {
-                "clicks": 0.0,
-                "impressions": 1.0,
-                "ctr": 0.0,
-                "position": 8.0
+                "position": 6.54
               }
             }
           },
           {
-            "query": "丹佛花都 格局",
+            "query": "丹佛花都建商",
             "metrics": {
               "clicks": 0.0,
-              "impressions": 14.0,
+              "impressions": 28.0,
               "ctr": 0.0,
-              "position": 5.14
+              "position": 5.25
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 7.0,
+                "impressions": 12.0,
                 "ctr": 0.0,
-                "position": 4.43
+                "position": 3.75
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 7.0,
+                "impressions": 16.0,
                 "ctr": 0.0,
-                "position": 5.86
+                "position": 6.38
+              }
+            }
+          },
+          {
+            "query": "丹佛花都社區",
+            "metrics": {
+              "clicks": 0.0,
+              "impressions": 17.0,
+              "ctr": 0.0,
+              "position": 9.06
+            },
+            "devices": {
+              "DESKTOP": {
+                "clicks": 0.0,
+                "impressions": 3.0,
+                "ctr": 0.0,
+                "position": 9.67
+              },
+              "MOBILE": {
+                "clicks": 0.0,
+                "impressions": 14.0,
+                "ctr": 0.0,
+                "position": 8.93
               }
             }
           },
@@ -360,66 +377,43 @@
               "clicks": 0.0,
               "impressions": 9.0,
               "ctr": 0.0,
-              "position": 7.0
+              "position": 7.11
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 5.0,
+                "impressions": 4.0,
                 "ctr": 0.0,
-                "position": 6.6
+                "position": 6.25
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 4.0,
+                "impressions": 5.0,
                 "ctr": 0.0,
-                "position": 7.5
+                "position": 7.8
               }
             }
           },
           {
-            "query": "丹佛花都社區",
+            "query": "丹佛花都 格局",
             "metrics": {
               "clicks": 0.0,
               "impressions": 7.0,
               "ctr": 0.0,
-              "position": 10.57
+              "position": 5.29
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 1.0,
+                "impressions": 2.0,
                 "ctr": 0.0,
-                "position": 9.0
+                "position": 5.0
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 6.0,
+                "impressions": 5.0,
                 "ctr": 0.0,
-                "position": 10.83
-              }
-            }
-          },
-          {
-            "query": "丹佛花都平面圖",
-            "metrics": {
-              "clicks": 0.0,
-              "impressions": 5.0,
-              "ctr": 0.0,
-              "position": 1.0
-            },
-            "devices": {
-              "DESKTOP": {
-                "clicks": 0.0,
-                "impressions": 4.0,
-                "ctr": 0.0,
-                "position": 1.0
-              },
-              "MOBILE": {
-                "clicks": 0.0,
-                "impressions": 1.0,
-                "ctr": 0.0,
-                "position": 1.0
+                "position": 5.4
               }
             }
           }
@@ -427,40 +421,40 @@
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": {
-          "clicks": 18.0,
-          "impressions": 1985.0,
-          "ctr": 0.00907,
-          "position": 8.54
+          "clicks": 14.0,
+          "impressions": 1666.0,
+          "ctr": 0.0084,
+          "position": 8.32
         },
         "devices": {
           "DESKTOP": {
-            "clicks": 14.0,
-            "impressions": 857.0,
-            "ctr": 0.01634,
-            "position": 7.33
+            "clicks": 10.0,
+            "impressions": 694.0,
+            "ctr": 0.01441,
+            "position": 7.06
           },
           "MOBILE": {
             "clicks": 4.0,
-            "impressions": 1121.0,
-            "ctr": 0.00357,
-            "position": 9.44
+            "impressions": 965.0,
+            "ctr": 0.00415,
+            "position": 9.21
           },
           "TABLET": {
             "clicks": 0.0,
             "impressions": 7.0,
             "ctr": 0.0,
-            "position": 11.57
+            "position": 10.57
           }
         },
         "query_rows_partial": false
       },
       "comparison": {
-        "ctr_change_percentage_points": -0.19,
-        "click_change": -10.0
+        "ctr_change_percentage_points": 0.02,
+        "click_change": -4.0
       }
     },
     {
@@ -471,33 +465,33 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
         "page_metrics": {
-          "clicks": 3.0,
-          "impressions": 387.0,
-          "ctr": 0.00775,
-          "position": 8.89
+          "clicks": 1.0,
+          "impressions": 369.0,
+          "ctr": 0.00271,
+          "position": 8.79
         },
         "devices": {
           "DESKTOP": {
-            "clicks": 1.0,
-            "impressions": 97.0,
-            "ctr": 0.01031,
-            "position": 8.05
+            "clicks": 0.0,
+            "impressions": 98.0,
+            "ctr": 0.0,
+            "position": 7.86
           },
           "MOBILE": {
-            "clicks": 2.0,
-            "impressions": 289.0,
-            "ctr": 0.00692,
-            "position": 9.16
+            "clicks": 1.0,
+            "impressions": 269.0,
+            "ctr": 0.00372,
+            "position": 9.14
           },
           "TABLET": {
             "clicks": 0.0,
-            "impressions": 1.0,
+            "impressions": 2.0,
             "ctr": 0.0,
-            "position": 10.0
+            "position": 8.5
           }
         },
         "query_rows_partial": false,
@@ -506,45 +500,57 @@
             "query": "鴻廣繪青",
             "metrics": {
               "clicks": 1.0,
-              "impressions": 214.0,
-              "ctr": 0.00467,
+              "impressions": 193.0,
+              "ctr": 0.00518,
               "position": 8.61
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 36.0,
+                "impressions": 27.0,
                 "ctr": 0.0,
-                "position": 7.31
+                "position": 7.41
               },
               "MOBILE": {
                 "clicks": 1.0,
-                "impressions": 178.0,
-                "ctr": 0.00562,
-                "position": 8.87
+                "impressions": 165.0,
+                "ctr": 0.00606,
+                "position": 8.8
+              },
+              "TABLET": {
+                "clicks": 0.0,
+                "impressions": 1.0,
+                "ctr": 0.0,
+                "position": 9.0
               }
             }
           },
           {
             "query": "鴻廣絵青",
             "metrics": {
-              "clicks": 1.0,
-              "impressions": 56.0,
-              "ctr": 0.01786,
-              "position": 8.93
+              "clicks": 0.0,
+              "impressions": 64.0,
+              "ctr": 0.0,
+              "position": 8.91
             },
             "devices": {
               "DESKTOP": {
-                "clicks": 1.0,
-                "impressions": 33.0,
-                "ctr": 0.0303,
-                "position": 8.27
+                "clicks": 0.0,
+                "impressions": 36.0,
+                "ctr": 0.0,
+                "position": 8.25
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 23.0,
+                "impressions": 27.0,
                 "ctr": 0.0,
-                "position": 9.87
+                "position": 9.81
+              },
+              "TABLET": {
+                "clicks": 0.0,
+                "impressions": 1.0,
+                "ctr": 0.0,
+                "position": 8.0
               }
             }
           },
@@ -552,22 +558,22 @@
             "query": "鴻廣絵青評價",
             "metrics": {
               "clicks": 0.0,
-              "impressions": 16.0,
+              "impressions": 15.0,
               "ctr": 0.0,
-              "position": 9.56
+              "position": 9.4
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 4.0,
+                "impressions": 5.0,
                 "ctr": 0.0,
-                "position": 9.0
+                "position": 8.6
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 12.0,
+                "impressions": 10.0,
                 "ctr": 0.0,
-                "position": 9.75
+                "position": 9.8
               }
             }
           },
@@ -575,9 +581,9 @@
             "query": "a7鴻廣繪青",
             "metrics": {
               "clicks": 0.0,
-              "impressions": 10.0,
+              "impressions": 9.0,
               "ctr": 0.0,
-              "position": 6.8
+              "position": 6.56
             },
             "devices": {
               "DESKTOP": {
@@ -588,9 +594,9 @@
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 6.0,
+                "impressions": 5.0,
                 "ctr": 0.0,
-                "position": 7.5
+                "position": 7.2
               }
             }
           },
@@ -598,9 +604,9 @@
             "query": "鴻廣絵青的評論",
             "metrics": {
               "clicks": 0.0,
-              "impressions": 7.0,
+              "impressions": 6.0,
               "ctr": 0.0,
-              "position": 10.86
+              "position": 11.0
             },
             "devices": {
               "MOBILE": {
@@ -608,12 +614,6 @@
                 "impressions": 6.0,
                 "ctr": 0.0,
                 "position": 11.0
-              },
-              "TABLET": {
-                "clicks": 0.0,
-                "impressions": 1.0,
-                "ctr": 0.0,
-                "position": 10.0
               }
             }
           }
@@ -621,27 +621,27 @@
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": {
-          "clicks": 1.0,
-          "impressions": 565.0,
-          "ctr": 0.00177,
-          "position": 10.0
+          "clicks": 3.0,
+          "impressions": 552.0,
+          "ctr": 0.00543,
+          "position": 9.91
         },
         "devices": {
           "DESKTOP": {
-            "clicks": 0.0,
-            "impressions": 166.0,
-            "ctr": 0.0,
-            "position": 8.45
+            "clicks": 1.0,
+            "impressions": 149.0,
+            "ctr": 0.00671,
+            "position": 8.36
           },
           "MOBILE": {
-            "clicks": 1.0,
-            "impressions": 397.0,
-            "ctr": 0.00252,
-            "position": 10.64
+            "clicks": 2.0,
+            "impressions": 401.0,
+            "ctr": 0.00499,
+            "position": 10.49
           },
           "TABLET": {
             "clicks": 0.0,
@@ -653,8 +653,8 @@
         "query_rows_partial": false
       },
       "comparison": {
-        "ctr_change_percentage_points": 0.6,
-        "click_change": 2.0
+        "ctr_change_percentage_points": -0.27,
+        "click_change": -2.0
       }
     },
     {
@@ -665,33 +665,27 @@
       "reason": "目前缺少足以直接要求修改的證據；可持續追蹤與測試。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
         "page_metrics": {
-          "clicks": 5.0,
-          "impressions": 310.0,
-          "ctr": 0.01613,
-          "position": 9.07
+          "clicks": 6.0,
+          "impressions": 292.0,
+          "ctr": 0.02055,
+          "position": 9.16
         },
         "devices": {
           "DESKTOP": {
             "clicks": 2.0,
-            "impressions": 130.0,
-            "ctr": 0.01538,
-            "position": 9.07
+            "impressions": 122.0,
+            "ctr": 0.01639,
+            "position": 9.3
           },
           "MOBILE": {
-            "clicks": 3.0,
-            "impressions": 178.0,
-            "ctr": 0.01685,
-            "position": 9.07
-          },
-          "TABLET": {
-            "clicks": 0.0,
-            "impressions": 2.0,
-            "ctr": 0.0,
-            "position": 9.0
+            "clicks": 4.0,
+            "impressions": 170.0,
+            "ctr": 0.02353,
+            "position": 9.06
           }
         },
         "query_rows_partial": false,
@@ -700,28 +694,22 @@
             "query": "福美富琚",
             "metrics": {
               "clicks": 4.0,
-              "impressions": 277.0,
-              "ctr": 0.01444,
-              "position": 9.18
+              "impressions": 260.0,
+              "ctr": 0.01538,
+              "position": 9.22
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 2.0,
-                "impressions": 121.0,
-                "ctr": 0.01653,
-                "position": 9.21
+                "impressions": 118.0,
+                "ctr": 0.01695,
+                "position": 9.33
               },
               "MOBILE": {
                 "clicks": 2.0,
-                "impressions": 154.0,
-                "ctr": 0.01299,
-                "position": 9.17
-              },
-              "TABLET": {
-                "clicks": 0.0,
-                "impressions": 2.0,
-                "ctr": 0.0,
-                "position": 9.0
+                "impressions": 142.0,
+                "ctr": 0.01408,
+                "position": 9.13
               }
             }
           }
@@ -729,27 +717,27 @@
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": {
           "clicks": 4.0,
-          "impressions": 402.0,
-          "ctr": 0.00995,
-          "position": 8.13
+          "impressions": 347.0,
+          "ctr": 0.01153,
+          "position": 8.27
         },
         "devices": {
           "DESKTOP": {
             "clicks": 1.0,
-            "impressions": 192.0,
-            "ctr": 0.00521,
-            "position": 8.12
+            "impressions": 173.0,
+            "ctr": 0.00578,
+            "position": 8.1
           },
           "MOBILE": {
             "clicks": 3.0,
-            "impressions": 204.0,
-            "ctr": 0.01471,
-            "position": 8.14
+            "impressions": 168.0,
+            "ctr": 0.01786,
+            "position": 8.44
           },
           "TABLET": {
             "clicks": 0.0,
@@ -761,8 +749,8 @@
         "query_rows_partial": false
       },
       "comparison": {
-        "ctr_change_percentage_points": 0.62,
-        "click_change": 1.0
+        "ctr_change_percentage_points": 0.9,
+        "click_change": 2.0
       }
     },
     {
@@ -773,33 +761,33 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
         "page_metrics": {
           "clicks": 2.0,
-          "impressions": 268.0,
-          "ctr": 0.00746,
-          "position": 8.75
+          "impressions": 258.0,
+          "ctr": 0.00775,
+          "position": 8.17
         },
         "devices": {
           "DESKTOP": {
             "clicks": 0.0,
-            "impressions": 72.0,
+            "impressions": 70.0,
             "ctr": 0.0,
-            "position": 7.51
+            "position": 7.27
           },
           "MOBILE": {
             "clicks": 2.0,
-            "impressions": 191.0,
-            "ctr": 0.01047,
-            "position": 9.2
+            "impressions": 183.0,
+            "ctr": 0.01093,
+            "position": 8.52
           },
           "TABLET": {
             "clicks": 0.0,
             "impressions": 5.0,
             "ctr": 0.0,
-            "position": 9.2
+            "position": 7.8
           }
         },
         "query_rows_partial": false,
@@ -808,28 +796,28 @@
             "query": "立軒天諾",
             "metrics": {
               "clicks": 2.0,
-              "impressions": 226.0,
-              "ctr": 0.00885,
-              "position": 8.82
+              "impressions": 183.0,
+              "ctr": 0.01093,
+              "position": 8.32
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 54.0,
+                "impressions": 41.0,
                 "ctr": 0.0,
-                "position": 7.48
+                "position": 7.88
               },
               "MOBILE": {
                 "clicks": 2.0,
-                "impressions": 167.0,
-                "ctr": 0.01198,
-                "position": 9.24
+                "impressions": 138.0,
+                "ctr": 0.01449,
+                "position": 8.44
               },
               "TABLET": {
                 "clicks": 0.0,
-                "impressions": 5.0,
+                "impressions": 4.0,
                 "ctr": 0.0,
-                "position": 9.2
+                "position": 8.5
               }
             }
           }
@@ -837,39 +825,39 @@
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": {
           "clicks": 2.0,
-          "impressions": 263.0,
-          "ctr": 0.0076,
-          "position": 8.65
+          "impressions": 308.0,
+          "ctr": 0.00649,
+          "position": 8.81
         },
         "devices": {
           "DESKTOP": {
             "clicks": 0.0,
-            "impressions": 73.0,
+            "impressions": 86.0,
             "ctr": 0.0,
-            "position": 6.51
+            "position": 6.57
           },
           "MOBILE": {
             "clicks": 2.0,
-            "impressions": 182.0,
-            "ctr": 0.01099,
-            "position": 9.41
+            "impressions": 215.0,
+            "ctr": 0.0093,
+            "position": 9.62
           },
           "TABLET": {
             "clicks": 0.0,
-            "impressions": 8.0,
+            "impressions": 7.0,
             "ctr": 0.0,
-            "position": 11.0
+            "position": 11.29
           }
         },
         "query_rows_partial": false
       },
       "comparison": {
-        "ctr_change_percentage_points": -0.01,
+        "ctr_change_percentage_points": 0.13,
         "click_change": 0.0
       }
     },
@@ -881,27 +869,27 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
         "page_metrics": {
           "clicks": 0.0,
           "impressions": 200.0,
           "ctr": 0.0,
-          "position": 9.57
+          "position": 9.42
         },
         "devices": {
           "DESKTOP": {
             "clicks": 0.0,
-            "impressions": 63.0,
+            "impressions": 56.0,
             "ctr": 0.0,
-            "position": 10.41
+            "position": 10.25
           },
           "MOBILE": {
             "clicks": 0.0,
-            "impressions": 137.0,
+            "impressions": 144.0,
             "ctr": 0.0,
-            "position": 9.19
+            "position": 9.1
           }
         },
         "query_rows_partial": false,
@@ -912,20 +900,20 @@
               "clicks": 0.0,
               "impressions": 197.0,
               "ctr": 0.0,
-              "position": 9.4
+              "position": 9.18
             },
             "devices": {
               "DESKTOP": {
                 "clicks": 0.0,
-                "impressions": 60.0,
+                "impressions": 54.0,
                 "ctr": 0.0,
-                "position": 9.87
+                "position": 9.63
               },
               "MOBILE": {
                 "clicks": 0.0,
-                "impressions": 137.0,
+                "impressions": 143.0,
                 "ctr": 0.0,
-                "position": 9.19
+                "position": 9.01
               }
             }
           }
@@ -933,94 +921,82 @@
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": {
-          "clicks": 3.0,
-          "impressions": 208.0,
-          "ctr": 0.01442,
-          "position": 10.53
+          "clicks": 2.0,
+          "impressions": 244.0,
+          "ctr": 0.0082,
+          "position": 10.3
         },
         "devices": {
           "DESKTOP": {
             "clicks": 1.0,
-            "impressions": 78.0,
-            "ctr": 0.01282,
-            "position": 11.1
+            "impressions": 83.0,
+            "ctr": 0.01205,
+            "position": 11.06
           },
           "MOBILE": {
-            "clicks": 2.0,
-            "impressions": 130.0,
-            "ctr": 0.01538,
-            "position": 10.18
+            "clicks": 1.0,
+            "impressions": 161.0,
+            "ctr": 0.00621,
+            "position": 9.91
           }
         },
         "query_rows_partial": false
       },
       "comparison": {
-        "ctr_change_percentage_points": -1.44,
-        "click_change": -3.0
+        "ctr_change_percentage_points": -0.82,
+        "click_change": -2.0
       }
     },
     {
       "id": "ai-kaohsiung-536",
       "title": "星河畔",
       "path": "news-content.php?id=536",
-      "status": "資料不足",
-      "reason": "本頁過去 28 天曝光未達 100；不可由少量曝光判斷 CTR。",
+      "status": "尚無可驗證頁面資料",
+      "reason": "GSC 本次沒有回傳這個 URL 的資料；可能是資料稀疏、Google canonical URL 或 Property 範圍不同，不代表沒有搜尋曝光。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
-        "page_metrics": {
-          "clicks": 0.0,
-          "impressions": 1.0,
-          "ctr": 0.0,
-          "position": 10.0
-        },
-        "devices": {
-          "MOBILE": {
-            "clicks": 0.0,
-            "impressions": 1.0,
-            "ctr": 0.0,
-            "position": 10.0
-          }
-        },
+        "page_metrics": null,
+        "devices": {},
         "query_rows_partial": false,
         "search_queries": []
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": {
           "clicks": 0.0,
-          "impressions": 20.0,
+          "impressions": 19.0,
           "ctr": 0.0,
-          "position": 10.65
+          "position": 9.21
         },
         "devices": {
           "DESKTOP": {
             "clicks": 0.0,
-            "impressions": 11.0,
+            "impressions": 10.0,
             "ctr": 0.0,
-            "position": 9.55
+            "position": 7.8
           },
           "MOBILE": {
             "clicks": 0.0,
             "impressions": 9.0,
             "ctr": 0.0,
-            "position": 12.0
+            "position": 10.78
           }
         },
         "query_rows_partial": false
       },
       "comparison": {
-        "ctr_change_percentage_points": 0.0,
-        "click_change": 0.0
+        "ctr_change_percentage_points": null,
+        "click_change": null
       }
     },
     {
@@ -1031,8 +1007,8 @@
       "reason": "GSC 本次沒有回傳這個 URL 的資料；可能是資料稀疏、Google canonical URL 或 Property 範圍不同，不代表沒有搜尋曝光。",
       "current": {
         "period": {
-          "from": "2026-10-23",
-          "to": "2026-11-19"
+          "from": "2026-10-30",
+          "to": "2026-11-26"
         },
         "page_metrics": null,
         "devices": {},
@@ -1041,8 +1017,8 @@
       },
       "previous": {
         "period": {
-          "from": "2026-09-25",
-          "to": "2026-10-22"
+          "from": "2026-10-02",
+          "to": "2026-10-29"
         },
         "page_metrics": null,
         "devices": {},
@@ -1056,83 +1032,85 @@
   ],
   "candidate_queries": {
     "period": {
-      "from": "2026-10-22",
-      "to": "2026-11-18"
+      "from": "2026-10-30",
+      "to": "2026-11-26"
     },
     "pages": {
-      "news-content.php?id=234": [
-        {
-          "query": "丹佛花都",
-          "metrics": {
-            "clicks": 6.0,
-            "impressions": 808.0,
-            "ctr": 0.00743,
-            "position": 9.46
-          }
-        },
-        {
-          "query": "丹佛花都格局圖",
-          "metrics": {
-            "clicks": 1.0,
-            "impressions": 92.0,
-            "ctr": 0.01087,
-            "position": 1.0
-          }
-        },
-        {
-          "query": "丹佛花都建商",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 39.0,
-            "ctr": 0.0,
-            "position": 5.97
-          }
-        },
-        {
-          "query": "丹佛花都 建商",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 33.0,
-            "ctr": 0.0,
-            "position": 6.48
-          }
-        },
-        {
-          "query": "丹佛花都 格局",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 14.0,
-            "ctr": 0.0,
-            "position": 5.14
-          }
-        }
-      ],
       "news-content.php?id=331": [
         {
           "query": "允將大聚",
           "metrics": {
-            "clicks": 12.0,
-            "impressions": 289.0,
-            "ctr": 0.04152,
-            "position": 9.53
+            "clicks": 4.0,
+            "impressions": 218.0,
+            "ctr": 0.01835,
+            "position": 8.93
           }
         },
         {
           "query": "允將大聚格局圖",
           "metrics": {
             "clicks": 4.0,
-            "impressions": 50.0,
-            "ctr": 0.08,
-            "position": 1.34
+            "impressions": 54.0,
+            "ctr": 0.07407,
+            "position": 1.07
           }
         },
         {
           "query": "允將大聚 格局圖",
           "metrics": {
+            "clicks": 2.0,
+            "impressions": 11.0,
+            "ctr": 0.18182,
+            "position": 1.0
+          }
+        },
+        {
+          "query": "允將大聚平面圖",
+          "metrics": {
             "clicks": 0.0,
-            "impressions": 9.0,
+            "impressions": 8.0,
             "ctr": 0.0,
             "position": 1.0
+          }
+        }
+      ],
+      "news-content.php?id=721": [
+        {
+          "query": "幸福時光",
+          "metrics": {
+            "clicks": 1.0,
+            "impressions": 317.0,
+            "ctr": 0.00315,
+            "position": 8.0
+          }
+        }
+      ],
+      "news-content.php?id=141": [
+        {
+          "query": "禾悅花園",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 144.0,
+            "ctr": 0.0,
+            "position": 8.13
+          }
+        },
+        {
+          "query": "禾悅花園 建商",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 22.0,
+            "ctr": 0.0,
+            "position": 8.91
+          }
+        },
+        {
+          "query": "禾悅花園建商",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 7.0,
+            "ctr": 0.0,
+            "position": 9.14
           }
         }
       ],
@@ -1141,40 +1119,9 @@
           "query": "鴻廣繪青",
           "metrics": {
             "clicks": 1.0,
-            "impressions": 217.0,
-            "ctr": 0.00461,
-            "position": 8.7
-          }
-        }
-      ],
-      "news-content.php?id=182": [
-        {
-          "query": "金城舞建商",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 23.0,
-            "ctr": 0.0,
-            "position": 3.65
-          }
-        },
-        {
-          "query": "金城舞",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 10.0,
-            "ctr": 0.0,
-            "position": 9.3
-          }
-        }
-      ],
-      "news-content.php?id=410": [
-        {
-          "query": "崇利華漾",
-          "metrics": {
-            "clicks": 1.0,
-            "impressions": 157.0,
-            "ctr": 0.00637,
-            "position": 9.37
+            "impressions": 193.0,
+            "ctr": 0.00518,
+            "position": 8.61
           }
         }
       ],
@@ -1183,9 +1130,31 @@
           "query": "立軒天諾",
           "metrics": {
             "clicks": 2.0,
-            "impressions": 233.0,
-            "ctr": 0.00858,
-            "position": 9.03
+            "impressions": 183.0,
+            "ctr": 0.01093,
+            "position": 8.32
+          }
+        }
+      ],
+      "news-content.php?id=484": [
+        {
+          "query": "忠順樂富",
+          "metrics": {
+            "clicks": 8.0,
+            "impressions": 146.0,
+            "ctr": 0.05479,
+            "position": 4.51
+          }
+        }
+      ],
+      "news-content.php?id=432": [
+        {
+          "query": "昭揚大和",
+          "metrics": {
+            "clicks": 2.0,
+            "impressions": 81.0,
+            "ctr": 0.02469,
+            "position": 8.37
           }
         }
       ],
@@ -1194,84 +1163,9 @@
           "query": "厚陞晴",
           "metrics": {
             "clicks": 0.0,
-            "impressions": 190.0,
+            "impressions": 197.0,
             "ctr": 0.0,
-            "position": 9.43
-          }
-        }
-      ],
-      "news-content.php?id=564": [
-        {
-          "query": "豪棋moma18",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 12.0,
-            "ctr": 0.0,
-            "position": 6.08
-          }
-        }
-      ],
-      "news-content.php?id=87": [
-        {
-          "query": "鴻苑",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 104.0,
-            "ctr": 0.0,
-            "position": 8.38
-          }
-        }
-      ],
-      "news-content.php?id=83": [
-        {
-          "query": "青和寬逸",
-          "metrics": {
-            "clicks": 1.0,
-            "impressions": 106.0,
-            "ctr": 0.00943,
-            "position": 9.65
-          }
-        }
-      ],
-      "news-content.php?id=365": [
-        {
-          "query": "石門湯旅",
-          "metrics": {
-            "clicks": 1.0,
-            "impressions": 31.0,
-            "ctr": 0.03226,
-            "position": 9.61
-          }
-        },
-        {
-          "query": "石門湯旅評價",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 14.0,
-            "ctr": 0.0,
-            "position": 8.79
-          }
-        }
-      ],
-      "news-content.php?id=423": [
-        {
-          "query": "碧瑤一品雋",
-          "metrics": {
-            "clicks": 1.0,
-            "impressions": 56.0,
-            "ctr": 0.01786,
-            "position": 8.75
-          }
-        }
-      ],
-      "news-content.php?id=473": [
-        {
-          "query": "浩瀚創立方格局圖",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 7.0,
-            "ctr": 0.0,
-            "position": 5.29
+            "position": 9.18
           }
         }
       ],
@@ -1280,33 +1174,87 @@
           "query": "潤隆vvs1",
           "metrics": {
             "clicks": 0.0,
-            "impressions": 9.0,
+            "impressions": 27.0,
             "ctr": 0.0,
-            "position": 13.33
+            "position": 13.11
+          }
+        }
+      ],
+      "news-content.php?id=473": [
+        {
+          "query": "浩瀚創立方格局圖",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 5.0,
+            "ctr": 0.0,
+            "position": 6.0
+          }
+        }
+      ],
+      "news-content.php?id=283": [
+        {
+          "query": "億邦青溡光",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 21.0,
+            "ctr": 0.0,
+            "position": 8.71
+          }
+        }
+      ],
+      "news-content.php?id=87": [
+        {
+          "query": "鴻苑",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 98.0,
+            "ctr": 0.0,
+            "position": 7.51
+          }
+        }
+      ],
+      "news-content.php?id=423": [
+        {
+          "query": "碧瑤一品雋",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 53.0,
+            "ctr": 0.0,
+            "position": 8.08
+          }
+        }
+      ],
+      "news-content.php?id=228": [
+        {
+          "query": "和發大境",
+          "metrics": {
+            "clicks": 1.0,
+            "impressions": 122.0,
+            "ctr": 0.0082,
+            "position": 9.08
+          }
+        }
+      ],
+      "news-content.php?id=388": [
+        {
+          "query": "聿見美璟",
+          "metrics": {
+            "clicks": 5.0,
+            "impressions": 51.0,
+            "ctr": 0.09804,
+            "position": 4.61
           }
         }
       ],
       "news-content.php?id=246": [],
-      "news-content.php?id=241": [],
-      "news-content.php?id=55": [
+      "news-content.php?id=636": [
         {
-          "query": "微笑海悅",
+          "query": "立川琚",
           "metrics": {
-            "clicks": 0.0,
-            "impressions": 95.0,
-            "ctr": 0.0,
-            "position": 9.85
-          }
-        }
-      ],
-      "news-content.php?id=397": [
-        {
-          "query": "新潤花路",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 66.0,
-            "ctr": 0.0,
-            "position": 9.97
+            "clicks": 1.0,
+            "impressions": 18.0,
+            "ctr": 0.05556,
+            "position": 11.61
           }
         }
       ],
@@ -1314,134 +1262,63 @@
         {
           "query": "鉅陞one格局圖",
           "metrics": {
-            "clicks": 3.0,
-            "impressions": 79.0,
-            "ctr": 0.03797,
-            "position": 1.11
+            "clicks": 2.0,
+            "impressions": 73.0,
+            "ctr": 0.0274,
+            "position": 1.0
           }
-        }
-      ],
-      "news-content.php?id=636": [
+        },
         {
-          "query": "立川琚",
+          "query": "鉅陞one",
           "metrics": {
             "clicks": 0.0,
             "impressions": 10.0,
             "ctr": 0.0,
-            "position": 13.7
+            "position": 18.3
           }
         }
       ],
-      "news-content.php?id=256": [
+      "news-content.php?id=491": [
         {
-          "query": "雅典大地",
+          "query": "勝旺居",
           "metrics": {
-            "clicks": 0.0,
-            "impressions": 8.0,
-            "ctr": 0.0,
-            "position": 11.62
+            "clicks": 2.0,
+            "impressions": 145.0,
+            "ctr": 0.01379,
+            "position": 8.92
           }
         }
       ],
-      "news-content.php?id=558": [
-        {
-          "query": "松綠翫",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 38.0,
-            "ctr": 0.0,
-            "position": 10.32
-          }
-        }
-      ],
-      "news-content.php?id=581": [
-        {
-          "query": "安美大望",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 26.0,
-            "ctr": 0.0,
-            "position": 16.12
-          }
-        },
-        {
-          "query": "安美大望 建商",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 9.0,
-            "ctr": 0.0,
-            "position": 11.22
-          }
-        }
-      ],
+      "news-content.php?id=241": [],
       "news-content.php?id=104": [
         {
           "query": "三松mpark",
           "metrics": {
-            "clicks": 0.0,
-            "impressions": 74.0,
-            "ctr": 0.0,
-            "position": 9.86
+            "clicks": 1.0,
+            "impressions": 90.0,
+            "ctr": 0.01111,
+            "position": 9.72
           }
         },
         {
           "query": "三松 mpark",
           "metrics": {
             "clicks": 0.0,
-            "impressions": 20.0,
+            "impressions": 32.0,
             "ctr": 0.0,
-            "position": 9.9
+            "position": 10.03
           }
         }
       ],
-      "news-content.php?id=620": [
+      "news-content.php?id=549": [],
+      "news-content.php?id=55": [
         {
-          "query": "紅布朗花園格局",
+          "query": "微笑海悅",
           "metrics": {
             "clicks": 0.0,
-            "impressions": 20.0,
+            "impressions": 86.0,
             "ctr": 0.0,
-            "position": 7.75
-          }
-        },
-        {
-          "query": "紅布朗花園格局圖",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 14.0,
-            "ctr": 0.0,
-            "position": 7.43
-          }
-        },
-        {
-          "query": "紅布朗花園",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 11.0,
-            "ctr": 0.0,
-            "position": 14.0
-          }
-        }
-      ],
-      "news-content.php?id=439": [
-        {
-          "query": "有富富玉",
-          "metrics": {
-            "clicks": 1.0,
-            "impressions": 51.0,
-            "ctr": 0.01961,
-            "position": 11.08
-          }
-        }
-      ],
-      "news-content.php?id=525": [
-        {
-          "query": "惠宇青和",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 30.0,
-            "ctr": 0.0,
-            "position": 12.07
+            "position": 9.49
           }
         }
       ],
@@ -1450,62 +1327,20 @@
           "query": "華曜大謙",
           "metrics": {
             "clicks": 0.0,
-            "impressions": 60.0,
+            "impressions": 64.0,
             "ctr": 0.0,
-            "position": 9.57
+            "position": 9.56
           }
         }
       ],
-      "news-content.php?id=43": [
+      "news-content.php?id=83": [
         {
-          "query": "麗晶花園廣場",
+          "query": "青和寬逸",
           "metrics": {
             "clicks": 1.0,
-            "impressions": 23.0,
-            "ctr": 0.04348,
-            "position": 11.48
-          }
-        }
-      ],
-      "news-content.php?id=343": [
-        {
-          "query": "悅峰we時代",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 21.0,
-            "ctr": 0.0,
-            "position": 8.48
-          }
-        }
-      ],
-      "news-content.php?id=84": [
-        {
-          "query": "昆旺青茵悦",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 10.0,
-            "ctr": 0.0,
-            "position": 8.0
-          }
-        }
-      ],
-      "news-content.php?id=164": [
-        {
-          "query": "文心愛悅",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 10.0,
-            "ctr": 0.0,
-            "position": 12.9
-          }
-        },
-        {
-          "query": "文心愛悅平面圖",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 9.0,
-            "ctr": 0.0,
-            "position": 1.0
+            "impressions": 69.0,
+            "ctr": 0.01449,
+            "position": 9.28
           }
         }
       ],
@@ -1514,58 +1349,12 @@
           "query": "昭揚天鋭",
           "metrics": {
             "clicks": 1.0,
-            "impressions": 24.0,
-            "ctr": 0.04167,
-            "position": 9.96
+            "impressions": 27.0,
+            "ctr": 0.03704,
+            "position": 10.15
           }
         }
       ],
-      "news-content.php?id=245": [],
-      "news-content.php?id=65": [
-        {
-          "query": "竹城甲子園",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 23.0,
-            "ctr": 0.0,
-            "position": 11.43
-          }
-        }
-      ],
-      "news-content.php?id=342": [
-        {
-          "query": "凱風快晴-久年快晴",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 5.0,
-            "ctr": 0.0,
-            "position": 8.4
-          }
-        }
-      ],
-      "news-content.php?id=228": [
-        {
-          "query": "和發大境",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 52.0,
-            "ctr": 0.0,
-            "position": 9.04
-          }
-        }
-      ],
-      "news-content.php?id=56": [
-        {
-          "query": "新潤捷韻a10",
-          "metrics": {
-            "clicks": 0.0,
-            "impressions": 19.0,
-            "ctr": 0.0,
-            "position": 9.79
-          }
-        }
-      ],
-      "news-content.php?id=589": [],
       "news-content.php?id=63": [
         {
           "query": "新潤捷韻a10二期",
@@ -1573,11 +1362,225 @@
             "clicks": 0.0,
             "impressions": 53.0,
             "ctr": 0.0,
-            "position": 9.55
+            "position": 9.91
           }
         }
       ],
-      "news-content.php?id=170": []
+      "news-content.php?id=581": [
+        {
+          "query": "安美大望",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 18.0,
+            "ctr": 0.0,
+            "position": 18.56
+          }
+        },
+        {
+          "query": "安美大望 建商",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 13.0,
+            "ctr": 0.0,
+            "position": 11.08
+          }
+        }
+      ],
+      "news-content.php?id=133": [
+        {
+          "query": "皇普莊園 建商",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 22.0,
+            "ctr": 0.0,
+            "position": 9.27
+          }
+        },
+        {
+          "query": "皇普莊園",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 5.0,
+            "ctr": 0.0,
+            "position": 10.0
+          }
+        }
+      ],
+      "news-content.php?id=65": [
+        {
+          "query": "竹城甲子園",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 32.0,
+            "ctr": 0.0,
+            "position": 11.66
+          }
+        }
+      ],
+      "news-content.php?id=439": [
+        {
+          "query": "有富富玉",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 31.0,
+            "ctr": 0.0,
+            "position": 10.81
+          }
+        }
+      ],
+      "news-content.php?id=84": [
+        {
+          "query": "昆旺青茵悦",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 15.0,
+            "ctr": 0.0,
+            "position": 12.13
+          }
+        }
+      ],
+      "news-content.php?id=342": [],
+      "news-content.php?id=343": [
+        {
+          "query": "悅峰we時代",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 19.0,
+            "ctr": 0.0,
+            "position": 8.53
+          }
+        }
+      ],
+      "news-content.php?id=428": [],
+      "news-content.php?id=62": [
+        {
+          "query": "宜誠玓瓅",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 61.0,
+            "ctr": 0.0,
+            "position": 9.54
+          }
+        }
+      ],
+      "news-content.php?id=424": [
+        {
+          "query": "和境初見",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 34.0,
+            "ctr": 0.0,
+            "position": 9.68
+          }
+        }
+      ],
+      "news-content.php?id=207": [
+        {
+          "query": "合展悅禾",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 52.0,
+            "ctr": 0.0,
+            "position": 9.65
+          }
+        }
+      ],
+      "news-content.php?id=589": [],
+      "news-content.php?id=164": [
+        {
+          "query": "文心愛悅",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 9.0,
+            "ctr": 0.0,
+            "position": 12.89
+          }
+        },
+        {
+          "query": "文心愛悅平面圖",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 5.0,
+            "ctr": 0.0,
+            "position": 1.0
+          }
+        }
+      ],
+      "news-content.php?id=397": [
+        {
+          "query": "新潤花路",
+          "metrics": {
+            "clicks": 1.0,
+            "impressions": 70.0,
+            "ctr": 0.01429,
+            "position": 9.91
+          }
+        }
+      ],
+      "news-content.php?id=256": [
+        {
+          "query": "雅典大地",
+          "metrics": {
+            "clicks": 1.0,
+            "impressions": 9.0,
+            "ctr": 0.11111,
+            "position": 14.11
+          }
+        }
+      ],
+      "news-content.php?id=558": [
+        {
+          "query": "松綠翫",
+          "metrics": {
+            "clicks": 1.0,
+            "impressions": 33.0,
+            "ctr": 0.0303,
+            "position": 10.06
+          }
+        }
+      ],
+      "news-content.php?id=590": [
+        {
+          "query": "春園首綻",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 190.0,
+            "ctr": 0.0,
+            "position": 8.19
+          }
+        },
+        {
+          "query": "春園 首綻",
+          "metrics": {
+            "clicks": 1.0,
+            "impressions": 22.0,
+            "ctr": 0.04545,
+            "position": 7.73
+          }
+        }
+      ],
+      "news-content.php?id=528": [
+        {
+          "query": "益翔新天地",
+          "metrics": {
+            "clicks": 1.0,
+            "impressions": 72.0,
+            "ctr": 0.01389,
+            "position": 9.93
+          }
+        }
+      ],
+      "news-content.php?id=187": [
+        {
+          "query": "遠雄文青",
+          "metrics": {
+            "clicks": 0.0,
+            "impressions": 14.0,
+            "ctr": 0.0,
+            "position": 13.71
+          }
+        }
+      ]
     },
     "status": "ok",
     "rows_may_be_partial": false
