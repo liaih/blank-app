@@ -4,24 +4,24 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-01",
-  "window_end": "2026-11-30",
-  "generated_at": "2026-11-30T20:18:29+08:00",
-  "total_samples": 35,
+  "window_start": "2026-11-02",
+  "window_end": "2026-12-01",
+  "generated_at": "2026-12-01T00:44:55+08:00",
+  "total_samples": 36,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 18,
+      "samples": 19,
       "existing_jobs": {
         "pending": 1,
-        "stored": 18,
+        "stored": 19,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 17,
-      "last_sample_date": "2026-11-30",
+      "answers_with_sources": 18,
+      "last_sample_date": "2026-12-01",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -31,6 +31,10 @@
         {
           "domain": "www.nlma.gov.tw",
           "occurrences": 6
+        },
+        {
+          "domain": "www.google.com",
+          "occurrences": 3
         },
         {
           "domain": "www.moi.gov.tw",
@@ -47,6 +51,18 @@
         {
           "domain": "www.chen-yang.com.tw",
           "occurrences": 3
+        },
+        {
+          "domain": "3fcondo.com",
+          "occurrences": 2
+        },
+        {
+          "domain": "yourhome.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.ucdesign.com.tw",
+          "occurrences": 2
         },
         {
           "domain": "www.yufang-design.com.tw",
@@ -67,22 +83,6 @@
         {
           "domain": "www.hunterdesign.com.tw",
           "occurrences": 2
-        },
-        {
-          "domain": "grdesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "ycid.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "cloudbm.nlma.gov.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "appeal.cpc.ey.gov.tw",
-          "occurrences": 2
         }
       ],
       "tested_prompt_ids": [
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 17,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 17,
         "failed": 0,
         "no-evidence": 2
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 19
+        "no-evidence": 20
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,29 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "7c138ba2feb8d905",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "a7-new-home",
+      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
+      "answered_at": "2026-12-01T00:42:28+08:00",
+      "answer_excerpt": "如果是 林口 A7 重劃區的新成屋，交屋後才開始裝潢 ，我會建議不要只比較林口市區的設計公司，也要把龜山樂善、文化一路、長庚周邊的設計團隊納入。 A7 新成屋常見的裝潢需求包括： 建商附贈設備如何保留或整合，避免重複花錢。 玄關、餐廳、客廳的收納與動線規劃。 全室天花板、燈光、窗簾、冷氣與空調管線整合。 主臥、更衣室、次臥及書房的空間利用。 系統櫃與木作比例，避免預算失控。 新成屋施工保護、驗收及保固。 我會優先比較「有林口／龜山服務經驗、有住宅作品、能提供完整工程管理」的公司，而不是單純看網路評價。 一、值得優先比較的設計公司 以下是依據在地服務範圍、官方網站、住宅作品及公開服務資訊整理的初步名單。這是值得詢價的候選名單，不代表已經實地查核施工品質。 1. 華豐室內設計 優先詢價 龜山樂善二路 官方網站有多個龜山、林口新成屋案例。 自有施工團隊，強調工程管理。 適合想做完整住宅裝潢、重視施工整合的屋主。 Google 商家資料：4.7／5，34 則評論。 官方網站： 華豐室內設計 [1] [1] 2. 藝采室內裝修設計有限公司 優先詢價 龜山區萬壽路二段575號 公開資料提及創辦人有木作、泥作背景。 適合希望比較施工細節、木作與工程整合的屋主。 商家資料：5.0／5，123 則評論。 建議索取最近兩年的新成屋完工案例及完整報價。 網站與公開收費資訊可再向業者核實；目前不把第三方介紹文章當成官方報價。 [2, 3] 3. 參寓室內設計 3fcondo 服務北北桃，規劃 A7 據點 官網公開設計費：基本風格每坪 5,000 元，重度風格每坪 6,500 元。 新成屋工程監管費：工程總價 5%。 提供丈量、平面配置、工程估價及進度管理。 適合重視報價透明度、希望事前掌握費用的屋主。 官方網站： 參寓室內設計 [4] 注意：官網聯絡頁曾公告 A7 辦公室預計 2026 年開幕，建議確認目前實際營業據點。 [4, 5] 4. 寓宇宏空間設計 Your Home 林口／A7 住宅設計 官網有林口 A7 新成屋、預售屋客變相關作品。 有多種住宅風格案例可參考。 適合希望從作品風格、空間規劃及居住需求來挑選設計師的屋主。 官方網站： Your Home 寓宇宏 [6] [6] 5. UC 設計 林口區民生路22號1樓 官網列有建築室內設計乙級及室內裝修工程管理乙級證照。 重視材質、動線及收納機能。 有 10～30 坪左右住宅作品資訊。 適合希望確認設計與工程專業證照的屋主。 官方網站： UC 設計 [7] [8] 6. 明象空間設計 M.X Space Design 桃園龜山／林口服務 官網列出新成屋、毛胚屋、預售屋及中古屋服務。 設計風格偏向簡約、留白、自然材質。 適合重視整體視覺、質感及居家氛圍的屋主。 官方網站： 明象空間設計 [9] [9] 二、公司位置與 A7 周邊分布 以下先標示有取得在地商家地址的幾間公司，方便安排實際拜訪。 A7、龜山周邊設計公司位置 重置视图 展开地图 地图数据当前不可用 🏠 華豐室內設計 ★ 4.7 · Interior designer 已关闭 🏠 藝采室內裝修設計有限公司 ★ 5 · Interior designer 已关闭 🏠 私家室內設計 ★ 5 · Interior designer 已关闭 🏠 桔舍建築空間設計-桃園室內設計裝修工程 ★ 5 · Interior designer 已关闭 🏠 歐德系統傢俱連鎖事業(長庚店) | 室內設計、居家裝潢 ★ 4.9 · Interior designer 已关闭 地圖",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "3fcondo.com",
+        "huafengs.com.tw",
+        "journeylift.com.tw",
+        "www.google.com",
+        "www.mxspacedesign.com",
+        "www.ucdesign.com.tw",
+        "yourhome.tw"
+      ]
+    },
     {
       "evidence_id": "30a22db807896083",
       "recommendation_status": "有提及但未確認推薦",
@@ -953,12 +976,12 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 18,
+      "stored": 19,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 17,
       "failed": 0,
       "no-evidence": 2
@@ -967,24 +990,24 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 19
+      "no-evidence": 20
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-11-30",
+      "day": "2026-12-01",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-11-30",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-01",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-11-30",
+      "day": "2026-12-01",
       "status": "no-evidence",
-      "reason": "vendor_wait_element_timeout"
+      "reason": "vendor_record_error"
     }
   },
   "intent_analysis": {
@@ -1094,7 +1117,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 1,
+            "samples": 2,
             "mentions": 1,
             "direct_citations": 1
           },
