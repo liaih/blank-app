@@ -2,28 +2,28 @@
   "schema_version": 1,
   "source": "Google Search Console private real SQLite (is_mock=0)",
   "site": "https://chen-yang.com.tw/",
-  "check_date": "2026-11-30",
-  "checked_at": "2026-11-30T02:44:49+08:00",
-  "gsc_expected_through": "2026-11-25",
-  "gsc_latest_day": "2026-11-26",
+  "check_date": "2026-12-01",
+  "checked_at": "2026-12-01T07:28:51+08:00",
+  "gsc_expected_through": "2026-11-26",
+  "gsc_latest_day": "2026-11-27",
   "status": "ok",
   "status_text": "已檢查真實 GSC 資料（非即時排名）",
   "periods": {
     "30": {
-      "from": "2026-10-28",
-      "to": "2026-11-26",
-      "clicks": 1048.0,
-      "impressions": 47615.0,
-      "ctr": 0.02201,
+      "from": "2026-10-29",
+      "to": "2026-11-27",
+      "clicks": 1022.0,
+      "impressions": 47116.0,
+      "ctr": 0.021691,
       "days_with_data": 30,
       "expected_days": 30
     },
     "90": {
-      "from": "2026-08-29",
-      "to": "2026-11-26",
-      "clicks": 4317.0,
-      "impressions": 164983.0,
-      "ctr": 0.026166,
+      "from": "2026-08-30",
+      "to": "2026-11-27",
+      "clicks": 4292.0,
+      "impressions": 164294.0,
+      "ctr": 0.026124,
       "days_with_data": 90,
       "expected_days": 90
     }
@@ -39,7 +39,7 @@
         "last_observed_day": null,
         "latest_daily_position": null
       },
-      "previous_30d_position": 27.12,
+      "previous_30d_position": 27.39,
       "position_improvement_30d": null
     },
     {
