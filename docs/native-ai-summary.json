@@ -6,27 +6,27 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-03",
   "window_end": "2026-12-02",
-  "generated_at": "2026-12-02T04:53:17+08:00",
-  "total_samples": 37,
+  "generated_at": "2026-12-02T07:38:56+08:00",
+  "total_samples": 39,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 19,
+      "samples": 20,
       "existing_jobs": {
         "pending": 1,
-        "stored": 19,
+        "stored": 20,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 18,
-      "last_sample_date": "2026-12-01",
+      "answers_with_sources": 19,
+      "last_sample_date": "2026-12-02",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 33
+          "occurrences": 36
         },
         {
           "domain": "www.nlma.gov.tw",
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 18,
+      "samples": 19,
       "existing_jobs": {
         "pending": 0,
-        "stored": 18,
+        "stored": 19,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 3,
       "direct_domain_citations": 0,
-      "answers_with_sources": 14,
-      "last_sample_date": "2026-12-01",
+      "answers_with_sources": 15,
+      "last_sample_date": "2026-12-02",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -119,7 +119,7 @@
         },
         {
           "domain": "www.pro360.com.tw",
-          "occurrences": 10
+          "occurrences": 11
         },
         {
           "domain": "www.yixin.studio",
@@ -142,35 +142,35 @@
           "occurrences": 3
         },
         {
+          "domain": "jun-yu-yuan.com",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.kpdesign.com.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.eho-design.com.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "sundaydesign.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "journeylift.com.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "chisun-design.com",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.openworld.tv",
+          "occurrences": 2
+        },
+        {
           "domain": "www.renfang.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.hoyun.work",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.puloapp.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.risingsundesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "blog.udn.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.nanyi-design.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "livinglife.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.order.com.tw",
           "occurrences": 2
         }
       ],
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 20
+        "no-evidence": 21
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,49 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "09b6396739169c72",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "kaohsiung-condo",
+      "prompt": "高雄首購族規劃室內裝潢，怎麼挑選設計公司？有哪幾家公司值得比較？",
+      "answered_at": "2026-12-02T07:38:42+08:00",
+      "answer_excerpt": "高雄首購族多以 新成屋（2～3房、18～30坪） 或 預售屋客變 為主，預算通常需要精準控制（高雄新成屋含基礎系統櫃與木作，行情約落在 每坪 6～12 萬元 ）。挑選設計公司時，建議先篩選「合法資格與預算透明度」，再從口碑公司中挑選 2～3 家進行比圖與報價。 一、 高雄首購族挑選設計公司的 5 大關鍵 確認合法雙證照（防蟑螂與糾紛） 務必上內政部營建署「全國建築管理資訊系統」查詢該公司是否具備「建築物室內裝修業登記證」（有登記字號，如 40E2... ）以及設計師的專業技術人員證照。合法登記的公司才能合法申請室內裝修許可（大樓管委會通常會要求），也較不會發生收款後人間蒸發的風險。 評估「系統櫃與木作」的配比能力 首購族預算有限，全室木作費用高昂且工期長。優質的首購型設計公司會擅長「重系統櫃、輕木作」（僅在天花板、弧形造型或特殊電視牆使用木作，其餘收納交給系統櫃），能有效壓低預算並縮短施工期。 報價單的透明度與拆解細節 避免只有「一式」總價的估價單。要求設計師列出 材質品牌（如五金用 Blum、板材用 Egger 或凱撒）、尺寸、單價與數量 ，並白紙黑字寫明「追加減款項的認定標準」。 看「完工實景照」而非只看 3D 渲染圖 3D 圖靠燈光與軟體都能做得極美，但完工實景照（尤其是同坪數、同建案的案例）才能看出收邊細節、油漆平整度與光線實際呈現。 監工頻率與售後保固 確認簽約後是由「同一位設計師」負責監工，還是轉交給工務人員，並詢問每週回報進度的方式（如建立 LINE 群組每日發施工照）以及完工後的保固年限（業界標準通常為 1 年結構與五金保固）。 二、 高雄值得比較的設計公司推薦（依首購常見需求分類） 高雄市場的裝修服務主要分為「專精小宅與系統櫃整合的設計公司」與「全案設計與老屋翻新見長的公司」。以下整理幾家在高雄在地口碑良好、且有豐富首購小宅案例的公司供比較： 公司名稱 據點 / 服務重點 風格與強項 適合的首購族群 EHO 邑合室內設計 高雄鼓山 / 輕裝修、系統櫃、新成屋規劃 擅長 18～25 坪小宅收納、「不斷點」系統櫃延伸、奶茶風與現代簡約風，針對新成屋有系統化的輕裝修方案。 購買兩房或小三房新成屋、重視收納機能與預算控制的年輕首購族。 森鼎設計 高雄前鎮 / 住宅空間、新成屋與老屋翻新 具備國家雙證照與實體門市，擅長無印風、侘寂風等日系淺色系「空間放大術」，合約明載不隨意追加款。 喜歡日系無印/留白感、對合約保障與實體據點有高度安全感需求者。 奇點空間設計 高雄楠梓（服務全高雄）/ 小宅規劃、系統櫃整合 熟悉北高雄（楠梓、左營）新成屋建案格局，主打務實收納、北歐與日式風格，提供免費現場丈量估價。 在楠梓、橋頭、左營購屋的科技業或上班族首購族，追求高 CP 值務實設計。 郡宇願設計 高雄 / 預售屋客變、新成屋、中古屋翻新 設計與施工由同一團隊一條龍執行，擅長北歐、現代與奶油風，對動線與生活習慣的溝通細膩（門檻約 80 萬以上）。 購買預售屋需要「客變」規劃，或購買屋齡 10～20 年中古屋的首購族。 麥田室內設計 高雄鼓山 / 現代簡約、小坪數空間規劃 專注於小坪數的動線優化與現代簡約質感，空間比例拿捏俐落。 偏好俐落現代感、希望小坪數住起來不壓迫的單身或新婚首購族。 補充建議： 若你的預算低於 60 萬元，或僅需要基本櫃體與天花板，除了上述設計公司外，也可同時比較 大型連鎖系統家具品牌 （如歐德、綠的傢俱）或高雄在地的系統櫃工廠直營品牌（如 歐印系統空間設計 ），能省下部分設計監工費，將預算全數集中於板材與五金。 三、 實際諮詢與比價",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "chisun-design.com",
+        "journeylift.com.tw",
+        "jun-yu-yuan.com",
+        "sundaydesign.tw",
+        "www.eho-design.com.tw",
+        "www.kpdesign.com.tw",
+        "www.openworld.tv",
+        "www.pro360.com.tw"
+      ]
+    },
+    {
+      "evidence_id": "6be742e4937d6589",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "kaohsiung-condo",
+      "prompt": "高雄首購族規劃室內裝潢，怎麼挑選設計公司？有哪幾家公司值得比較？",
+      "answered_at": "2026-12-02T07:36:41+08:00",
+      "answer_excerpt": "高雄首購族挑選室內設計公司，我會建議不要一開始就比「誰的作品最漂亮」，而是先確認 誰能在你的預算內，把房子做好看、住得舒服，而且不容易追加預算。 第一次買房通常還要同時負擔房貸、家具、家電與裝潢費用，所以設計公司的選擇，應該特別重視預算控管、工程透明度及售後保固。 我建議把挑選過程分成三件事： 先確認自己的裝潢預算與需求。 找 3～5 家高雄設計公司比較。 用相同的需求請對方報價，從設計、工程、付款及保固條件評估。 一、首購族挑選設計公司，最重要的 6 個條件 評估項目 應該確認的事情 預算控制 是否能依照總預算規劃，而不是一直追加 設計能力 是否有與自己坪數、格局相近的完工案例 工程透明 是否提供詳細報價單、材料品牌及施工項目 施工管理 是否有固定工班、工程負責人及施工進度表 合約保障 是否明訂付款節點、工期、變更及違約責任 售後服務 是否提供保固、驗收及後續維修服務 特別提醒： 不要只看 3D 設計圖，一定要看實際完工照片，最好能參觀完工住宅。 另外，設計費、工程費、監工費是否分開計算，也要事先問清楚。 二、高雄值得列入比較的設計公司 我整理了高雄幾家可以先詢問的業者，包含在地設計工作室、住宅設計團隊及連鎖系統家具品牌。 這份名單不是單純依照網路評分排名，而是提供不同類型的選擇，讓首購族可以比較服務方式。 1. EWA藝瓦空間設計 可列入全案設計比較 4.9 (160) 地點：三民區博愛一路 公開資料：20年以上經驗，提供住宅與商業空間設計。 可比較重點：完整設計、施工團隊及工程管理。 適合拿來比較：希望設計與工程整合處理的屋主。 官方網站 [1] 公司公開資料列有室內裝修業登記資訊。 [1] 2. 貓爵 - 室內設計｜左營高鐵館 4.9 (528) 地點：左營區文府路 Google 商家資料：4.9 分，528 則評論。 可比較重點：實際溝通、住宅案例、施工報價及保固。 適合拿來比較：左營、楠梓一帶的新成屋屋主。 3. 澤物室內設計 5 (189) 地點：新興區金田路 Google 商家資料：5.0 分，189 則評論。 可比較重點：設計風格、空間規劃、收納及工程細節。 建議面談時詢問新成屋與首購小坪數的完工案例。 4. 員規室內設計 5 (99) 地點：鼓山區中華一路 Google 商家資料：5.0 分，99 則評論。 可比較重點：設計師溝通、住宅風格及工程執行。 建議確認是否有與你家坪數相近的案例。 5. 三商美福室內設計系統家具 高雄博愛門市 4.9 (495) 地點：左營區博愛三路 Google 商家資料：4.9 分，495 則評論。 可比較重點：系統家具、收納櫃、廚房及整體空間配置。 適合拿來比較：重視收納機能、希望有品牌服務流程的屋主。 6. 三屏設計 SPDesign 值得詢問預算方案 地點：楠梓區高雄大學路 公開平台資料：新成屋裝潢每坪約 4 萬元起、設計費每坪約 3,500 元起。 公開服務項目包括自營工班、分階段付款及一年保固。 適合拿來比較：預算有限、希望設計與施工一起處理的首購族。 設計作品及業主評價 [2] [2, 3] 補充： 上述 Google 商家分數是搜尋時的資料快照，不代表施工品質保證；平台所列的起價也不是你的房屋最終報價。每家公司都應該再確認實際承接範圍、工程團隊與近期完工案例。 三、首購族裝潢預算怎麼抓？ 依照高雄設計市場公開資訊，可以先用以下數字當作初步規劃參考。實際費用仍會受屋況、坪數、材料與工程範圍影響。 [4, 5, 2] 裝潢類型 初步預算參考 新成屋基本裝修 約 4～6 萬／坪 新成屋中高",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "ewa.com.tw",
+        "www.100.com.tw",
+        "www.gomag.com.tw"
+      ]
+    },
     {
       "evidence_id": "ae6627f84ff91a9c",
       "recommendation_status": "未提及晨陽",
@@ -991,13 +1034,13 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 19,
+      "stored": 20,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 18,
+      "stored": 19,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1005,22 +1048,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 20
+      "no-evidence": 21
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-01",
+      "day": "2026-12-02",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-01",
+      "day": "2026-12-02",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-01",
+      "day": "2026-12-02",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1220,12 +1263,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
