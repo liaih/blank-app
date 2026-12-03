@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-04",
   "window_end": "2026-12-03",
-  "generated_at": "2026-12-03T12:48:51+08:00",
-  "total_samples": 39,
+  "generated_at": "2026-12-03T21:48:17+08:00",
+  "total_samples": 41,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 20,
+      "samples": 21,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 20,
+        "pending": 1,
+        "stored": 21,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 19,
-      "last_sample_date": "2026-12-02",
+      "answers_with_sources": 20,
+      "last_sample_date": "2026-12-03",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -31,6 +31,18 @@
         {
           "domain": "www.nlma.gov.tw",
           "occurrences": 6
+        },
+        {
+          "domain": "woyu.medalink.ai",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.yufang-design.com.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "buyhouse.tw",
+          "occurrences": 3
         },
         {
           "domain": "www.google.com",
@@ -53,6 +65,10 @@
           "occurrences": 3
         },
         {
+          "domain": "www.money101.com.tw",
+          "occurrences": 2
+        },
+        {
           "domain": "3fcondo.com",
           "occurrences": 2
         },
@@ -65,23 +81,7 @@
           "occurrences": 2
         },
         {
-          "domain": "www.yufang-design.com.tw",
-          "occurrences": 2
-        },
-        {
           "domain": "www.risingsundesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.tangge2012.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.keidesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.hunterdesign.com.tw",
           "occurrences": 2
         }
       ],
@@ -100,26 +100,26 @@
     },
     {
       "platform": "Gemini",
-      "samples": 19,
+      "samples": 20,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 19,
+        "pending": 0,
+        "stored": 20,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 3,
       "direct_domain_citations": 0,
-      "answers_with_sources": 15,
-      "last_sample_date": "2026-12-02",
+      "answers_with_sources": 16,
+      "last_sample_date": "2026-12-03",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 14
+          "occurrences": 15
         },
         {
           "domain": "www.pro360.com.tw",
-          "occurrences": 11
+          "occurrences": 12
         },
         {
           "domain": "www.yixin.studio",
@@ -138,8 +138,24 @@
           "occurrences": 4
         },
         {
+          "domain": "chisun-design.com",
+          "occurrences": 3
+        },
+        {
           "domain": "decomyplace.com",
           "occurrences": 3
+        },
+        {
+          "domain": "www.inspacelab.com",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.youtube.com",
+          "occurrences": 2
+        },
+        {
+          "domain": "house.udn.com",
+          "occurrences": 2
         },
         {
           "domain": "jun-yu-yuan.com",
@@ -155,22 +171,6 @@
         },
         {
           "domain": "sundaydesign.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "journeylift.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "chisun-design.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.openworld.tv",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.renfang.com.tw",
           "occurrences": 2
         }
       ],
@@ -206,6 +206,58 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "c21b209584e0804d",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "renovation-cost",
+      "prompt": "2026年台灣住宅老屋翻新每坪預算如何評估？請引用施工實例或業者公開資料。",
+      "answered_at": "2026-12-03T21:48:13+08:00",
+      "answer_excerpt": "2026年台灣住宅老屋翻新（屋齡20年以上）的每坪主流工程預算，依屋況與施工深度普遍落在 每坪 10 萬至 18 萬元 之間（以室內實際施工坪數計算，通常不含可移動家具與家電）。由於缺工與營建廢棄物清運成本攀升，相較前幾年行情已墊高約兩成；若涉及40年以上高齡老屋、結構補強或雙北高單價施工，每坪預算則需抓到 15 萬至 25 萬元 。 一、 依屋齡與翻新程度的每坪預算分級 綜合2026年設計業者（如享築設計、居間設計、派室內設計等）與接案平台（PRO360達人網）公開報價統計，每坪工程單價評估基準如下： 評估維度 / 屋齡區間 每坪工程行情（實坪計） 涵蓋施工重點與屋況特徵 局部輕整理 （不動格局與主幹管） 3 萬 ～ 5 萬元／坪 表面美化為主，包含全室油漆粉刷、鋪設超耐磨/SPC地板、更換燈具與局部系統櫃。 20 ～ 30 年中古屋 （中度至標準全翻） 10 萬 ～ 16 萬元／坪 管線達汰換年限，需全室水電電線重拉、給排水管更新、廚衛防水重做，搭配木作天花板與系統收納。 30 ～ 40 年老屋 （完整全室翻新） 12 萬 ～ 20 萬元／坪 需全室拆除見底、更換老化鋁門窗、處理壁癌與漏水、調整生活動線與格局，並重做全室泥作與廚衛設備。 40 年以上高齡老屋 （重度翻修／透天） 15 萬 ～ 25 萬元／坪 基礎工程比例極高，常伴隨樓板或樑柱結構補強、外牆防水拉皮、化糞池或頂樓防水重整，以及高規格隔音氣密窗。 坪數計價基準提醒： 業者公開資料（如 ISID 居間設計）特別指出，報價前須確認是以「權狀坪數」還是「主建物＋陽台（實際施工坪數）」計算。同一筆530萬元預算，若以權狀40坪計為13.3萬/坪，改以室內30坪計則高達17.7萬/坪，單價落差可達30%以上。 二、 預算配置比例與主要工項單價行情 老屋翻新的核心原則是「基礎工程優先於表面裝飾」。依2026年業界常見配置邏輯，預算分配與各工項公開行情如下： 基礎工程（占總預算 50% ～ 60%） ： 拆除與清運： 牆體拆除約 1,200～8,000 元/坪、磁磚拆除約 1,000～1,400 元/坪；受環保清運規範影響，廢棄物清運每車約 1 萬～2.8 萬元。 水電管線更新： 全室電線重拉、配電箱加大及冷熱水管更換，一般行情約 9,000～1.2 萬元/坪 ，若涉及全室智慧家庭或複雜迴路規劃可達 2 萬元/坪 。 泥作與防水工程： 泥作打底約 3,000～6,500 元/坪、貼磁磚約 2,500～4,500 元/坪；浴室與陽台防水重做約 600～1.5 萬元/坪（視施作道數與範圍而定）。 裝修與設備工程（占總預算 25% ～ 40%） ： 木作與系統櫃： 佔裝修工程最大宗，木作天花板約 4,200～7,000 元/坪（依平釘或造型而異），近年業界普遍採「半系統櫃、半木作」混合施工以控制預算。 地板與油漆： SPC石塑地板約 2,000～6,000 元/坪、木地板約 5,000～1.8 萬元/坪；乳膠漆塗刷約 500～1,500 元/坪（若老屋牆面需全室批土整平研磨，費用會再往上墊高）。 廚房與衛浴： 單間衛浴全室翻新（含防水、貼磚與基本設備）約 15 萬～20 萬元/間 ；系統廚具依面板與五金等級約 10 萬～40 萬元/組 。 設計與監工管理費（另計或占 5% ～ 15%） ： 2026年設計費行情多落在 4,500～1.2 萬元/坪 （部分設計公司針對小坪數設有最低設計費基數，如以24坪起算約20萬以上）；工程管理／監工費則為 總工程款的 5%～15% 。 追加預備金（建議額外預留 1",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "chisun-design.com",
+        "ciaocasa.com.tw",
+        "enjoylayout.com.tw",
+        "house.udn.com",
+        "news.pchome.com.tw",
+        "piinterior.net",
+        "wowhouse1115.com",
+        "www.100.com.tw",
+        "www.dinji.com.tw",
+        "www.dotbrand.design",
+        "www.inspacelab.com",
+        "www.pro360.com.tw",
+        "www.uwood.com.tw",
+        "www.youtube.com"
+      ]
+    },
+    {
+      "evidence_id": "cccd447a137bcb8c",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "renovation-cost",
+      "prompt": "2026年台灣住宅老屋翻新每坪預算如何評估？請引用施工實例或業者公開資料。",
+      "answered_at": "2026-12-03T21:48:12+08:00",
+      "answer_excerpt": "2026 年台灣住宅老屋翻新：每坪預算與估價方法 2026 年台灣老屋翻新， 不能單純用每坪裝潢行情估算，真正決定總價的是水電管線、防水、泥作及拆除後的隱藏問題。 如果是屋齡 30～40 年的中古公寓，打算做全室翻新，我建議初期先以： 基本翻修：每坪 8～10 萬元 標準全室翻新：每坪 10～15 萬元 完整深度翻新：每坪 15～20 萬元以上 作為資金規劃基準。雙北地區、無電梯老公寓、管線嚴重老化或需要更換窗戶的案件，應採較高的預算區間。 以下整理 2026 年業者公開資料、工程單價及實際預算換算，並說明如何判斷報價是否合理。 一、2026 年老屋翻新每坪行情 單位：新台幣，初步工程預算參考 翻新程度 每坪預算 工程範圍 輕度翻修 5～8 萬 油漆、地板、局部水電 中度翻修 8～12 萬 局部換管線、廚衛更新、泥作 標準全室翻新 10～15 萬 全室水電、防水、地坪、油漆、基本裝修 深度翻新 15～20 萬以上 全面拆除、管線重拉、廚衛重做、窗戶及較高規格裝修 這些區間是不同業者資料綜合後的規劃參考，不是統一市場定價。尤其要注意，有些業者的每坪報價只計工程費，有些則包含設計、管理或設備，不能直接比較。 公開資料的交叉參考： 1. 沃宇建築 2026 年公開的老屋翻新價格指南，依屋齡區分： 20～30 年：約 7～15 萬元／坪 30～40 年：約 10～18 萬元／坪 40 年以上：約 12～20 萬元／坪。 [1, 2] 2. 御坊室內設計公開收費資料：舊屋翻新工程費約 10～15 萬元／坪，另收總工程款 12～15% 的工程整合管理費；冷氣、家電及家具不包含在內。 [3] 3. 裡外室內裝修（2026 年 4 月 29 日公開資料）：台中老屋翻新約 10～15 萬元／坪，30 年以上住宅若有管線、防水及結構問題，可能超過此區間。 [4] 這些資料顯示，若是 30 年以上的住宅，拿每坪 5～6 萬元當作完整翻新的預算，通常過於樂觀。 二、老屋翻新的錢，究竟花在哪些工程？ 這是評估預算最重要的部分。建議把工程分成六大類，而不是只看設計公司提供的總價。 1. 各工程項目公開單價 以下參考御坊室內設計整理的 PRO360 2025 年公開行情，以及 2026 年 BUYHOUSE 工程價格資料。 工程項目 參考單價 拆除工程 3,000～8,000 元／坪 水電管線更新 9,000～17,000 元／坪 泥作工程 4,000～12,000 元／坪 防水工程 3,000～6,000 元／坪 天花板木作 3,200～5,600 元／坪 系統收納櫃 5,000～12,000 元／尺 油漆工程 300～1,500 元／坪 資料來源： [3, 5] 注意：上述是不同計價單位的參考單價，並不是可以直接全部相加的完整工程報價。例如水電、泥作、防水可能依實際施作範圍、迴路、施工面積或工項計價。 2. 預算配置比例 以標準全室翻新為例，可以先用以下比例編列預算： 老屋翻新預算配置示意 以總工程預算 100% 為基準，屬規劃比例而非固定市場統計。 展開圖表 預算比例 拆除、水電、泥作、防水 45% 廚房、衛浴、設備 20% 木作、系統櫃 15% 地板、油漆、燈具 15% 清潔及其他 5% 我會建議優先確保以下項目： 水電：確認電線、配電箱、給水管及排水管的更新範圍。 防水：浴室、廚房、陽台及窗框周圍。 泥作：地坪高低差、壁面修補、排水坡度。 廚衛：設備等級及施工範圍要先確定。 木作：最後再決定造型天花板及裝飾性收納。 老屋翻修最不值得省的，是封板後就看不到的工程。 三",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "buyhouse.tw",
+        "interior.insideout.com.tw",
+        "woyu.medalink.ai",
+        "www.annangolife.com",
+        "www.money101.com.tw",
+        "www.yufang-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "09b6396739169c72",
       "recommendation_status": "未提及晨陽",
@@ -1033,14 +1085,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 20,
+      "pending": 1,
+      "stored": 21,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 19,
+      "pending": 0,
+      "stored": 20,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1054,13 +1106,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-03",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-03",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-03",
@@ -1350,12 +1402,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
