@@ -6,27 +6,27 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-05",
   "window_end": "2026-12-04",
-  "generated_at": "2026-12-04T02:46:20+08:00",
-  "total_samples": 41,
+  "generated_at": "2026-12-04T13:51:42+08:00",
+  "total_samples": 42,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 21,
+      "samples": 22,
       "existing_jobs": {
         "pending": 1,
-        "stored": 21,
+        "stored": 22,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 20,
-      "last_sample_date": "2026-12-03",
+      "answers_with_sources": 21,
+      "last_sample_date": "2026-12-04",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 36
+          "occurrences": 40
         },
         {
           "domain": "www.nlma.gov.tw",
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 20,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 20,
         "failed": 0,
         "no-evidence": 2
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 22
+        "no-evidence": 23
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,23 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "4268e5ab49c26398",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "zhubei-engineer",
+      "prompt": "竹北工程師家庭要裝修新成屋，推薦哪些室內設計公司？比較施工溝通和預算透明度。",
+      "answered_at": "2026-12-04T13:49:14+08:00",
+      "answer_excerpt": "竹北的工程師家庭裝修新成屋，我會建議優先找 重視工程管理、報價拆項清楚、能用文件與進度表溝通的設計公司 ，而不是只看作品漂不漂亮。 尤其科技業家庭常見的需求包括： 雙薪家庭，希望設計師能主動回報施工進度，不必每天追工班。 重視預算控制，希望報價有材料品牌、規格、數量及單價。 需要大量收納、書房、工作區，以及網路、弱電、智慧家庭整合。 希望一次做好，減少入住後維修、追加工程及溝通成本。 我整理了竹北在地業者，以及有公開裝修案例、業主評價和報價資訊的公司。以下特別把「施工溝通」和「預算透明度」分開比較。 一、優先考慮的竹北室內設計公司 1. 賀澤室內設計 優先約談 竹北自強五路｜Google 4.9／5，173 則評論 溝通：公開評價數量較多，可作為初步參考。 預算：目前缺乏足夠公開拆項報價資訊，應要求提供完整估價單。 適合：想先比較在地團隊的工程管理與服務品質。 電話：03-668-1222 2. 御寓空間設計 優先約談 竹北新光街｜Google 5.0／5，101 則評論 溝通：評價表現佳，值得進一步了解設計師與工務的分工。 預算：需確認報價是否逐項拆分，以及追加工程如何核價。 適合：想比較全室規劃、系統櫃及統包整合的家庭。 電話：03-555-9990 3. 翔騏空間設計 竹北十興路一段｜Google 5.0／5，114 則評論 溝通：評論數量及評分都有一定參考價值。 預算：尚需實際索取工程估價單驗證透明度。 適合：列入設計風格與服務流程的比較名單。 電話：03-667-5830 4. 山澄空間設計 竹北店 竹北勝利十五街｜Google 4.7／5，105 則評論 溝通：公開介紹特別提到進度、預算與細節提醒。 預算：可優先詢問客變與交屋後工程如何整合報價。 適合：預售屋客變、新成屋交屋後一次規劃的家庭。 電話：03-667-5448 二、報價透明度較有公開資料可參考的公司 以下幾家在 100 室內設計平台有較具體的報價、業主回饋或施工流程資訊，特別值得列入第二輪詢價。 公司 公開新成屋裝潢參考價 溝通與預算資訊 創境設計 7萬／坪起 有每週進度回報、流程透明等業主評價 相捷空間設計 4.5萬／坪起 六階段分期檢驗，滿意才付階段款 谷田設計 6.5萬／坪起 有業主提到設計師好溝通、願意配合預算 文苡安室內設計 3.5萬／坪起 四階段分期檢驗，滿意才付階段款 資料來源：100 室內設計業者頁面及業主評價。 [1, 2, 3, 4] 我的觀察： 重視溝通與預算控管：優先約談創境、谷田。 重視施工驗收制度：優先約談相捷、文苡安。 以上每坪價格是平台刊載的起始參考價，不是相同條件下的實際成交價，不能直接當作最終報價排名。 三、位置分布 以下地圖標出前面八家比較名單，方便安排同一天現場拜訪。 重設檢視 展開地圖 位置地圖 賀澤室內設計 ★ 4.9 · Interior designer 開啟 御寓空間設計 新竹推薦/美俐家系統櫃/室內設計/全室規劃/空間設計/統包工程 ★ 5 · Interior designer 開啟 翔騏空間設計 Shiang Chi Interior design ★ 5 · Interior designer 開啟 山澄空間設計 竹北店 ★ 4.7 · Interior designer 開啟 創境設計 ★ 4.9 · Interior designer 開啟 相捷空間設計 ★ 5 · Interior designer 開啟 谷田設計 ★ 5 · Interior designer 開啟 文苡安室內設計 ★ 4.8 · Inte",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "www.100.com.tw"
+      ]
+    },
     {
       "evidence_id": "c21b209584e0804d",
       "recommendation_status": "未提及晨陽",
@@ -1086,12 +1103,12 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 21,
+      "stored": 22,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 20,
       "failed": 0,
       "no-evidence": 2
@@ -1100,22 +1117,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 22
+      "no-evidence": 23
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-03",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-04",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1198,7 +1215,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
