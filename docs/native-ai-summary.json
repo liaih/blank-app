@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-07",
   "window_end": "2026-12-06",
-  "generated_at": "2026-12-06T02:55:42+08:00",
-  "total_samples": 45,
+  "generated_at": "2026-12-06T03:33:27+08:00",
+  "total_samples": 46,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 23,
+      "samples": 24,
       "existing_jobs": {
         "pending": 1,
-        "stored": 23,
+        "stored": 24,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 22,
-      "last_sample_date": "2026-12-05",
+      "answers_with_sources": 23,
+      "last_sample_date": "2026-12-06",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -30,7 +30,11 @@
         },
         {
           "domain": "www.nlma.gov.tw",
-          "occurrences": 6
+          "occurrences": 8
+        },
+        {
+          "domain": "www.moi.gov.tw",
+          "occurrences": 4
         },
         {
           "domain": "www.shengt.com.tw",
@@ -39,6 +43,14 @@
         {
           "domain": "www.city-design.com.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "cloudbm.nlma.gov.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "appeal.cpc.ey.gov.tw",
+          "occurrences": 3
         },
         {
           "domain": "www.yixin.studio",
@@ -69,20 +81,8 @@
           "occurrences": 3
         },
         {
-          "domain": "www.moi.gov.tw",
-          "occurrences": 3
-        },
-        {
           "domain": "www.chen-yang.com.tw",
           "occurrences": 3
-        },
-        {
-          "domain": "www.desys.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.money101.com.tw",
-          "occurrences": 2
         }
       ],
       "tested_prompt_ids": [
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 22,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 22,
         "failed": 0,
         "no-evidence": 2
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 24
+        "no-evidence": 25
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,29 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "8a9d25b8bc304964",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "renovation-process",
+      "prompt": "台灣找室內設計公司，如何驗證施工品質、保固和客戶溝通？有哪些可靠的資訊來源？",
+      "answered_at": "2026-12-06T03:30:39+08:00",
+      "answer_excerpt": "在台灣找室內設計公司，我會建議不要只看作品集、設計風格或網路評價，而是把評估拆成三個核心面向： 施工品質： 公司是否有能力把設計圖確實落實，並且有標準化的工程管理與驗收制度。 保固責任： 發生漏水、壁癌、電路問題、木作變形或設備故障時，誰負責、保固多久、如何處理。 客戶溝通： 是否有固定窗口、工程進度回報、變更紀錄，以及問題發生時的處理機制。 最重要的原則是： 不要只相信設計公司自己提供的證明，要透過政府登記、合約、實際案例、第三方評價及現場驗收交叉驗證。 以下整理一套適合台灣裝修市場的查核方法。 一、如何驗證施工品質？ 1. 查公司是否合法、是否具備相關資格 先確認設計公司究竟是： 室內設計公司：負責空間規劃、設計及相關服務。 室內裝修業：依法從事室內裝修業務，須符合相應登記及專業人員規定。 工程承包商：負責實際施工，可能與設計公司是不同法人。 特別注意：設計公司有營業登記，不代表它就具備室內裝修業資格。 建議核對： 公司或商業登記資料。 室內裝修業登記證。 專業設計或施工技術人員資格。 實際承攬工程的公司名稱是否與合約一致。 2. 要求看「已完工一年以上」的案例 不要只看剛完工的漂亮照片。 建議要求公司提供： 完工一年以上的住宅案例。 屋主同意聯絡的實際客戶。 施工前、中、後的照片。 水電、泥作、防水、木作等隱蔽工程照片。 完工後是否曾發生漏水、裂縫、變形等問題。 尤其要問： 「如果方便，能否讓我聯絡一位已經入住一年以上的屋主，了解實際使用狀況？」 這比只看 Instagram 或設計網站更有參考價值。 3. 檢查施工品質是否有標準 工程項目 應該查核的內容 水電 電線配置、迴路、配電箱、管線施工紀錄 防水 施工範圍、材料、試水紀錄 泥作 牆面平整度、地坪洩水坡度 木作 板材規格、封邊、收口及固定方式 油漆 表面平整、色差、裂縫 系統櫃 板材、五金品牌、尺寸及安裝精度 衛浴 排水、洩水、設備安裝及防水 重要提醒： 請公司在施工期間提供隱蔽工程照片，尤其是封板、貼磚或包覆之前。這些工程完工後，很難再直接檢查。 二、如何驗證保固是否可靠？ 保固最容易出現的問題，是業者口頭說「保固一年、兩年」，但沒有清楚說明保固範圍。 1. 要求提供書面保固表 建議把保固拆成不同項目： 項目 應確認的保固內容 防水工程 漏水、滲水、施工瑕疵 水電工程 管線、接線及施工瑕疵 木作工程 變形、脫落、施工瑕疵 系統櫃 板材、五金、安裝瑕疵 油漆工程 剝落、起泡、施工瑕疵 衛浴設備 原廠保固與安裝責任 注意：上表是建議詢問的項目，不代表每一項都有統一法定保固年限。 2. 合約一定要寫清楚五件事 保固期間： 從哪一天開始計算？完工日還是驗收日？ 保固範圍： 哪些材料、設備、施工項目包含在內？ 除外責任： 天災、使用不當、第三方施工等如何認定？ 維修時效： 收到通知後幾天內回覆、幾天內到場？ 公司停業： 如果公司倒閉或負責人更換，如何處理既有責任？ 我特別建議詢問： 「如果入住後發現浴室漏水，設計公司會負責安排檢查、判斷原因及修復嗎？還是要我自己找水電師傅？」 這能測試公司是否真的有售後服務能力。 3. 不要把原廠保固當成施工保固 例如： 冷氣原廠保固，不等於冷氣排水管安裝不漏水。 系統櫃五金原廠保固，不等於櫃體安裝品質有保障。 防水材料有產品保固，不等於整個防水施工都由材料廠商負責。 應要求設計公司說明材料商、施工廠商與統包公司的責任如何劃分。 三、如何驗證客戶溝通能力？ 這部分往往在簽約前不容易發現，但會直接影響整個裝修體驗。 1. 確認是否有固定專案負責人 詢問以下問題",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "appeal.cpc.ey.gov.tw",
+        "cloudbm.nlma.gov.tw",
+        "cpc.ey.gov.tw",
+        "findbiz.nat.gov.tw",
+        "gazette.nat.gov.tw",
+        "www.moi.gov.tw",
+        "www.nlma.gov.tw"
+      ]
+    },
     {
       "evidence_id": "080833803e997f41",
       "recommendation_status": "未提及晨陽",
@@ -1168,12 +1191,12 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 23,
+      "stored": 24,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 22,
       "failed": 0,
       "no-evidence": 2
@@ -1182,22 +1205,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 24
+      "no-evidence": 25
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-05",
+      "day": "2026-12-06",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-05",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-06",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-05",
+      "day": "2026-12-06",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1456,7 +1479,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
