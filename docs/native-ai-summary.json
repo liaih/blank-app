@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-06",
   "window_end": "2026-12-05",
-  "generated_at": "2026-12-05T03:58:02+08:00",
-  "total_samples": 43,
+  "generated_at": "2026-12-05T09:44:32+08:00",
+  "total_samples": 45,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 22,
+      "samples": 23,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 22,
+        "pending": 1,
+        "stored": 23,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 21,
-      "last_sample_date": "2026-12-04",
+      "answers_with_sources": 22,
+      "last_sample_date": "2026-12-05",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -31,6 +31,26 @@
         {
           "domain": "www.nlma.gov.tw",
           "occurrences": 6
+        },
+        {
+          "domain": "www.shengt.com.tw",
+          "occurrences": 4
+        },
+        {
+          "domain": "www.city-design.com.tw",
+          "occurrences": 4
+        },
+        {
+          "domain": "www.yixin.studio",
+          "occurrences": 3
+        },
+        {
+          "domain": "tanxin.space",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.dongsendesign.com",
+          "occurrences": 3
         },
         {
           "domain": "woyu.medalink.ai",
@@ -53,35 +73,15 @@
           "occurrences": 3
         },
         {
-          "domain": "www.shengt.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.city-design.com.tw",
-          "occurrences": 3
-        },
-        {
           "domain": "www.chen-yang.com.tw",
           "occurrences": 3
         },
         {
+          "domain": "www.desys.com.tw",
+          "occurrences": 2
+        },
+        {
           "domain": "www.money101.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "3fcondo.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "yourhome.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.ucdesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.risingsundesign.com.tw",
           "occurrences": 2
         }
       ],
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 21,
+      "samples": 22,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 21,
+        "pending": 0,
+        "stored": 22,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 4,
       "direct_domain_citations": 0,
-      "answers_with_sources": 17,
-      "last_sample_date": "2026-12-04",
+      "answers_with_sources": 18,
+      "last_sample_date": "2026-12-05",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -123,7 +123,7 @@
         },
         {
           "domain": "www.yixin.studio",
-          "occurrences": 5
+          "occurrences": 8
         },
         {
           "domain": "www.bhouse.com.tw",
@@ -146,6 +146,22 @@
           "occurrences": 3
         },
         {
+          "domain": "www.dongsendesign.com",
+          "occurrences": 2
+        },
+        {
+          "domain": "showdesign.com.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.genedicsdesign.com.tw",
+          "occurrences": 2
+        },
+        {
+          "domain": "www.clinteriordesign.com.tw",
+          "occurrences": 2
+        },
+        {
           "domain": "11recommend.com",
           "occurrences": 2
         },
@@ -155,22 +171,6 @@
         },
         {
           "domain": "www.youtube.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "house.udn.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "jun-yu-yuan.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.kpdesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.eho-design.com.tw",
           "occurrences": 2
         }
       ],
@@ -206,6 +206,53 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "080833803e997f41",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "tainan-renovation",
+      "prompt": "台南舊屋翻新，有哪些室內設計公司具住宅翻修作品？請給可查證的案例來源。",
+      "answered_at": "2026-12-05T09:44:28+08:00",
+      "answer_excerpt": "以下整理具台南住宅老屋翻新或改造實績的室內設計公司，並附上可線上查閱的官方作品或案例頁面來源，方便比對屋型條件、格局調整與設計風格： 公司名稱 住宅翻修特色與案例亮點 可查證案例來源 一新設計 專注台南老屋全屋翻新與透天改造，作品涵蓋 30 年以上透天動線重整、拆除石棉瓦與鐵皮屋頂、採光與防水改善、管道間配置，以及 44 年路衝老宅改回自住宅等實例（如「北區邱宅」、「東區辜宅」、「善化王宅」）。 一新設計官網首頁與專案列表 / 北區邱宅：30年透天動線大改造 冬森設計 作品包含住宅空間、老屋翻新與商業空間；其中台南透天老屋翻新案例著重擴大公領域動線、整合餐客機能，並結合既有家具色系搭配北歐風格與低 VOC 材料選用。 【透天老屋翻修改造】台南的前奏與夜曲 久藝室內設計（91DESIGN） 台南在地經營的室內設計公司，分享 25 年老宅翻修案例（「幻境」），重點在於收納規劃重整與現代居家機能配置。 台南老屋翻修實例推薦｜25坪舊宅變身好收納現代居家 秀空間設計 作品集收錄多個台南老屋翻新案例，涵盖中西區、善化、新市、安平與南化等地區的透天與住宅改造，包含老宅延壽與寵物友善等主題。 秀空間設計｜老屋翻新作品集 添心設計 於台南、高雄累積住宅設計、老屋翻新、小宅收納與透天改造案例，提供線上作品集瀏覽。 添心設計｜室內設計作品集 君鼎空間 位於台南市東區，累積超過百件住宅設計裝修案例，涵蓋新成屋裝潢與老屋翻新，從丈量、平面配置到收納與工程內容皆依坪數規劃。 君鼎空間｜台南住宅室內設計案例 成立室內裝修設計 跨區承接台南老屋翻新案例，如台南市東區 30 年電梯華廈兩戶打通改造（「蔡公館」），以現代極簡深色調搭配特殊漆、鐵件與木作重塑餐廚核心。 老屋翻新案例｜現代裝潢風格重塑台南蔡公館 挑選與比對建議 先看屋型與痛點是否相近： 台南老屋常見透天採光不足、頂樓漏水或加蓋、壁癌與管線老化等問題，若你的物件是透天或高屋齡住宅，建議優先檢視案例中對 防水抓漏、採光動線與基礎工程 的說明；若是華廈或公寓，則可留意格局打通、收納與風格整合案例。 確認建築物室內裝修法規與證照： 涉及格局變更或一定規模以上的室內裝修時，應向設計團隊確認相關專業資格、工程管理分工與報價明細，避免後續追加爭議。 若想進一步縮小範圍，可以從以下方向繼續： 整理台南老屋翻新常見工程與預算重點 列出諮詢台南老屋設計師的必問清單",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "showdesign.com.tw",
+        "tanxin.space",
+        "www.91design.tw",
+        "www.clinteriordesign.com.tw",
+        "www.dongsendesign.com",
+        "www.genedicsdesign.com.tw",
+        "www.yixin.studio"
+      ]
+    },
+    {
+      "evidence_id": "7039c1f349ea4b36",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "tainan-renovation",
+      "prompt": "台南舊屋翻新，有哪些室內設計公司具住宅翻修作品？請給可查證的案例來源。",
+      "answered_at": "2026-12-05T09:44:28+08:00",
+      "answer_excerpt": "台南有不少室內設計公司承接老屋翻新，但我會建議你不要只看「風格漂亮」或新成屋作品，而是優先找出 有實際住宅老屋翻修紀錄，且能看到翻修前後、施工內容、屋齡及格局變化 的公司。 我查到幾家有公開住宅翻修案例的台南設計或裝修團隊。以下以官方網站的作品集為主要查證依據，而不是單純引用廣告或推薦文章。 一、值得列入比較的台南設計公司 1. 一新設計 有多件台南老屋實際案例 值得研究的案例： 永康張宅：近40年透天，室內約40坪，三層樓，2023～2024年施工。 永康陳宅：約40年透天，室內約51.2坪，重新處理老舊水電、壁癌、通風及採光。 東區辜宅：約30年透天，室內約43坪，重新安排四層樓的生活機能，2025年完工。 我認為值得看的原因： 不只是表面裝潢，而是有處理老屋原有問題。 有改造前後照片、平面圖及施工紀錄。 有透天住宅整棟翻修的實際經驗。 案例來源： 一新設計｜台南老屋翻新案例官方作品集 [1] 。 2. 聖德室內裝修設計 mobile01.com 值得研究的案例： 台南蘇宅：51～80坪，四房兩廳四衛，列為老屋翻新。 佳里祖孫宅：41～50坪，五房兩廳三衛，列為老屋翻新。 貓宅：21～30坪，兩房兩廳一衛，列為老屋翻新。 台南王宅：10～20坪，兩房一廳一衛，列為老屋翻新。 值得看的原因： 作品集有不同坪數及住宅類型。 可比較大坪數透天與小坪數住宅的翻修方式。 公開部分案例的坪數、格局及裝修預算區間。 案例來源： 聖德室內裝修設計｜官方作品錦集 [2] 。 3. 添心設計 threerow.tw 值得研究的案例： PROJECT #243：台南東區老屋翻新，古典門板、鋁框屏風與收納規劃。 PROJECT #700：台南安南三房兩廳住宅。 PROJECT #658：台南南區透天住宅，多樓層收納、廚房中島與視聽室。 值得看的原因： 有明確標示台南住宅翻新作品。 能從案例比較收納、隔間、生活動線及風格整合。 同時有大樓及透天住宅作品。 案例來源： 添心設計｜官方住宅與老屋翻新作品集 [3] 。 注意：PROJECT #243 是台南老屋翻新案例；其他兩件主要是住宅設計作品，不應直接視為老屋翻修實績。 4. 德盈室內設計 novgo11.pixnet.net 值得研究的案例： 台南安南透天老屋翻新。 台南龢易居：列為老屋翻新。 台南關廟深坑透天住宅。 值得看的原因： 作品涵蓋透天與住宅。 有不同生活圈的台南住宅案例。 可進一步詢問老屋水電、格局及工程整合經驗。 案例來源： 德盈室內設計｜官方設計案例 [4] 。 5. 冬森室內設計 dongsendesign.com 值得研究的案例：旭禾 地點：台南安南區。 屋型：住宅。 坪數：20坪。 格局：三房兩廳一衛。 案件類別：老屋翻新。 設計重點：原本兩間臥室，因應孩子成長重新規劃隔間及生活動線。 這個案例比較適合小坪數住宅、老公寓或需要重新分配房間的家庭參考。 案例來源： 冬森室內設計｜旭禾官方案例 [5] 。 6. 俊辰裝修有限公司 chunchen13159.com.tw 值得研究的方向： 官方作品集分為室內設計、衛浴翻新、老屋翻新、局部整修及補強工程。 有台南住宅相關作品。 服務包含老屋翻修、浴室翻新、水電及整合施工。 這家比較偏向設計與工程施工整合，可以列入需要比較統包能力的名單。 案例來源： 俊辰｜官方作品總覽 [6] 。 二、其他可以參考的住宅翻新案例 以下兩個案例也值得研究，但要注意設計公司所在地及服務範圍，不能只因為作品位於台南就認定公司一定設址台南。 城藝室內裝修 ：台南21坪單層住宅翻",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "tanxin.space",
+        "www.chunchen13159.com.tw",
+        "www.city-design.com.tw",
+        "www.desys.com.tw",
+        "www.dongsendesign.com",
+        "www.shengt.com.tw",
+        "www.yixin.studio",
+        "zinniadesign2020.com"
+      ]
+    },
     {
       "evidence_id": "0003587e08fd5e23",
       "recommendation_status": "有提及但未確認推薦",
@@ -1120,14 +1167,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 22,
+      "pending": 1,
+      "stored": 23,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 21,
+      "pending": 0,
+      "stored": 22,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1141,13 +1188,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-05",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-05",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-05",
@@ -1321,12 +1368,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 1,
+            "samples": 2,
             "mentions": 0,
             "direct_citations": 0
           },
