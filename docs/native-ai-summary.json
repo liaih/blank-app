@@ -4,9 +4,9 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-06",
-  "window_end": "2026-12-05",
-  "generated_at": "2026-12-05T22:05:41+08:00",
+  "window_start": "2026-11-07",
+  "window_end": "2026-12-06",
+  "generated_at": "2026-12-06T02:55:42+08:00",
   "total_samples": 45,
   "platforms": [
     {
