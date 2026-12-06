@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-08",
   "window_end": "2026-12-07",
-  "generated_at": "2026-12-07T01:49:04+08:00",
-  "total_samples": 47,
+  "generated_at": "2026-12-07T03:33:52+08:00",
+  "total_samples": 49,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 24,
+      "samples": 25,
       "existing_jobs": {
         "pending": 1,
-        "stored": 24,
+        "stored": 25,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 23,
-      "last_sample_date": "2026-12-06",
+      "answers_with_sources": 24,
+      "last_sample_date": "2026-12-07",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -30,7 +30,7 @@
         },
         {
           "domain": "www.nlma.gov.tw",
-          "occurrences": 8
+          "occurrences": 9
         },
         {
           "domain": "www.moi.gov.tw",
@@ -43,6 +43,14 @@
         {
           "domain": "www.city-design.com.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "www.hunterdesign.com.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "ycid.com.tw",
+          "occurrences": 3
         },
         {
           "domain": "cloudbm.nlma.gov.tw",
@@ -75,14 +83,6 @@
         {
           "domain": "buyhouse.tw",
           "occurrences": 3
-        },
-        {
-          "domain": "www.google.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.chen-yang.com.tw",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 23,
+      "samples": 24,
       "existing_jobs": {
         "pending": 0,
-        "stored": 23,
+        "stored": 24,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 4,
       "direct_domain_citations": 0,
-      "answers_with_sources": 19,
-      "last_sample_date": "2026-12-06",
+      "answers_with_sources": 20,
+      "last_sample_date": "2026-12-07",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -119,11 +119,15 @@
         },
         {
           "domain": "www.pro360.com.tw",
-          "occurrences": 12
+          "occurrences": 14
         },
         {
           "domain": "www.yixin.studio",
           "occurrences": 8
+        },
+        {
+          "domain": "journeylift.com.tw",
+          "occurrences": 4
         },
         {
           "domain": "www.bhouse.com.tw",
@@ -150,6 +154,10 @@
           "occurrences": 3
         },
         {
+          "domain": "www.ysdaweb.com",
+          "occurrences": 2
+        },
+        {
           "domain": "www.decorations.com.tw",
           "occurrences": 2
         },
@@ -163,14 +171,6 @@
         },
         {
           "domain": "www.genedicsdesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.clinteriordesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "11recommend.com",
           "occurrences": 2
         }
       ],
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 25
+        "no-evidence": 26
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,50 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "356dd79a009d51a8",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "taoyuan-renovation",
+      "prompt": "桃園30年老屋翻新，如何選擇有工程管理與售後服務的室內設計公司？請列出公司與來源。",
+      "answered_at": "2026-12-07T03:33:37+08:00",
+      "answer_excerpt": "桃園 30 年老屋翻新的核心痛點在於「基礎工程」（水電管線重拉、防水抓漏、結構補強），因此挑選具備嚴謹工程管理與明確售後保固的室內設計公司至關重要。 一、 挑選「工程管理與售後服務」設計公司的 4 大指標 檢視「雙證照」與合法立案 確認公司具備經濟部公司登記，且擁有內政部核發的「建築物室內裝修業登記證」，設計師或工務人員則需具備「建築物室內裝修設計／工程管理」專業技術人員證照。30 年老屋若涉及格局變更或陽台外推整修，依法需申請室內裝修許可，有牌照的公司才能合法送審並對結構安全負責。 確認「工程管理」與透明化回報機制 老屋拆除後常會發現隱藏的壁癌、漏水或管線鏽蝕。優質的工程管理應包含： 專職工務監工 ：確認是由設計師兼任監工，還是有獨立的工務團隊駐場協調水電、泥作、木工進度。 每日／每週施工日誌 ：透過通訊軟體回傳現場照片、管線配置圖（尤其水電與防水層試水測試紀錄），避免封板後無法查驗。 階段性驗收機制 ：將工程拆分為拆除、水電配管、泥作防水、木作油漆等階段，每階段驗收合格才撥付下一期款項。 白紙黑字寫明「售後保固」條款 口頭承諾無效，簽約前務必確認工程合約中的保固細節： 保固年限區分 ：一般裝修（木作、五金、油漆）通常提供 1 年保固 ；而老屋最關鍵的 基礎工程（防水、水電管線） ，優質公司會提供 2 至 5 年不等的保固 （人為損壞或天災除外）。 報修反應時效 ：確認公司是否有專責客服或工務窗口，能針對入住後的跳電、滲水或五金鬆脫提供明確的到場檢修期限。 審視報價單的「拆解細膩度」 避免只看「一式」的籠統報價。老屋翻新報價單應詳細列出拆除清運費、電線品牌與線徑（如太平洋電線 2.0mm/5.5mm）、給排水管材質（如南亞 PVC 管或白鐵管）、防水塗料品牌與施作道數，減少後續追加減預算的爭議。 二、 桃園具備老屋翻新與工程管理實績的設計公司 以下整理桃園在地深耕、主打老屋翻新整合與工程管理的設計公司（依公開資料與評價彙整）： 公司名稱 所在區域 服務與工程管理特色 資料來源 堂朝建築室內設計 桃園區 主打從建築結構思維出發，提供「整合規劃、室內設計、工程管理、施工與售後服務」一站式流程，注重長久居住的機能與結構安全。 經濟日報、公司官網 堯丞希設計 桃園區 在地知名設計團隊，具備完整工程管理與老屋翻新經驗（老屋翻新參考單價約 8 萬/坪起），設計與施工流程制度化，業主評價透明度高。 100室內設計 宸舍室內裝修設計 中壢區 專精中古屋與老屋翻新，工程管理強調 工務每日回報進度 、提供 3D 圖模擬，並嚴選健康安全建材，估價透明符合市場行情。 漫途評比、Google 商家評論 昱穎室內設計 桃園／中壢 深耕桃園與中壢多年，主打擁有「專業自有工班＋全程監工」，專精從全室水電管線更新到格局重整的老屋改造案。 公司官網 暐凡室內裝修 桃園市 擁有豐富 30 年以上老屋及透天厝翻新實績，專注於老舊格局優化與基礎工程翻修。 公司官網案例庫 蛻殼研究所 桃園／雙北 專注於老屋改造與住宅空間設計，強調從基礎工程、採光通風到施工管理的完整整合。 公司官網 卡法斯曼室內設計 桃園市 專精舊屋翻新，針對 30 年老屋常見的漏水壁癌、管線老化與結構修復提供系統化整治與空間規劃。 公司官網 (註：實際接案門檻、監工費率（通常為總工程款的 5%～10%）及保固年限，仍需依屋況坪數與當年度合約條款為準。) 三、 諮詢與簽約前的 3 個實用建議 預約「現場丈量與屋況健檢」 ：30 年老屋常有隱藏的結構或漏水問題，建議挑選 2～3 家公司到現場勘查，觀察設計師與工務是否會主動",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "journeylift.com.tw",
+        "www.goodstart.com.tw",
+        "www.muyue-design.com",
+        "www.pro360.com.tw",
+        "www.spaceblossom.com",
+        "www.ysdaweb.com"
+      ]
+    },
+    {
+      "evidence_id": "fbc587b6f3b255bd",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "taoyuan-renovation",
+      "prompt": "桃園30年老屋翻新，如何選擇有工程管理與售後服務的室內設計公司？請列出公司與來源。",
+      "answered_at": "2026-12-07T03:31:33+08:00",
+      "answer_excerpt": "桃園屋齡約 30 年的老屋翻新，我會建議不要只找「設計風格漂亮」的室內設計公司，而是優先找具備 老屋翻修經驗、完整工程管理、施工品質控管及長期售後服務 的團隊。 30 年老屋通常需要特別注意水電管線、浴室防水、排水、壁癌、窗框滲水、地坪及結構安全。這類工程如果前期沒有完整勘查與規劃，容易發生追加預算、工期延誤，甚至完工後反覆維修。 以下整理桃園可列入初步洽談的公司，以及挑選時應查核的項目。公司列入名單不代表已經確認其售後服務品質，仍需以合約及實際案例確認。 一、桃園室內設計公司初步名單 以下以桃園地區、老屋翻修及設計施工整合為篩選方向。特別區分「公開資料有提到的服務」與「仍須向公司確認的保固條件」。 1. 卡法斯曼室內設計 優先洽談 桃園卡法斯曼室內設計 地點：桃園市平鎮區 電話：0935-933-533 公開資料：自 1999 年成立，累積住宅及商業空間案例。 服務方向：老屋翻新、住宅設計、拆除、水電更新、防水及漏水改善。 為什麼值得洽談： 屋齡 30 年的房子，通常不只是美化問題，還涉及水電、防水及基礎工程。這家公司公開介紹涵蓋這些翻修項目，可優先要求提供相近屋齡的完整案例。 來源：商家公開資料及公司介紹（搜尋結果）。 2. 大心室內裝修設計工程 優先洽談 大心室內裝修設計工程 地點：桃園市桃園區中原路 電話：03-331-2091 公開服務：住宅設計、老屋翻新、裝修工程整合。 公開介紹涵蓋需求訪談、丈量、圖面規劃、材料選擇、工程管理及售後追蹤。 為什麼值得洽談： 服務介紹包含設計、施工管理與售後追蹤，可以進一步確認是否有固定專案負責人，以及完工後的維修派工制度。 來源：商家公開服務介紹及商家資料。 3. 宅癒 Healing Home 宅癒 Healing Home 地點：桃園市中壢區龍慈路 電話：0978-859-939 服務方向：老屋翻修、統包工程、水電工程、新成屋裝修。 為什麼值得洽談： 如果希望設計與工程由同一團隊整合，可以列入比較。建議特別詢問水電、泥作、防水是否由固定配合工班施工，以及各工項的驗收標準。 來源：商家公開資料。 4. 其他值得比較的公司 以下公司有較具體的公開服務或保固資料，可作為第二輪洽談名單： 公司 公開資訊及特色 資料來源 亨特室內設計 工程保固：系統櫃6年、其他工程項目1年或依原廠保固；永久專業諮詢 官方服務流程 [1] 燕居室內設計 桃園老屋翻修團隊，公開強調完善售後服務及保固 官方關於我們 [2] 京彩室內設計 有桃園30年老屋翻新作品，公開公司資料包含室內裝修相關證照 公司介紹與作品 [3] 堂朝建築室內設計 公開介紹工程管理、自有工班、施工紀錄及一年保固、終生服務 工程管理介紹 [4] 注意：堂朝的相關介紹包含商家宣傳內容；「終生服務」也不等於所有維修都免費，應確認實際服務範圍。 二、公司位置 以下是前三家初步洽談對象的位置，方便依房屋所在地安排現場勘查。 重設檢視 展開地圖 🏠 桃園卡法斯曼室內設計 老屋翻新 舊屋翻新 ★ 5 · Interior designer 已關閉 🏠 大心室內裝修設計工程 ★ 5 · Interior designer 已關閉 🏠 【宅癒Healing Home】桃園/中壢 統包工程｜老屋翻修｜新成屋裝修｜水電工程｜ ★ 5 · Interior fitting contractor 已關閉 三、如何判斷公司是否真的有工程管理能力？ 我建議不要只問「有沒有監工」，而是直接要求公司提供以下資料。 評估項目 應要求公司提供的內容 工程管理 專案經理姓名、監工頻率、工程進度表",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "buzzdaily.tw",
+        "livinglife.com.tw",
+        "tyid.org.tw",
+        "www.hunterdesign.com.tw",
+        "www.nlma.gov.tw",
+        "ycid.com.tw"
+      ]
+    },
     {
       "evidence_id": "4ed419f3fa0fadd2",
       "recommendation_status": "未提及晨陽",
@@ -1212,13 +1256,13 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 24,
+      "stored": 25,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 23,
+      "stored": 24,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1226,22 +1270,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 25
+      "no-evidence": 26
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-06",
+      "day": "2026-12-07",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-06",
+      "day": "2026-12-07",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-06",
+      "day": "2026-12-07",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1294,12 +1338,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 2,
             "direct_citations": 0
           },
