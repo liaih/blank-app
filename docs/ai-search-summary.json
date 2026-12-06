@@ -4,9 +4,9 @@
   "not_chatgpt": true,
   "not_perplexity": true,
   "search_verified_by": "原生 Gemini: groundingMetadata；自建 RAG: 外部網頁搜尋來源與 AI 回答明確引用網址",
-  "window_start": "2026-11-06",
-  "window_end": "2026-12-05",
-  "last_responded_date": "2026-12-05",
+  "window_start": "2026-11-07",
+  "window_end": "2026-12-06",
+  "last_responded_date": "2026-12-06",
   "model": "gemini-2.5-flash-lite / gemini-3.8-flash / gemini-3.5-flash-lite + external retrieval (by cohort)",
   "source_types": {
     "native_gemini_google_grounding": {
@@ -15,18 +15,23 @@
       "direct_domain_citations": 0
     },
     "custom_live_web_rag": {
-      "samples": 56,
+      "samples": 59,
       "mentions": 2,
       "direct_domain_citations": 2
     }
   },
-  "sample_count": 56,
+  "sample_count": 59,
   "brand_mentioned": 2,
   "own_domain_direct_cited": 2,
   "competitor_candidates": [
     {
       "name": "築岳空間設計",
       "occurrences": 8,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "郡品室內設計",
+      "occurrences": 4,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
@@ -65,8 +70,13 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "郡品室內設計",
-      "occurrences": 3,
+      "name": "隱城空間設計",
+      "occurrences": 2,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "翁嘉鴻建築室內設計",
+      "occurrences": 2,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
@@ -110,6 +120,11 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
+      "name": "雅和室內設計",
+      "occurrences": 1,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
       "name": "奇點空間設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
@@ -150,27 +165,12 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "翁嘉鴻建築室內設計",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
       "name": "錡羽創意空間設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "隱城空間設計",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
       "name": "若選擇找室內設計公司",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "逸硯室內設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     }
@@ -190,13 +190,13 @@
     },
     {
       "id": "renovation-cost",
-      "samples": 5,
+      "samples": 6,
       "mentions": 0,
       "direct_domain_citations": 0
     },
     {
       "id": "renovation-process",
-      "samples": 7,
+      "samples": 8,
       "mentions": 0,
       "direct_domain_citations": 0
     },
@@ -226,7 +226,7 @@
     },
     {
       "id": "taoyuan-small-home",
-      "samples": 4,
+      "samples": 5,
       "mentions": 0,
       "direct_domain_citations": 0
     },
