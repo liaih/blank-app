@@ -6,8 +6,8 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-07",
   "window_end": "2026-12-06",
-  "generated_at": "2026-12-06T03:33:27+08:00",
-  "total_samples": 46,
+  "generated_at": "2026-12-06T08:55:40+08:00",
+  "total_samples": 47,
   "platforms": [
     {
       "platform": "ChatGPT",
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 22,
+      "samples": 23,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 22,
+        "pending": 0,
+        "stored": 23,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 4,
       "direct_domain_citations": 0,
-      "answers_with_sources": 18,
-      "last_sample_date": "2026-12-05",
+      "answers_with_sources": 19,
+      "last_sample_date": "2026-12-06",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -138,12 +138,20 @@
           "occurrences": 4
         },
         {
+          "domain": "house.udn.com",
+          "occurrences": 3
+        },
+        {
           "domain": "chisun-design.com",
           "occurrences": 3
         },
         {
           "domain": "decomyplace.com",
           "occurrences": 3
+        },
+        {
+          "domain": "www.decorations.com.tw",
+          "occurrences": 2
         },
         {
           "domain": "www.dongsendesign.com",
@@ -163,14 +171,6 @@
         },
         {
           "domain": "11recommend.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.inspacelab.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.youtube.com",
           "occurrences": 2
         }
       ],
@@ -206,6 +206,27 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "4ed419f3fa0fadd2",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "renovation-process",
+      "prompt": "台灣找室內設計公司，如何驗證施工品質、保固和客戶溝通？有哪些可靠的資訊來源？",
+      "answered_at": "2026-12-06T08:55:35+08:00",
+      "answer_excerpt": "在台灣挑選室內設計公司，要避開「裝潢蟑螂」與完工後的品質落差，必須透過 官方證照查核、現場勘驗與合約條款 進行交叉驗證。以下為驗證三大核心指標的具體做法與可靠資訊來源： 一、 如何驗證「施工品質」 作品集照片容易透過修圖美化，施工品質必須從「制度」與「現場」著手： 查核合法登記與雙證照： 合法的室內裝修公司名稱必須包含「室內裝修」四個特許字，並具備內政部核發的「建築物室內裝修業登記證」，同時公司內需聘有「建築物室內設計」與「建築物室內裝修工程管理」乙級技術士。僅登記為「工作室」、「工程行」或「設計有限公司」者，依法不得承攬需申請室內裝修許可的工程。 要求參觀「正在施工中」的案場： 完工案場只能看表面，正在施作 水電泥作或木工階段 的工地才能看出真功夫。觀察重點包括：保護工程（門框、地板、電梯）是否到位、管線配置是否橫平豎直且標示清楚、材料堆放與現場環境是否整潔、現場有無煙蒂或檳榔渣（反映工班紀律）。 檢視施工圖面與報價單細膩度： 專業團隊會提供完整的立面圖、水電配置圖、天花板圖與施工大樣圖。報價單不應只有「一式」籠統計價，必須詳列板材等級（如低甲醛 F1/F3 標章）、五金品牌型號、漆料牌子、施工面積與單價。 二、 如何驗證「保固與履約保障」 保固不能只靠口頭承諾，必須在簽約前將權責白紙黑字化，並搭配第三方機制： 明訂保固年限與範圍： 台灣業界標準為 全室工程保固至少 1 年 ，部分體質健全的公司會提供防水工程 3 至 5 年保固。合約中須明確區分「施工保固」（如油漆龜裂、木作變形、管線滲漏）與「設備原廠保固」（如冷氣、廚具、衛浴依原廠規範），並寫明報修後的到場處理時效。 留存 5%～10% 尾款作為驗收籌碼： 工程款應採「分階段按進度請款」（如簽約 30%、泥作水電完成 30%、木作油漆完成 30%、總驗收合格 10%），切忌在開工初期支付過高比例款項。 申請「住保履約」信託： 若擔心廠商捲款或中途停工，可透過台灣住宅品質消費者保護協會（住宅消保會）辦理「住保履約」，將工程款存入銀行信託專戶，待屋主確認該階段驗收無誤後，銀行才會撥款給設計公司。 三、 如何驗證「客戶溝通與管理能力」 裝修期長達數月，溝通順暢度直接決定成敗： 測試前期溝通的紀錄習慣： 觀察設計師在丈量與提案階段，是否會主動整理會議紀錄（Meeting Minutes）並透過 LINE 或 Email 確認需求變更。若前期就常漏記細節或回覆拖延，開工後更容易產生認知落差。 確認「工地回報機制」與「對口人員」： 詢問開工後是由設計師親自監工，還是另有專職的「工程管理人員（監工）」負責。要求廠商承諾在施工期間，每週至少 2～3 次在 LINE 群組上傳現場照片與進度說明，讓屋主即使不到現場也能掌握狀況。 確認追加減帳流程： 在合約中約定，任何設計變更或材料調整，必須先由設計公司提出「追加減報價單」並經屋主簽名同意後才能施作，避免完工結算時出現天價帳單。 四、 台灣可靠的資訊與查詢來源 查詢目的 平台 / 機構名稱 查詢重點與用途 合法證照查詢 內政部國土管理署 （全國建築管理資訊系統入口網） 輸入公司名稱或統編，查核是否具備合法「室內裝修業登記證」及專業技術人員資格。 司法與糾紛紀錄 司法院裁判書系統 搜尋「公司名稱」及「負責人姓名」，檢查過去是否有工程延宕、詐欺或民事履約糾紛判決紀錄。 合約範本與信託 住宅消保會（DQPA） 提供內政部定型化契約參考、裝潢糾紛調解申訴，以及「住保履約」第三方工程款信託服務。 真實屋主開箱 Mobile01（居家房藝版）、PTT（Interior版）、",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "cmoneylearning.com.tw",
+        "house.udn.com",
+        "s-l.com.tw",
+        "www.decorations.com.tw",
+        "yoodesign.com.tw"
+      ]
+    },
     {
       "evidence_id": "8a9d25b8bc304964",
       "recommendation_status": "未提及晨陽",
@@ -1196,8 +1217,8 @@
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 22,
+      "pending": 0,
+      "stored": 23,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1216,8 +1237,8 @@
     },
     "Gemini": {
       "day": "2026-12-06",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-06",
@@ -1484,7 +1505,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
