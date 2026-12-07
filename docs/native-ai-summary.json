@@ -4,16 +4,16 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-08",
-  "window_end": "2026-12-07",
-  "generated_at": "2026-12-07T15:55:28+08:00",
-  "total_samples": 49,
+  "window_start": "2026-11-09",
+  "window_end": "2026-12-08",
+  "generated_at": "2026-12-08T00:49:32+08:00",
+  "total_samples": 50,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 25,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 2,
         "stored": 25,
         "failed": 0,
         "no-evidence": 0
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 24,
+      "samples": 25,
       "existing_jobs": {
         "pending": 0,
-        "stored": 24,
+        "stored": 25,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 4,
       "direct_domain_citations": 0,
       "answers_with_sources": 20,
-      "last_sample_date": "2026-12-07",
+      "last_sample_date": "2026-12-08",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 26
+        "no-evidence": 27
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,21 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "1bb39ac13490ee96",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "taichung-condo",
+      "prompt": "台中25坪新成屋裝潢，推薦值得比較的室內設計公司與其擅長的風格。",
+      "answered_at": "2026-12-08T00:49:17+08:00",
+      "answer_excerpt": "台中 25 坪新成屋（常見為 2 至 3 房格局）正處於空間放大與收納機能極大化的黃金坪數。以下為台中地區口碑良好、作品豐富且適合中小坪數新成屋比較的幾家室內設計公司，依其核心擅長風格與設計強項分類： 設計公司 擅長風格 25坪新成屋設計強項與特色 沐果室內設計 現代簡約、無印風、北歐混搭 極度擅長小坪數空間感放大與隱藏式收納，善用淺色木質與留白，動線流暢且不壓迫，在台中小資與首購族中評價極高。 一水一木設計工作室 現代風、侘寂風 (Wabi-sabi)、人文質感 注重材質肌理（如藝術漆、微水泥、原木）與光影層次，能讓 25 坪空間呈現如精品飯店般的沉穩與開闊感。 禾光室內裝修設計 北歐風、現代機能宅、親子宅 專精於格局微調與高效能收納系統，非常擅長為年輕夫妻或小家庭量身打造高彈性、好清潔的居家動線。 寓子設計 (台中分部) 日式無印、北歐清新、軟裝搭配 強調「輕裝修、重裝飾」，擅長運用色彩、弧形元素與家具配置營造溫馨生活感，適合預算想精準分配在軟裝與家電的屋主。 成境設計 現代輕奢、極簡美學 擅長運用石材、金屬線條與玻璃隔間打破實牆限制，讓 25 坪的公領域（客餐廳）具備大宅的通透視角。 三宅一室空間設計 現代人文、混搭風 講究細節收邊與客製化木作，能依據屋主生活習慣（如居家辦公、貓宅需求）精準切割畸零空間。 台中 25 坪新成屋裝潢與比稿建議 在與上述設計公司接洽前，建議先掌握以下三個關鍵基準，能讓溝通與報價更精準： 預算抓法（2026 台中行情參考） 基礎＋系統櫃為主（輕裝修）： 約 120 萬～160 萬 （含水電微調、天花板、超耐磨木地板、系統櫃、油漆，不含家電與活動家具）。 木作造型＋異材質混搭（精緻裝修）： 約 170 萬～230 萬以上 （含格局微調、弧形天花、藝術塗料、玻璃鐵件隔間等）。 確認客變與保固狀態 若交屋未滿一年，建商通常仍有防水與結構保固。接洽設計師時，務必確認其對 不動到結構牆與浴室防水層 的前提下，如何透過「半高電視牆」或「玻璃拉門」創造 2+1 房的開闊感。 一次挑選 2～3 家進行初談即可 台中多數設計公司提供免費初步諮詢與現場丈量，但進入「平面配置圖」或「3D 渲染圖」階段通常會收取 提案費（約 1～3 萬元，簽約可折抵） 。建議先從網站挑出 2 至 3 家最符合眼緣的作品集進行初談，觀察設計師對「生活習慣」的提問深度，而非單純比較總價。 這些影片能幫助你快速掌握 25 坪新成屋在格局放大、收納規劃與風格選擇上的實際完工效果： 13:20 這就是每天想回家的家🏠25坪極簡溫馨宅完工開箱🏠❤️❤️ YouTube · 積木太太 Summer 1:07 台北25坪新屋裝潢！日系復古宅開箱🍂 YouTube · Lo-Fi House 6:11 25坪新家回訪開箱｜北歐設計風格神級翻新！收納與造型太強大了！ #室內裝修 #中古屋 YouTube · 藝竹青室內裝修設計 1:46 「真的只有25坪？」一家四口三房宅｜一鏡到底開箱 YouTube · 築川裝修設計 為了幫你進一步縮小選擇範圍，你想先從哪個方向規劃？ 根據我的預算與家庭成員，幫我分配裝潢預算表 提供25坪三房改兩房的常見格局放大與收納技巧 整理與台中室內設計師初次見面必問的清單",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": false,
+      "cited_domains": []
+    },
     {
       "evidence_id": "356dd79a009d51a8",
       "recommendation_status": "未提及晨陽",
@@ -1255,14 +1270,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 1,
+      "pending": 2,
       "stored": 25,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 24,
+      "stored": 25,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1270,22 +1285,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 26
+      "no-evidence": 27
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-07",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-08",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-07",
+      "day": "2026-12-08",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1432,7 +1447,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
