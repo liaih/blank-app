@@ -4,24 +4,24 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-09",
-  "window_end": "2026-12-08",
-  "generated_at": "2026-12-08T15:37:02+08:00",
-  "total_samples": 51,
+  "window_start": "2026-11-10",
+  "window_end": "2026-12-09",
+  "generated_at": "2026-12-09T00:27:31+08:00",
+  "total_samples": 52,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 26,
+      "samples": 27,
       "existing_jobs": {
         "pending": 1,
-        "stored": 26,
+        "stored": 27,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 25,
-      "last_sample_date": "2026-12-08",
+      "answers_with_sources": 26,
+      "last_sample_date": "2026-12-09",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -31,6 +31,10 @@
         {
           "domain": "www.nlma.gov.tw",
           "occurrences": 9
+        },
+        {
+          "domain": "law.moj.gov.tw",
+          "occurrences": 4
         },
         {
           "domain": "www.moi.gov.tw",
@@ -79,10 +83,6 @@
         {
           "domain": "www.yufang-design.com.tw",
           "occurrences": 3
-        },
-        {
-          "domain": "buyhouse.tw",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 25,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 25,
         "failed": 0,
         "no-evidence": 2
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 27
+        "no-evidence": 28
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,25 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "d1816c9e525d7850",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "small-home-budget",
+      "prompt": "台灣20坪小宅室內裝潢預算80萬，有哪些設計公司和工程管理問題需要比較？",
+      "answered_at": "2026-12-09T00:25:04+08:00",
+      "answer_excerpt": "以台灣目前的裝潢市場來看， 20坪小宅、總預算80萬元，建議採取「設計簡化、工程透明、收納優先」的策略。 這個預算並不是不能做好，而是要避免把錢花在過多造型、複雜天花板及高單價木作上。 我會建議你比較設計公司時，不要只看作品集或每坪報價，而是同時評估三件事： 設計能力： 能不能把20坪規劃得寬敞、好收納、好清潔。 工程管理： 報價是否透明、工班是否穩定、進度及品質是否有人負責。 預算控制： 能否在80萬元內完成，而且不會施工到一半不斷追加預算。 一、80萬元的預算怎麼分配？ 以20坪室內空間估算，平均每坪4萬元。建議先用以下方式分配： 項目 建議預算 設計費、丈量及規劃 4萬元 水電、插座及照明 10萬元 地板、油漆、牆面 12萬元 廚房、衛浴局部更新 10萬元 系統櫃及收納 18萬元 必要木作及天花板 8萬元 基本設備及五金 6萬元 預備追加及不可預期費用 12萬元 合計 80萬元 以上為初步規劃假設，並非廠商市場報價。若涉及全室拆除、衛浴打掉重做、全室換管或大量訂製家具，80萬元就會比較吃緊。 我的建議是：保留至少10～12萬元預備金，不要一開始就把80萬元全部簽進工程合約。 二、可以先比較哪些設計公司？ 如果你希望找的是「80萬元左右能承接20坪住宅」的團隊，而不是大型豪宅設計公司，我會先從小宅、預算型及北部服務團隊篩選。 以下是可以列入第一輪詢價的名單，並非品質排名或保證推薦。 以下接案門檻及服務區域依公開平台資料，實際承接意願、價格及目前營業狀態須再向公司確認。 北部、桃竹地區優先詢價名單 公司 公開資料所列接案預算 比較重點 莫色室內裝修設計 80萬元起 北部服務、小宅案例 SD Design 80萬元起 大新竹服務、現代及日式風格 吉光片羽空間設計 50萬元起 新竹、桃園服務 吾他川室內設計 80萬元起 新竹、竹北、桃園、苗栗 S.H形舍室內設計 80萬元起 桃竹苗及台中服務 資料參考： [1] 這五家我會這樣篩選： 第一輪： 詢問是否接受80萬元含設計、工程、監工的總預算。 第二輪： 要求提供至少2個15～25坪的完工案例。 第三輪： 比較同樣施工項目的詳細報價。 最後： 選出2～3家進行現場丈量及正式提案。 特別提醒：有些公司雖然標示80萬元起，但不代表80萬元就能完成全部工程。一定要確認是否含設計費、監工費、冷氣、廚具、燈具及清潔費。 三、設計公司比較時，最重要的12個問題 我建議直接拿以下項目向每一家詢問。 比較項目 必問問題 重要程度 設計費 每坪多少？是否含施工圖？ 高 3D設計 提供幾張？修改幾次？ 中 平面規劃 是否提供完整家具配置及尺寸？ 高 工程報價 是否逐項列出材料、數量、單價？ 非常高 施工管理 是設計師本人監工，還是另有工務？ 非常高 工班管理 水電、木工、泥作是否固定配合？ 高 工程進度 是否提供每週施工進度表？ 高 工程變更 追加費用是否先經屋主書面同意？ 非常高 材料規格 板材、五金、油漆是否標示品牌型號？ 高 品質驗收 是否有分階段驗收及缺失改善紀錄？ 非常高 工程保固 防水、水電、木作分別保固多久？ 非常高 完工交付 是否提供竣工圖、設備清單及保固文件？ 高 我認為最值得比較的是工程管理能力，而不是3D圖做得多漂亮。 20坪小宅工程金額有限，若設計師同時負責大量案場，容易出現工班銜接、施工品質及追加預算問題。 四、工程管理最容易發生的8個問題 這部分比選風格更重要，尤其是80萬元的預算，必須事先把責任釐清。 1. 報價單是否有漏項？ 要求廠商提供工程明細，而不是只給一張「全室裝潢80萬」。 例如：",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "law.moj.gov.tw",
+        "www.apoin.tw",
+        "www.ey.gov.tw"
+      ]
+    },
     {
       "evidence_id": "92fcfe46b8b7059d",
       "recommendation_status": "未提及晨陽",
@@ -1288,12 +1307,12 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 26,
+      "stored": 27,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 25,
       "failed": 0,
       "no-evidence": 2
@@ -1302,22 +1321,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 27
+      "no-evidence": 28
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-08",
+      "day": "2026-12-09",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-08",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-09",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-08",
+      "day": "2026-12-09",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1547,7 +1566,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 1,
+            "samples": 2,
             "mentions": 0,
             "direct_citations": 0
           },
