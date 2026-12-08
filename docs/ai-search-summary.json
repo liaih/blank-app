@@ -4,8 +4,8 @@
   "not_chatgpt": true,
   "not_perplexity": true,
   "search_verified_by": "原生 Gemini: groundingMetadata；自建 RAG: 外部網頁搜尋來源與 AI 回答明確引用網址",
-  "window_start": "2026-11-08",
-  "window_end": "2026-12-07",
+  "window_start": "2026-11-09",
+  "window_end": "2026-12-08",
   "last_responded_date": "2026-12-08",
   "model": "gemini-2.5-flash-lite / gemini-3.8-flash / gemini-3.5-flash-lite + external retrieval (by cohort)",
   "source_types": {
