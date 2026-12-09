@@ -6,8 +6,8 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-11",
   "window_end": "2026-12-10",
-  "generated_at": "2026-12-10T02:48:30+08:00",
-  "total_samples": 54,
+  "generated_at": "2026-12-10T02:50:58+08:00",
+  "total_samples": 55,
   "platforms": [
     {
       "platform": "ChatGPT",
@@ -100,22 +100,22 @@
     },
     {
       "platform": "Gemini",
-      "samples": 26,
+      "samples": 27,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 26,
+        "pending": 0,
+        "stored": 27,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 4,
       "direct_domain_citations": 0,
-      "answers_with_sources": 20,
-      "last_sample_date": "2026-12-09",
+      "answers_with_sources": 21,
+      "last_sample_date": "2026-12-10",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 15
+          "occurrences": 16
         },
         {
           "domain": "www.pro360.com.tw",
@@ -126,11 +126,15 @@
           "occurrences": 8
         },
         {
-          "domain": "journeylift.com.tw",
+          "domain": "www.bhouse.com.tw",
+          "occurrences": 5
+        },
+        {
+          "domain": "www.mobile01.com",
           "occurrences": 4
         },
         {
-          "domain": "www.bhouse.com.tw",
+          "domain": "journeylift.com.tw",
           "occurrences": 4
         },
         {
@@ -140,6 +144,10 @@
         {
           "domain": "www.lihaocreator.com",
           "occurrences": 4
+        },
+        {
+          "domain": "hhh.com.tw",
+          "occurrences": 3
         },
         {
           "domain": "house.udn.com",
@@ -163,14 +171,6 @@
         },
         {
           "domain": "www.dongsendesign.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "showdesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.genedicsdesign.com.tw",
           "occurrences": 2
         }
       ],
@@ -206,6 +206,29 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "8bb0b1b792280523",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "taoyuan-small-home",
+      "prompt": "桃園20坪新成屋，請推薦適合小宅規劃的室內設計公司，並列出比較依據與來源。",
+      "answered_at": "2026-12-10T02:50:52+08:00",
+      "answer_excerpt": "針對桃園地區 20 坪（實坪約 13～15 坪）的新成屋小宅規劃，挑選設計公司的核心不在於豪宅氣派，而在於 坪效極大化、採光動線整合、系統櫃與木作的靈活配置 ，以及 在桃園（如青埔、中路、藝文特區、八德擴大重劃區）具備豐富的新成屋交屋與客變經驗 。 以下綜合台灣主流設計平台（如 100室內設計、設計家 Searchome、幸福空間、PULO 裝潢平台）的公開作品集與口碑評價，為您整理在桃園地區專精於小宅空間規劃的室內設計公司比較： 桃園 20 坪小宅室內設計公司比較表 設計公司 服務據點 / 主要接案區 小宅設計強項與風格 價格定位參考 公開作品與口碑來源 日作空間設計 桃園市桃園區 （涵蓋全桃園、雙北） 動線與光影重塑 ：擅長打破小坪數格局限制，利用玻璃隔間、彈性拉門讓自然光貫穿全室，兼顧收納與視覺通透感。 中高價位 （重視設計感與工藝細節） 100室內設計、設計家 Searchome、品牌官網（多件 15～25 坪北歐／現代簡約小宅實績） 諾禾空間設計 桃園市中壢區（青埔） 及台北設有據點 現代機能與色彩搭配 ：在青埔重劃區有大量新成屋實績，擅長將大樑與柱體轉化為隱形收納櫃，線條俐落。 中高價位 設計家 Searchome、幸福空間、100室內設計 寓子設計 雙北／桃園地區 （青埔、中路接案多） 日系無印／北歐療癒風 ：專精 15～25 坪小宅，強調「生活感」與高度彈性的儲物機能，善用木質調放大空間溫度。 中高價位 100室內設計、設計家 Searchome（小坪數熱門榜常客） 三商美福 / 歐德傢俱 桃園多處門市 （桃園、中壢、八德等） 高坪效系統櫃規劃 ：新成屋屋況佳、不需大動泥作時，透過系統板材精準訂製多功能臥榻、頂天立地收納櫃，工期短且環保。 中價位 （報價透明、制式化合約） 品牌官網案例庫、Mobile01 居家版屋主開箱文 PULO 認證桃園在地設計師 桃園各行政區 （平台媒合制） 高 CP 值與輕裝修 ：適合預算有限（例如 60～100 萬內）的新成屋，專注於天花板、油漆、超耐磨木地板與重點收納櫃體。 親民～中價位 （依設計師資歷而定） PULO 裝潢平台（具屋主真實完工評價與驗收紀錄） 推薦與篩選的 4 大比較依據 新成屋「輕裝修與格局微調」經驗 桃園重劃區（如青埔、中路、小檜溪）的 20 坪兩房新成屋，建商通常已配備不錯的廚具與衛浴。優秀的小宅設計師不會建議全部打掉重練，而是懂得 保留建商原有設備 ，將預算集中在玄關落塵區、客餐廳整合、以及主臥更衣收納。 視覺放大與採光通透手法 20 坪扣掉公設後，室內實際面積有限。篩選時需觀察作品集中是否善用 長虹玻璃／清玻璃隔間、懸浮式櫃體、淺色系放大感、以及無主燈設計 來拉高天花板視覺。 複合式機能整合能力 觀察設計師是否能將單一空間賦予雙重功能，例如：中島結合餐桌、書房兼客房（臥榻＋拉門）、電視牆結合走道收納等，這是小宅不顯擁擠的關鍵。 地緣性與監工便利度 裝潢期間約需 1.5 至 3 個月，選擇在 桃園設有辦公室或經常在該重劃區施作 的團隊，能大幅降低車馬費，且設計師或工班到現場處理突發狀況的效率更高。 建議的資訊查證與諮詢來源 在正式預約丈量前，建議透過以下管道交叉比對設計師的真實評價與風格契合度： 作品風格與空間尺寸篩選： 100室內設計 、 設計家 Searchome （可直接在網站篩選「桃園市」＋「20坪以下／20-30坪」＋「新成屋」，直接看同坪數的平面配置圖與完工照）。 真實屋主開箱與施工細節： Mobile01 居家房產版 、 Dcard 居家生活版 （搜尋關鍵字如「",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "hhh.com.tw",
+        "www.100.com.tw",
+        "www.bhouse.com.tw",
+        "www.mobile01.com",
+        "www.tsingyan.com.tw",
+        "www.ws-design-tw.com",
+        "zhuyueinteriordesign.com.tw"
+      ]
+    },
     {
       "evidence_id": "7340f4325b240277",
       "recommendation_status": "未提及晨陽",
@@ -1347,8 +1370,8 @@
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 26,
+      "pending": 0,
+      "stored": 27,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1367,8 +1390,8 @@
     },
     "Gemini": {
       "day": "2026-12-10",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-10",
@@ -1400,7 +1423,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 1,
             "direct_citations": 0
           },
