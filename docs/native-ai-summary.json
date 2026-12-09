@@ -4,29 +4,29 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-10",
-  "window_end": "2026-12-09",
-  "generated_at": "2026-12-09T12:43:26+08:00",
-  "total_samples": 53,
+  "window_start": "2026-11-11",
+  "window_end": "2026-12-10",
+  "generated_at": "2026-12-10T02:48:30+08:00",
+  "total_samples": 54,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
         "pending": 1,
-        "stored": 27,
+        "stored": 28,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 1,
       "direct_domain_citations": 1,
-      "answers_with_sources": 26,
-      "last_sample_date": "2026-12-09",
+      "answers_with_sources": 27,
+      "last_sample_date": "2026-12-10",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 46
+          "occurrences": 48
         },
         {
           "domain": "www.nlma.gov.tw",
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 26,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 26,
         "failed": 0,
         "no-evidence": 2
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 28
+        "no-evidence": 29
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,26 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "7340f4325b240277",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "taoyuan-small-home",
+      "prompt": "桃園20坪新成屋，請推薦適合小宅規劃的室內設計公司，並列出比較依據與來源。",
+      "answered_at": "2026-12-10T02:46:02+08:00",
+      "answer_excerpt": "桃園 20 坪新成屋，我會建議優先找 有小坪數住宅、收納整合、空間動線規劃經驗的室內設計公司 ，而不是只看大型豪宅或漂亮的作品照。 20 坪住宅的規劃重點，通常不是塞進越多櫃子越好，而是兼顧： 空間放大： 減少不必要的隔間，善用開放式客餐廳。 收納整合： 玄關、餐邊櫃、電視牆、臥室衣櫃整合規劃。 動線： 避免櫃體、家具壓縮走道。 採光通風： 不要為了增加收納而犧牲自然光。 預算控制： 優先投資木作、系統櫃、照明及必要工程，避免過度裝飾。 以下會以桃園地區可洽詢的設計公司為篩選方向，並區分「已能查證的資訊」與「需要進一步詢價確認的項目」。 一、推薦的桃園室內設計公司 我會優先推薦以下 4 家，依照「小宅案例吻合度、設計機能、公開預算資訊、施工服務與地點」來比較。 桃園室內設計公司位置 重設檢視 展開地圖 隱城空間設計 | 桃園空間設計 ★ 5 · Interior designer 已關閉 天枂室內設計 TU.interiordesign ★ 5 · Interior designer 已關閉 木容空間設計 ★ 5 · Interior designer 已關閉 可睿設計｜室內裝修設計｜預約制 ★ 5 · Interior designer 已關閉 1. 隱城空間設計 | 桃園空間設計 優先推薦 桃園區 yincheng-design.com.tw 推薦理由：小坪數收納與整體空間整合。 有 15 坪、18 坪、20 坪等新成屋作品。 作品包含隱藏門、系統櫃整合、牆面收納等做法。 可處理預售屋客變、新成屋及老屋翻新。 公開平台提供設計費、工程預算及監管費資訊。 100 室內設計平台列有 123 件作品及 18 則 Google 授權評論。 費用參考： 設計費：4,000 元／坪起。 新成屋裝潢：7.5 萬元／坪起。 整屋接案門檻：100 萬元起。 以上是平台揭露的起始參考，不是20坪個案的正式報價。 適合： 希望收納充足、風格溫暖、重視完整施工管理的屋主。 資料來源： 隱城空間設計作品、費用及評價 [1] 。 2. 天枂室內設計 TU.interiordesign 小宅案例吻合度高 中壢區 house.udn.com 推薦理由：有多個桃園 15～20 坪作品。 公開作品包括： 中壢 20 坪新成屋／中古屋。 青埔 20 坪北歐風住宅。 青埔 15 坪新成屋／中古屋。 桃園龜山 15 坪住宅。 這些案例與20坪小宅的尺度相當接近。 值得詢問的規劃重點： 客餐廳如何整合？ 系統櫃如何避免壓迫？ 是否能將冷氣、照明與收納整合？ 能否依照預算提供不同材質方案？ 適合： 喜歡北歐、日式、簡約風格，重視細節、施工品質及小宅機能的屋主。 資料來源： 天枂室內設計官方作品集 [2] 。 3. 木容空間設計 桃園區 100.com.tw 推薦理由：擅長以簡潔設計提升空間感。 有20坪新成屋作品 C House。 有17坪新成屋作品。 擅長灰白木色、開放式客餐廳、懸浮櫃體及回字型動線。 可以從整體空間規劃延伸到收納及施工整合。 預算注意： 公開平台標示整屋接案約150萬元起。 新成屋裝潢約7萬元／坪起。 這家設計質感值得參考，但若20坪總預算有限，建議先確認最低承接金額。 適合： 喜歡現代簡約、無印風，且預算較充裕的屋主。 資料來源： 木容空間設計作品及費用 [3] 。 4. 可睿設計｜室內裝修設計｜預約制 桃園區，預約制 推薦理由：重視溝通及工程管理。 有新成屋、預售屋客變及住宅裝修服務。 提供平面配置、3D設計及工程整合。 公開評論中，屋主常提到溝通、施工進度回報及",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "rujundesign.com",
+        "www.100.com.tw",
+        "www.renfang.com.tw",
+        "www.tianyue.design"
+      ]
+    },
     {
       "evidence_id": "df1f3fe20246010c",
       "recommendation_status": "未提及晨陽",
@@ -1322,12 +1342,12 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 27,
+      "stored": 28,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 26,
       "failed": 0,
       "no-evidence": 2
@@ -1336,22 +1356,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 28
+      "no-evidence": 29
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-09",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-10",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1375,7 +1395,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
