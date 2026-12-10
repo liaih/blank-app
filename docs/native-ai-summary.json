@@ -4,16 +4,16 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-11",
-  "window_end": "2026-12-10",
-  "generated_at": "2026-12-10T16:14:29+08:00",
+  "window_start": "2026-11-12",
+  "window_end": "2026-12-11",
+  "generated_at": "2026-12-11T04:45:20+08:00",
   "total_samples": 55,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 28,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 2,
         "stored": 28,
         "failed": 0,
         "no-evidence": 0
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 27,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 27,
         "failed": 0,
         "no-evidence": 2
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 29
+        "no-evidence": 30
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -1364,13 +1364,13 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 1,
+      "pending": 2,
       "stored": 28,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 27,
       "failed": 0,
       "no-evidence": 2
@@ -1379,22 +1379,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 29
+      "no-evidence": 30
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-10",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-11",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-10",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-11",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-10",
+      "day": "2026-12-11",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
