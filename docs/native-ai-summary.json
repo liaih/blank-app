@@ -6,14 +6,14 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-13",
   "window_end": "2026-12-12",
-  "generated_at": "2026-12-12T02:00:21+08:00",
+  "generated_at": "2026-12-12T05:52:13+08:00",
   "total_samples": 55,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 28,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 2,
         "stored": 29,
         "failed": 0,
         "no-evidence": 0
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 27,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 28,
         "failed": 0,
         "no-evidence": 2
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 30
+        "no-evidence": 31
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -1385,13 +1385,13 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 1,
+      "pending": 2,
       "stored": 29,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 28,
       "failed": 0,
       "no-evidence": 2
@@ -1400,22 +1400,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 30
+      "no-evidence": 31
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-11",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-12",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-11",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-12",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-11",
+      "day": "2026-12-12",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
