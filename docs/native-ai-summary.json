@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-12",
   "window_end": "2026-12-11",
-  "generated_at": "2026-12-11T04:45:20+08:00",
-  "total_samples": 55,
+  "generated_at": "2026-12-11T09:57:40+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 28,
+        "pending": 1,
+        "stored": 29,
         "failed": 0,
         "no-evidence": 0
       },
-      "mentions": 1,
-      "direct_domain_citations": 1,
-      "answers_with_sources": 27,
-      "last_sample_date": "2026-12-10",
+      "mentions": 2,
+      "direct_domain_citations": 2,
+      "answers_with_sources": 28,
+      "last_sample_date": "2026-12-11",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -31,6 +31,10 @@
         {
           "domain": "www.nlma.gov.tw",
           "occurrences": 9
+        },
+        {
+          "domain": "www.chen-yang.com.tw",
+          "occurrences": 6
         },
         {
           "domain": "law.moj.gov.tw",
@@ -47,6 +51,14 @@
         {
           "domain": "www.city-design.com.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "yourhome.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.ucdesign.com.tw",
+          "occurrences": 3
         },
         {
           "domain": "www.hunterdesign.com.tw",
@@ -71,18 +83,6 @@
         {
           "domain": "tanxin.space",
           "occurrences": 3
-        },
-        {
-          "domain": "www.dongsendesign.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "woyu.medalink.ai",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.yufang-design.com.tw",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 27,
+        "pending": 0,
+        "stored": 28,
         "failed": 0,
         "no-evidence": 2
       },
-      "mentions": 4,
-      "direct_domain_citations": 0,
-      "answers_with_sources": 21,
-      "last_sample_date": "2026-12-10",
+      "mentions": 5,
+      "direct_domain_citations": 1,
+      "answers_with_sources": 22,
+      "last_sample_date": "2026-12-11",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -126,11 +126,19 @@
           "occurrences": 8
         },
         {
-          "domain": "www.bhouse.com.tw",
+          "domain": "yourhome.tw",
           "occurrences": 5
         },
         {
           "domain": "www.mobile01.com",
+          "occurrences": 5
+        },
+        {
+          "domain": "www.bhouse.com.tw",
+          "occurrences": 5
+        },
+        {
+          "domain": "hhh.com.tw",
           "occurrences": 4
         },
         {
@@ -146,7 +154,11 @@
           "occurrences": 4
         },
         {
-          "domain": "hhh.com.tw",
+          "domain": "www.youtube.com",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.order.com.tw",
           "occurrences": 3
         },
         {
@@ -160,18 +172,6 @@
         {
           "domain": "decomyplace.com",
           "occurrences": 3
-        },
-        {
-          "domain": "www.ysdaweb.com",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.decorations.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "www.dongsendesign.com",
-          "occurrences": 2
         }
       ],
       "tested_prompt_ids": [
@@ -206,6 +206,57 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "c84d400497d874af",
+      "recommendation_status": "有提及但未確認推薦",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "如果是林口 A7 重劃區的新成屋，交屋後準備裝潢，我會建議不要只比較「設計風格」，而是優先找 有 A7／林口住宅實績、能處理新成屋工程、施工管理透明的設計公司 。 A7 的新成屋常見需求包括： 2 房、3 房的小坪數空間利用。 玄關、餐邊櫃、電視牆與大量收納整合。 建商附贈設備、地板、廚具如何保留或修改。 冷氣、燈光、插座、窗簾與系統櫃整合。 控制預算，避免不必要的木作與裝飾工程。 我整理出以下值得列入第一輪詢價的業者。這是依公開作品、服務項目與在地資訊做的比較名單，不代表已",
+      "platform": "ChatGPT",
+      "prompt_id": "a7-new-home",
+      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
+      "answered_at": "2026-12-11T09:57:33+08:00",
+      "answer_excerpt": "如果是林口 A7 重劃區的新成屋，交屋後準備裝潢，我會建議不要只比較「設計風格」，而是優先找 有 A7／林口住宅實績、能處理新成屋工程、施工管理透明的設計公司 。 A7 的新成屋常見需求包括： 2 房、3 房的小坪數空間利用。 玄關、餐邊櫃、電視牆與大量收納整合。 建商附贈設備、地板、廚具如何保留或修改。 冷氣、燈光、插座、窗簾與系統櫃整合。 控制預算，避免不必要的木作與裝飾工程。 我整理出以下值得列入第一輪詢價的業者。這是依公開作品、服務項目與在地資訊做的比較名單，不代表已經實地查核施工品質或替業者排名。 一、優先比較的 4 家設計公司 1. 寓宇宏空間設計ʏᴏᴜʀ ʜᴏᴍᴇ 優先詢價 地點：林口文化三路一段。 特色：新成屋、預售屋客變、住宅改造。 公開作品有林口 A7 新成屋、奶油風及住宅規劃案例。 適合：希望從格局、收納到整體風格一起規劃的屋主。 官網： yourhome.tw [1] 地圖商家資料：4.8 分，19 則評論。 2. 明象空間設計 優先詢價 地點：桃園龜山區中義路。 特色：新成屋、預售屋客變、中古屋翻新。 設計方向：留白、自然光、簡約材質與生活機能。 另有 3D 空間設計委託服務。 適合：重視設計質感、希望先看空間模擬的屋主。 官網： mxspacedesign.com [2] 地圖商家資料尚無足夠評論，不宜以評分判斷。 3. 晨陽室內設計（晨陽共好機構） A7 實績優先 地點：龜山樂善三路設有林口辦公室。 特色：公開 A7 建案相關住宅規劃案例。 可查案例：新潤翡麗、富來舞綻、大亮．泊、欣時代。 服務包含新成屋、預售屋客變、住宅裝修及工程整合。 適合：希望比較同區建案格局、坪效與施工規劃的屋主。 官網： chen-yang.com.tw [3] A7 作品： 新潤翡麗案例 [4] 、 富來舞綻案例 [5] A7 在地案例是這家最值得優先研究的地方。 4. UC設計 地點：新北市林口區民生路22號1樓。 特色：住宅空間規劃、整體裝修、自有木工團隊。 官網列出建築室內設計乙級、建築室內裝修工程管理乙級專業證照。 適合：重視木作細節、施工整合及收納客製化的屋主。 官網： ucdesign.com.tw [6] 電話：0975-332-223 官網有作品集，但部分作品資料仍顯示建置中，建議索取完整完工案例。 以上資訊可分別從業者官方網站與公開商家資料核對。特別提醒：業者展示的 3D 圖不等於完工品質，最好要求看實際完工照片及現場案例。 二、四家公司的地理位置 以下地圖標示可查到的公司位置，方便安排一次拜訪兩至三家。 A7、林口室內設計公司位置 重設檢視 展開地圖 寓宇宏空間設計ʏᴏᴜʀ ʜᴏᴍᴇ ★ 4.8 · Interior designer 已關閉 明象空間設計 Interior designer 已關閉 晨陽室內設計 林口辦公室 ★ 5 · Interior designer 已關閉 UC設計 ★ 5 · Interior designer 已關閉 三、這幾家公司應該怎麼比較？ 我建議四家都拿同一份需求與平面圖詢價，不要只問「一坪多少錢」。 比較項目 應確認的內容 設計費 每坪多少？是否可折抵工程款？ 工程預算 是否含水電、油漆、木作、燈具？ 收納規劃 系統櫃與木作櫃如何搭配？ 施工管理 設計師是否定期到場監工？ 材料規格 板材、五金、油漆品牌是否列明？ 工期 預計多久完工？延遲如何處理？ 保固 防水、水電、木作各保固多久？ 付款方式 是否依工程進度分期付款？ 特別要注意：報價單不能只寫「系統櫃一式」、「水電一式」，應要求",
+      "excerpt_truncated": true,
+      "mentions_brand": true,
+      "has_citations": true,
+      "cited_domains": [
+        "findbiz.nat.gov.tw",
+        "www.chen-yang.com.tw",
+        "www.cpami.gov.tw",
+        "www.mxspacedesign.com",
+        "www.ucdesign.com.tw",
+        "yourhome.tw"
+      ]
+    },
+    {
+      "evidence_id": "5dd9c3d325d73817",
+      "recommendation_status": "有提及但未確認推薦",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "林口A7重劃區（桃園市龜山區文化一路、樂善一路一帶）以2至3房的小坪數新成屋為大宗，空間格局高度相似（多為開放式客餐廳、單面或雙面採光、梁柱外露或天花板消防管線較多）。尋找在地的設計公司，不僅能省去跨區車馬費與監工時間，也能直接參考同社區的施工經驗。 以下整理林口、龜山生活圈具代表性且作品涵蓋A7新成屋的設計公司，建議從「預算規模」與「空間需求」切入比較： 林口／龜山在地設計公司比較 設計公司 據點位置 風格與強項特色 適合對象 可驗證來源 三宅一秀空間創藝 新北市林口區文化",
+      "platform": "Gemini",
+      "prompt_id": "a7-new-home",
+      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
+      "answered_at": "2026-12-11T09:57:32+08:00",
+      "answer_excerpt": "林口A7重劃區（桃園市龜山區文化一路、樂善一路一帶）以2至3房的小坪數新成屋為大宗，空間格局高度相似（多為開放式客餐廳、單面或雙面採光、梁柱外露或天花板消防管線較多）。尋找在地的設計公司，不僅能省去跨區車馬費與監工時間，也能直接參考同社區的施工經驗。 以下整理林口、龜山生活圈具代表性且作品涵蓋A7新成屋的設計公司，建議從「預算規模」與「空間需求」切入比較： 林口／龜山在地設計公司比較 設計公司 據點位置 風格與強項特色 適合對象 可驗證來源 三宅一秀空間創藝 新北市林口區文化二路 擅長現代簡約、輕奢風與大坪數豪宅規劃，但在林口重劃區亦有許多中小坪數的精緻收納與光影設計案例。 預算較充裕、重視材質細節與整體氛圍的屋主 設計家 Searchome 專頁 歐德傢俱連鎖事業（林口店） 新北市林口區文化二路 以環保綠建材系統櫃起家，近年整合「Order 優渥設計」提供全室裝修。A7重劃區交屋潮中有大量系統櫃搭配輕裝修的實績。 重視板材無毒認證、追求工期快速與高收納機能的家庭 歐德集團官網 三商美福（林口門市） 新北市林口區文化三路 提供從客變、全室設計到系統家具配置的完整一條龍服務，風格偏英式鄉村、北歐與現代風，報價與保固制度透明。 首次裝修、希望有大型連鎖品牌售後保障的屋主 三商美福官網 羽筑空間設計 桃園市龜山區／林口生活圈 在地深耕團隊，熟悉林口與龜山新成屋格局，擅長北歐風、無印風與小坪數空間放大術，溝通彈性較高。 預算中等、偏好溫馨木質感與高CP值規劃的首購族 幸福空間專頁 （可於站內搜尋「羽筑空間設計」） 晨陽共好機構（晨陽設計） 桃園市蘆竹區（鄰近林口龜山） 桃園地區規模極大的設計公司，在A7重劃區（如遠雄新未來、竹城甲子園等社區）擁有極高市佔率與團購經驗，常推出新成屋成家專案。 希望直接參考「同建案、同格局」現成設計方案與團購優惠的屋主 晨陽設計官網 A7新成屋挑選設計公司的 4 個評估重點 檢視「同社區或相似格局」實績 A7許多建案（如樂善一路、文桃路周邊）的室內實坪約在 15～25 坪之間。洽談時直接詢問設計師是否有做過「A7同建案」的案例，能快速確認他們對該建案 消防灑水頭高度、冷氣室外機位置、弱電箱配置 的熟悉度。 確認「新成屋輕裝修」的接案門檻 新成屋不需要動到水電管線重拉與泥作防水，工程集中在「天花板包管、木作/系統櫃、油漆跳色、超耐磨木地板」。部分純設計公司設有「最低工程款門檻（例如 80 萬或 100 萬以上）」，若預算在 50～80 萬之間，選擇 具備設計能力的系統櫃品牌 （如歐德、三商美福）或 在地統包型設計工作室 會更符合效益。 查核「雙證照」與合約保障 在內政部國土管理署的系統中，確認該公司具備「建築物室內裝修業登記證」（同時擁有設計與施工資格為佳），避免遇到無照個人工作室在施工中途追加預算或延宕工期。 查詢入口： 內政部國土管理署－室內裝修業登記資料查詢 比對報價單的「計價單位」與「保固年限」 至少邀請 2～3 家進行丈量與初步提案。比較報價單時，注意系統櫃板材品牌（如 Egger、Krono）、五金鉸鏈（如 Blum）、油漆品牌（如得利、虹牌），以及是否清楚列明「設計費、工程管理費（通常為總工程款 5%～10%）」與完工後的保固期限。 針對A7新成屋裝潢規劃，你可以進一步確認： 整理A7兩房與三房新成屋的裝潢預算分配建議 列出新成屋交屋驗屋與設計師丈量的配合時機 建立新成屋簽約前必問設計公司的核對清單",
+      "excerpt_truncated": false,
+      "mentions_brand": true,
+      "has_citations": true,
+      "cited_domains": [
+        "cc-interior.com",
+        "hhh.com.tw",
+        "www.chen-yang.com.tw",
+        "www.google.com",
+        "www.ho-indesign.com",
+        "www.home33.com.tw",
+        "www.keidesign.com.tw",
+        "www.mobile01.com",
+        "www.mrturnkey.com.tw",
+        "www.nlma.gov.tw",
+        "www.order.com.tw",
+        "www.youtube.com",
+        "yourhome.tw"
+      ]
+    },
     {
       "evidence_id": "8bb0b1b792280523",
       "recommendation_status": "未提及晨陽",
@@ -1364,14 +1415,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 28,
+      "pending": 1,
+      "stored": 29,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 27,
+      "pending": 0,
+      "stored": 28,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1385,13 +1436,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-11",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-11",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-11",
@@ -1506,14 +1557,14 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
-            "mentions": 1,
-            "direct_citations": 1
+            "samples": 3,
+            "mentions": 2,
+            "direct_citations": 2
           },
           "Gemini": {
-            "samples": 2,
-            "mentions": 0,
-            "direct_citations": 0
+            "samples": 3,
+            "mentions": 1,
+            "direct_citations": 1
           },
           "Perplexity": {
             "samples": 0,
