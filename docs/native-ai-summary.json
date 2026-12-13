@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-14",
   "window_end": "2026-12-13",
-  "generated_at": "2026-12-13T04:35:38+08:00",
-  "total_samples": 55,
+  "generated_at": "2026-12-13T09:31:37+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 30,
+        "pending": 1,
+        "stored": 31,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-12",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-13",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -53,6 +53,10 @@
           "occurrences": 4
         },
         {
+          "domain": "www.money101.com.tw",
+          "occurrences": 3
+        },
+        {
           "domain": "yourhome.tw",
           "occurrences": 3
         },
@@ -79,10 +83,6 @@
         {
           "domain": "www.yixin.studio",
           "occurrences": 3
-        },
-        {
-          "domain": "tanxin.space",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -100,26 +100,26 @@
     },
     {
       "platform": "Gemini",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 29,
+        "pending": 0,
+        "stored": 30,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 5,
       "direct_domain_citations": 1,
-      "answers_with_sources": 22,
-      "last_sample_date": "2026-12-12",
+      "answers_with_sources": 23,
+      "last_sample_date": "2026-12-13",
       "competitor_candidates": [],
       "cited_domains": [
         {
-          "domain": "www.100.com.tw",
-          "occurrences": 15
+          "domain": "www.pro360.com.tw",
+          "occurrences": 16
         },
         {
-          "domain": "www.pro360.com.tw",
-          "occurrences": 14
+          "domain": "www.100.com.tw",
+          "occurrences": 16
         },
         {
           "domain": "www.yixin.studio",
@@ -138,6 +138,10 @@
           "occurrences": 5
         },
         {
+          "domain": "www.youtube.com",
+          "occurrences": 4
+        },
+        {
           "domain": "hhh.com.tw",
           "occurrences": 4
         },
@@ -152,10 +156,6 @@
         {
           "domain": "www.lihaocreator.com",
           "occurrences": 4
-        },
-        {
-          "domain": "www.youtube.com",
-          "occurrences": 3
         },
         {
           "domain": "www.order.com.tw",
@@ -206,6 +206,51 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "20b38893fb8c50dd",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "renovation-cost",
+      "prompt": "2026年台灣住宅老屋翻新每坪預算如何評估？請引用施工實例或業者公開資料。",
+      "answered_at": "2026-12-13T09:31:33+08:00",
+      "answer_excerpt": "2026 年台灣住宅老屋翻新：每坪預算與工程成本評估 2026 年台灣住宅老屋翻新，建議不要只用「每坪裝潢多少錢」估算，而是先區分 基礎工程、設備更新、室內裝修及家具家電 。 如果是屋齡 20～40 年的中古住宅，初步規劃可以採用以下預算： 2026 年老屋翻新初估行情 NT$8～18 萬 每坪，依工程範圍、屋況及材料等級而異 翻新程度 每坪預算 局部翻新、保留多數管線 4～7 萬元 中度翻新、局部水電更新 7～10 萬元 全室翻新、水電及廚衛更新 10～15 萬元 深度翻新、老屋全面整修 15～20 萬元以上 以上為前期抓預算的參考區間，不是統一市場成交價；家具家電、設計監工及特殊結構工程是否包含，必須另外確認。 這個區間與 2026 年 WOTEL、OPEN Design 及 PRO360 公開的老屋翻修行情大致相符。尤其屋齡超過 30 年時，水電、防水、排水及其他隱蔽工程會明顯影響總價。 [1, 2, 3] 一、依屋齡評估翻新預算 屋齡只是初步指標，真正決定預算的是管線材質、漏水情況、結構及過去是否曾經整修。 房屋狀況 建議預算 主要工程 10～20 年 5～9 萬/坪 油漆、地板、廚衛局部更新 20～30 年 8～13 萬/坪 水電檢修、衛浴防水、廚房更新 30～40 年 10～18 萬/坪 水電重拉、排水更新、泥作、防水 40 年以上 12～20 萬以上/坪 全室拆除、管線重做、壁癌及結構檢查 這是預算規劃用的分級，不代表每個同屋齡房屋都必須做到相同程度。Money101 在 2026 年 11 月公布的老屋翻修資料，也提出 20～30 年約 7～15 萬、30～40 年約 10～18 萬、40 年以上約 12～20 萬以上的參考區間。 [4, 1] 二、工程項目拆解：錢究竟花在哪裡？ 以 30 年以上的老公寓為例，建議將工程拆成以下項目，而不是只看設計公司提供的總價。 工程項目 參考費用 拆除及廢棄物清運 8～18 萬 全室水電更新 25～50 萬 浴室及陽台防水 8～18 萬 泥作、地磚及牆面 13～30 萬 木作、天花板及隔間 25～50 萬 油漆及壁面處理 8～15 萬 廚具及衛浴設備 15～40 萬 燈具及系統家具 8～30 萬 以上為公開行情整理的 30 坪住宅費用示例，並非每個項目都必須施作；不同項目有不同計價單位，不能將各項最高值直接視為一般工程報價。 [5, 2] 三個最容易低估的工程 1. 水電管線 老舊電線、給水管及排水管，可能需要全面更新。PRO360 公開資料列出的水電改造行情約為每坪 9,000～12,000 元。 [3] 2. 浴室防水及泥作 浴室若有滲漏，通常需要拆除舊地磚、重新施作防水、試水及泥作。不能只用表面填縫取代完整防水工程。 3. 壁癌、漏水及外牆問題 必須先確認水源是外牆、窗框、管線或樓上滲漏，再決定修繕方式。若只重新批土、油漆，可能很快復發。 三、公開業者資料與施工成本案例 以下列出可以用來核對報價的公開資料： 案例 A：PRO360 達人網公開工程行情 室內裝潢工程：約 6～12 萬元／坪以上。 室內設計費：約 4,500～12,000 元／坪。 監工費：約工程款 5～10%。 水電改造：約 9,000～12,000 元／坪。 這些是平台整理的服務行情，不是單一住宅的完工結算金額。 [3] 案例 B：OPEN Design 2026 年公開工程資料 全室翻新：約 10～20 萬元／坪。 水電管線更新：約 8,000～15,000 元／坪。 浴室防水：約 3～8 萬元／間。 配電箱及電力容量",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "howroom.tw",
+        "www.money101.com.tw",
+        "www.openworld.tv",
+        "www.pro360.com.tw",
+        "www.wotel.com.tw"
+      ]
+    },
+    {
+      "evidence_id": "3ca27b56190e94cd",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "renovation-cost",
+      "prompt": "2026年台灣住宅老屋翻新每坪預算如何評估？請引用施工實例或業者公開資料。",
+      "answered_at": "2026-12-13T09:31:32+08:00",
+      "answer_excerpt": "2026年台灣住宅老屋翻新每坪預算，受缺工、原物料上漲與碳費制度實施影響，整體營建與裝修成本較往年上揚約 8% 至 15%。依室內設計與工程平台（如幸福空間、100室內設計、PULO裝潢平台）公開報價及業界施工標準，目前每坪基礎工程至完整裝修的預算區間如下（不含家電、活動家具與設計費）： 一、 2026年老屋翻新每坪預算分級表 翻新程度 每坪預算區間 (新台幣) 適用屋況與施工重點 輕度翻新 7萬 – 10萬元 / 坪 屋齡 15–20 年 ，格局不變。重點在於局部水電線路更新、全室油漆粉刷、超耐磨木地板鋪設、局部系統櫃與衛浴設備表面換新。 中度翻新 11萬 – 15萬元 / 坪 屋齡 20–30 年 ，局部格局微調。包含全室水電管線重拉、冷氣排水與銅管更新、廚具與衛浴打除重作（含防水工程）、鋁門窗更換（氣密窗）及基礎木作天花板。 深度翻新 16萬 – 22萬元以上 / 坪 屋齡 30 年以上 或結構老化嚴重。包含全室拆除見底（含地坪見底重鋪）、格局大幅變更、鋼筋外露補強、外牆與陽台防水重作、全熱交換器/吊隱式冷氣管線配置、訂製木作與高端建材。 (註：若位於雙北地區，因廢棄物清運費高、工資較高及大樓施工時間受限，每坪單價通常需再上浮約 10%–15%；設計費則另計，市場行情約為每坪 4,000 至 8,000 元，監工費約為總工程款的 5%–10%。) 二、 關鍵工程項目與業者公開單價參考 在老屋翻新預算中，「基礎工程」通常佔總預算的 50% 至 65% ，是最不可壓縮的成本。根據裝潢媒合平台與統包業者公開報價單彙整，主要單項行情如下： 拆除與清運工程： 全室拆除見底（含地磚、壁磚、舊廚衛及木作）約 1.2萬 – 1.8萬元 / 坪 。2026年受合法土資場與廢棄物處理費調漲影響，單車清運費已普遍來到 1.5萬 – 2.2萬元/車。 水電管線重拉： 全室電線抽換（含無熔絲開關箱更新、新增迴路）約 2,500 – 4,000元 / 坪 ；給排水管更新（冷熱水管改不鏽鋼壓接管）依衛浴數量計，單間衛浴管線更新約 3.5萬 – 5萬元 。 泥作與防水工程： 單間衛浴打除見底、防水層施作（含試水測試）、貼磚及基礎衛浴設備安裝，合計約 15萬 – 22萬元 / 間 ；全室地坪整平與鋪設磁磚約 6,500 – 9,500元 / 坪 。 鋁門窗工程： 更換隔音氣密窗（含乾式或濕式施工、5+5mm膠合玻璃），每才單價約 650 – 1,100元 ，一般三房兩廳全室換窗總價約 12萬 – 25萬元 。 三、 業界實際施工案例參考（依公開案例彙整） 以下為台灣設計公司與統包平台公開的近期實際完工決算案例（僅計工程與裝修費，不含家電與軟裝）： 案例 A（中度翻新｜新北市板橋區 28年電梯華廈） 室內坪數： 25 坪（3房2廳2衛） 施工內容： 拆除一房擴大客廳、全室水電重拉、2間衛浴全室打除重作防水與貼磚、更換全室氣密窗、平釘天花板、系統衣櫃與廚具更新。 實際工程總價： 約 345 萬元 （平均 13.8 萬元 / 坪 ）。 案例 B（深度翻新｜台北市大安區 38年老公寓） 室內坪數： 22 坪（2房2廳1衛） 施工內容： 室內全面見底拆除、陽台外推復原與外牆防水、樓板局部碳纖維補強、水電管線全室更新、配置吊隱式除濕機與冷氣、超耐磨木地板及大量客製化木作收納。 實際工程總價： 約 420 萬元 （平均 19.1 萬元 / 坪 ）。 案例 C（輕中度翻新｜台中市西屯區 18年大樓） 室內坪數： 30 坪（3房2廳2衛） 施工內容： 保留原有地磚與衛浴格局，僅更換衛浴設備與",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "frich-design.com.tw",
+        "goodlivingnotes.com",
+        "hcdesign.com.tw",
+        "livinglife.com.tw",
+        "www.100.com.tw",
+        "www.dotbrand.design",
+        "www.pro360.com.tw",
+        "www.youtube.com"
+      ]
+    },
     {
       "evidence_id": "c765e3d802456552",
       "recommendation_status": "未提及晨陽",
@@ -1376,14 +1421,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 30,
+      "pending": 1,
+      "stored": 31,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 29,
+      "pending": 0,
+      "stored": 30,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1397,13 +1442,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-13",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-13",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-13",
@@ -1693,12 +1738,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
