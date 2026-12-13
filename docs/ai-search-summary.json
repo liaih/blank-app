@@ -4,9 +4,9 @@
   "not_chatgpt": true,
   "not_perplexity": true,
   "search_verified_by": "原生 Gemini: groundingMetadata；自建 RAG: 外部網頁搜尋來源與 AI 回答明確引用網址",
-  "window_start": "2026-11-13",
-  "window_end": "2026-12-12",
-  "last_responded_date": "2026-12-13",
+  "window_start": "2026-11-14",
+  "window_end": "2026-12-13",
+  "last_responded_date": "2026-12-14",
   "model": "gemini-2.5-flash-lite / gemini-3.8-flash / gemini-3.5-flash-lite + external retrieval (by cohort)",
   "source_types": {
     "native_gemini_google_grounding": {
@@ -15,18 +15,28 @@
       "direct_domain_citations": 0
     },
     "custom_live_web_rag": {
-      "samples": 68,
+      "samples": 71,
       "mentions": 4,
       "direct_domain_citations": 3
     }
   },
-  "sample_count": 68,
+  "sample_count": 71,
   "brand_mentioned": 4,
   "own_domain_direct_cited": 3,
   "competitor_candidates": [
     {
       "name": "築岳空間設計",
       "occurrences": 9,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "寓宇宏空間設計",
+      "occurrences": 5,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "水設室內設計",
+      "occurrences": 5,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
@@ -50,18 +60,13 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "寓宇宏空間設計",
-      "occurrences": 4,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
       "name": "三月木室內設計",
       "occurrences": 4,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "水設室內設計",
-      "occurrences": 4,
+      "name": "feeling室內設計",
+      "occurrences": 3,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
@@ -85,17 +90,27 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
+      "name": "居然空間設計",
+      "occurrences": 2,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "質光空間設計",
+      "occurrences": 2,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "默覺室內設計",
+      "occurrences": 2,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
       "name": "雅和室內設計",
       "occurrences": 2,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
       "name": "森雅空間設計",
-      "occurrences": 2,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "feeling室內設計",
       "occurrences": 2,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
@@ -140,37 +155,22 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "寬月室內設計",
+      "name": "心之所向室內設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "亞維空間設計",
+      "name": "翔騏空間設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "張馨室內設計",
+      "name": "賀澤室內設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "萬寶隆空間設計",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "御坊室內設計",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "歐德傢俱-室內設計",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "竟然空間設計",
+      "name": "吾他川室內設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     }
@@ -178,7 +178,7 @@
   "prompts": [
     {
       "id": "a7-new-home",
-      "samples": 7,
+      "samples": 8,
       "mentions": 3,
       "direct_domain_citations": 3
     },
@@ -208,7 +208,7 @@
     },
     {
       "id": "taichung-condo",
-      "samples": 7,
+      "samples": 8,
       "mentions": 1,
       "direct_domain_citations": 0
     },
@@ -232,7 +232,7 @@
     },
     {
       "id": "zhubei-engineer",
-      "samples": 5,
+      "samples": 6,
       "mentions": 0,
       "direct_domain_citations": 0
     }
