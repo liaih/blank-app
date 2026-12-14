@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-16",
   "window_end": "2026-12-15",
-  "generated_at": "2026-12-15T06:11:26+08:00",
-  "total_samples": 55,
+  "generated_at": "2026-12-15T07:20:54+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 32,
+        "pending": 1,
+        "stored": 33,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-14",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-15",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -37,6 +37,14 @@
           "occurrences": 6
         },
         {
+          "domain": "www.city-design.com.tw",
+          "occurrences": 5
+        },
+        {
+          "domain": "www.shengt.com.tw",
+          "occurrences": 4
+        },
+        {
           "domain": "law.moj.gov.tw",
           "occurrences": 4
         },
@@ -45,8 +53,16 @@
           "occurrences": 4
         },
         {
-          "domain": "www.city-design.com.tw",
-          "occurrences": 4
+          "domain": "www.yixin.studio",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.dongsendesign.com",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.desys.com.tw",
+          "occurrences": 3
         },
         {
           "domain": "www.money101.com.tw",
@@ -67,22 +83,6 @@
         {
           "domain": "ycid.com.tw",
           "occurrences": 3
-        },
-        {
-          "domain": "cloudbm.nlma.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "appeal.cpc.ey.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "woyu.medalink.ai",
-          "occurrences": 3
-        },
-        {
-          "domain": "buyhouse.tw",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 31,
+        "pending": 0,
+        "stored": 32,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 5,
       "direct_domain_citations": 1,
-      "answers_with_sources": 22,
-      "last_sample_date": "2026-12-14",
+      "answers_with_sources": 23,
+      "last_sample_date": "2026-12-15",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -120,6 +120,10 @@
         {
           "domain": "www.100.com.tw",
           "occurrences": 16
+        },
+        {
+          "domain": "www.yixin.studio",
+          "occurrences": 10
         },
         {
           "domain": "www.mobile01.com",
@@ -158,19 +162,15 @@
           "occurrences": 3
         },
         {
-          "domain": "www.yixin.studio",
-          "occurrences": 3
-        },
-        {
           "domain": "chisun-design.com",
           "occurrences": 3
         },
         {
-          "domain": "livinglife.com.tw",
+          "domain": "showdesign.com.tw",
           "occurrences": 2
         },
         {
-          "domain": "www.dotbrand.design",
+          "domain": "tanxin.space",
           "occurrences": 2
         }
       ],
@@ -206,6 +206,52 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "c098ca0507665b74",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "tainan-renovation",
+      "prompt": "台南舊屋翻新，有哪些室內設計公司具住宅翻修作品？請給可查證的案例來源。",
+      "answered_at": "2026-12-15T07:20:48+08:00",
+      "answer_excerpt": "在台南進行舊屋翻新時，常見屋齡 30 至 40 年以上的透天厝或街屋，翻修重點多集中在 動線重整、採光與通風改善、管線與結構補強 等面向。以下整理具台南住宅或老屋翻新案例且可於公開網頁查證的公司與作品來源： 可查證案例的公司與來源 公司／品牌名稱 案例重點與特色 可查證來源 一新設計 專注台南老屋全屋翻新與透天改造，公開案例包含「北區邱宅」（30 年以上三層透天，調整動線、拆除頂樓石棉瓦改玻璃採光罩、重整格局與衛浴管線）、「善化王宅」（44 年老宅改自住宅）、「永康張宅」（近 40 年透天孝親改造）等，並標註工期與改造前後對照。 一新設計官網首頁案例總覽 、 北區邱宅翻新案例 秀空間設計 作品集收錄老屋翻新類別，包含台南南化寵物友善室內設計、善化透天老屋翻新、新市 30 年透天老屋翻新等案例。 秀空間設計老屋翻新作品 添心設計 作品集涵蓋台南與高雄的住宅設計、老屋翻新、小宅收納與透天改造案例。 添心設計住宅與老屋翻新作品集 俊辰有限公司 具宅修工程背景，作品總覽收錄台南老屋翻修、裝潢與空間設計相關工程實績。 俊辰有限公司作品總覽 三宅一秀 設計媒體報導其台南市 37 年私宅翻新計畫，著重結構補強與消防設備強化，並重整居住空間。 SHOWHOUSE 設計媒體專文 挑選台南舊屋翻新團隊的查核重點 查看「改造前／施工中／完工後」紀錄： 舊屋翻新若只看美照，較難評估水電管線更新、壁癌/漏水處理與隔間拆除後的實際體質；優先參考像一新設計「北區邱宅」這類完整呈現格局調整與施工細節的案例。 確認透天與老屋特有工項： 台南不少老透天或街屋涉及長型格局採光不足、頂樓舊式浪板或石棉瓦、衛浴通風不良或結構安全評估，簽約前可向設計團隊確認是否涵蓋結構/水電評估與相關工程管理。 釐清設計與施工分工： 有些公司採設計與工程統包一併處理，有些則偏重設計規劃或特定工種整合，建議依自身預算與監工時間需求比對合約範圍。 若想進一步縮小範圍，可以從以下方向繼續： 整理台南透天老屋翻新常見預算與工期重點 比較設計公司與統包工程的適合情境",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "showdesign.com.tw",
+        "tanxin.space",
+        "www.chunchen13159.com.tw",
+        "www.showhouse-design.com",
+        "www.yixin.studio"
+      ]
+    },
+    {
+      "evidence_id": "3bfec7010ac227bd",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "tainan-renovation",
+      "prompt": "台南舊屋翻新，有哪些室內設計公司具住宅翻修作品？請給可查證的案例來源。",
+      "answered_at": "2026-12-15T07:20:48+08:00",
+      "answer_excerpt": "台南有幾家室內設計公司，確實能找到公開的 住宅老屋翻新、透天整棟翻修或中古屋改造案例 。我建議不要只看裝潢照片，而是優先看有沒有公開屋齡、坪數、施工前後照片、格局圖及工程紀錄。 以下整理出 7 個值得列入初選的品牌，並區分「有完工案例」與「只有設計示意」，避免把效果圖誤當成實際施工成果。 一、台南住宅舊屋翻新公司與可查證案例 1. 一新設計 有多件完工住宅案例 台南永康、東區、北區 代表案例：永康張宅 ：近 40 年透天、3 層樓、室內約 40 坪，為退休父母重新規劃生活機能。 代表案例：永康陳宅 ：約 40 年透天，處理壁癌、水電更新、採光與通風。 代表案例：東區辜宅 ：30 年透天、4 層樓，重新安排車庫、客廳、廚房及臥室配置。 **可查證內容：**有改造前後照片、平面圖與施工紀錄。 案例來源： 一新設計官方作品案例 [1] 。 這家公司值得留意的地方是案例不只有美化，還有老屋生活機能與整棟樓層配置的重新安排。 2. 德恩室內裝修設計 有老屋實際翻修紀錄 台南佳里 代表案例：佳里 60 年透天 ：處理老屋結構、鋼構樓層、管線及防水。 代表案例：樓梯轉向老屋 ：調整樓梯位置，改善一樓空間格局。 代表案例：50 年磚造老屋 ：結構補強後改造成樓中樓。 **可查證內容：**官方作品頁有施工問題、改造內容及案例照片。 案例來源： 德恩官方老屋翻修案例 [2] 史丹利樂福實地參訪：60年透天翻修，含63張實拍照片 [3] 如果房子有壁癌、白蟻、漏水、樓板或結構問題，這家公司可以列入詢價名單。 3. 聖德室內裝修設計 有住宅老屋翻新作品 台南市 公開作品包括： 台南蘇宅 ：51～80 坪，4 房 2 廳 4 衛，老屋翻新。 佳里祖孫宅 ：41～50 坪，5 房 2 廳 3 衛，老屋翻新。 貓宅 ：21～30 坪，2 房 2 廳 1 衛，老屋翻新。 案例來源： 聖德室內裝修設計官方作品錦集 [4] 聖德老屋翻新作品分類 [5] 可以特別要求公司提供上述案例的完工照片，以及水電、防水與泥作工程範圍。 4. 森德室內設計 有台南住宅翻新案例 台南北區 home.housetube.tw 代表案例：《灰歸》 ：台南北區老屋翻新，現代灰階親子宅。 設計保留原住宅的部分骨架，重新整理生活動線與空間。 **可查證內容：**官方案例頁有地點、住宅作品分類及設計理念。 案例來源： 森德室內設計：《灰歸》台南老屋翻新案例 [6] 。 5. 冬森室內設計 有住宅老屋翻新案例 台南安南區 dongsendesign.com 代表案例：《旭禾》 ：台南安南區，20 坪，3 房 2 廳 1 衛。 屋主原本只有兩間臥室，因孩子成長需要分房而重新規劃。 以輕隔間重新安排餐廳及公共空間。 **可查證內容：**官方案例有坪數、格局、所在地與設計說明。 案例來源： 冬森室內設計：《旭禾》住宅老屋翻新 [7] 。 6. 城藝室內裝修 有住宅翻新實例 台南住宅案例 mobile01.com 代表案例：台南 21 坪單層住宅翻新 。 改善原有格局與收納問題，規劃落塵區、懸浮鞋櫃及收納牆。 客廳整合隱藏式佛堂與寵物活動空間。 案例獲得 2023 NOVUM 設計獎銅獎（以公司公開案例資訊為據）。 案例來源： 城藝官方案例：台南單層住宅翻新設計 [8] 。 這個案例比較適合想改善既有公寓或單層住宅格局、收納與生活機能的屋主。 7. LUMOS 路莫斯 台南住宅設計 uncolored.tw 官方有整理台南住宅作品集。 公開作品包含行樂日和、北安公園、皇龍大砌等。 但目前找到的作品索引沒有充分標明哪些是",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "cent.com.tw",
+        "deen.wmf.com.tw",
+        "www.city-design.com.tw",
+        "www.desys.com.tw",
+        "www.dongsendesign.com",
+        "www.lumosmagiclumos.com",
+        "www.shengt.com.tw",
+        "www.stanleylove.com.tw",
+        "www.yixin.studio"
+      ]
+    },
     {
       "evidence_id": "91de3817fe1aaf16",
       "recommendation_status": "未提及晨陽",
@@ -1379,14 +1425,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 32,
+      "pending": 1,
+      "stored": 33,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 31,
+      "pending": 0,
+      "stored": 32,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1400,13 +1446,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-15",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-15",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-15",
@@ -1580,12 +1626,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 1,
+            "samples": 2,
             "mentions": 0,
             "direct_citations": 0
           },
