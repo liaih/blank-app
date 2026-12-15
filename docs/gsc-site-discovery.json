@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-14T10:00:00+08:00",
+  "generated_at": "2026-12-15T15:45:44+08:00",
   "source": "私人 GSC page 維度的每日已存檔資料，無新增外部 API 呼叫",
   "scope": "已授權官網的 NEWS／開箱頁面；只涵蓋 GSC 已回傳的 page 維度，非全站無限制爬取",
-  "last_gsc_day": "2026-12-10",
+  "last_gsc_day": "2026-12-11",
   "current_period": {
-    "from": "2026-11-13",
-    "to": "2026-12-10"
+    "from": "2026-11-14",
+    "to": "2026-12-11"
   },
   "previous_period": {
-    "from": "2026-10-16",
-    "to": "2026-11-12"
+    "from": "2026-10-17",
+    "to": "2026-11-13"
   },
   "days_covered": 56,
   "daily_page_rows_truncated": false,
   "not_query_page_confirmation": true,
   "not_html_generated": true,
   "not_article_quality_proof": true,
-  "total_candidate_pages": 277,
+  "total_candidate_pages": 279,
   "pages": [
     {
       "id": "seo-yunjiang-331",
@@ -26,15 +26,15 @@
       "existing_improvement_task": true,
       "current": {
         "clicks": 30.0,
-        "impressions": 736.0,
-        "ctr": 0.04076,
-        "position": 7.67
+        "impressions": 746.0,
+        "ctr": 0.04021,
+        "position": 7.73
       },
       "previous": {
-        "clicks": 52.0,
-        "impressions": 1422.0,
-        "ctr": 0.03657,
-        "position": 8.7
+        "clicks": 51.0,
+        "impressions": 1366.0,
+        "ctr": 0.03734,
+        "position": 8.69
       },
       "status": "檢查流量下滑原因",
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
@@ -49,16 +49,16 @@
       "title": "新北都會心臟地帶，土城區「金城舞」NO2 都心花園 | 精業建設、茂德機構 | 晨陽共好機構",
       "existing_improvement_task": false,
       "current": {
-        "clicks": 5.0,
-        "impressions": 586.0,
-        "ctr": 0.00853,
-        "position": 8.95
+        "clicks": 4.0,
+        "impressions": 603.0,
+        "ctr": 0.00663,
+        "position": 8.92
       },
       "previous": {
-        "clicks": 2.0,
-        "impressions": 462.0,
-        "ctr": 0.00433,
-        "position": 8.17
+        "clicks": 3.0,
+        "impressions": 467.0,
+        "ctr": 0.00642,
+        "position": 8.11
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -74,15 +74,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 3.0,
-        "impressions": 569.0,
-        "ctr": 0.00527,
-        "position": 8.58
+        "impressions": 577.0,
+        "ctr": 0.0052,
+        "position": 8.44
       },
       "previous": {
         "clicks": 4.0,
-        "impressions": 361.0,
-        "ctr": 0.01108,
-        "position": 9.9
+        "impressions": 360.0,
+        "ctr": 0.01111,
+        "position": 9.93
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -98,15 +98,15 @@
       "existing_improvement_task": true,
       "current": {
         "clicks": 4.0,
-        "impressions": 567.0,
-        "ctr": 0.00705,
-        "position": 8.13
+        "impressions": 572.0,
+        "ctr": 0.00699,
+        "position": 8.21
       },
       "previous": {
         "clicks": 2.0,
-        "impressions": 351.0,
-        "ctr": 0.0057,
-        "position": 8.77
+        "impressions": 357.0,
+        "ctr": 0.0056,
+        "position": 8.72
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -122,39 +122,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 8.0,
-        "impressions": 524.0,
-        "ctr": 0.01527,
-        "position": 7.5
-      },
-      "previous": {
-        "clicks": 15.0,
-        "impressions": 740.0,
-        "ctr": 0.02027,
-        "position": 7.56
-      },
-      "status": "檢查流量下滑原因",
-      "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-534",
-      "path": "news-content.php?id=534",
-      "url": "https://chen-yang.com.tw/news-content.php?id=534",
-      "title": "新竹縣竹北市「喬立 TIMELESS」質感現代風宅邸｜竹北室內設計裝修｜晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 7.0,
-        "impressions": 373.0,
-        "ctr": 0.01877,
-        "position": 9.73
+        "impressions": 545.0,
+        "ctr": 0.01468,
+        "position": 7.59
       },
       "previous": {
         "clicks": 14.0,
-        "impressions": 427.0,
-        "ctr": 0.03279,
-        "position": 8.81
+        "impressions": 727.0,
+        "ctr": 0.01926,
+        "position": 7.53
       },
       "status": "檢查流量下滑原因",
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
@@ -170,15 +146,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 361.0,
-        "ctr": 0.00277,
-        "position": 8.38
+        "impressions": 369.0,
+        "ctr": 0.00271,
+        "position": 8.46
       },
       "previous": {
         "clicks": 1.0,
-        "impressions": 89.0,
-        "ctr": 0.01124,
-        "position": 8.42
+        "impressions": 87.0,
+        "ctr": 0.01149,
+        "position": 8.53
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -187,70 +163,22 @@
       "title_source": "official_h1"
     },
     {
-      "id": "discovery-news-content-226",
-      "path": "news-content.php?id=226",
-      "url": "https://chen-yang.com.tw/news-content.php?id=226",
-      "title": "崗石古典水岸宅，小檜溪重劃區「昭揚天馳」｜ 立燿建設、昭揚機構｜晨陽共好機構",
+      "id": "discovery-news-content-534",
+      "path": "news-content.php?id=534",
+      "url": "https://chen-yang.com.tw/news-content.php?id=534",
+      "title": "新竹縣竹北市「喬立 TIMELESS」質感現代風宅邸｜竹北室內設計裝修｜晨陽設計",
       "existing_improvement_task": false,
       "current": {
-        "clicks": 2.0,
-        "impressions": 328.0,
-        "ctr": 0.0061,
-        "position": 9.66
+        "clicks": 8.0,
+        "impressions": 369.0,
+        "ctr": 0.02168,
+        "position": 9.64
       },
       "previous": {
-        "clicks": 9.0,
-        "impressions": 565.0,
-        "ctr": 0.01593,
-        "position": 9.15
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-337",
-      "path": "news-content.php?id=337",
-      "url": "https://chen-yang.com.tw/news-content.php?id=337",
-      "title": "桃園高鐵A18「宏普画時代-時尚苑」裝修明亮寬敞的日系宅邸 | 宏普建設 | 晨陽共好機構",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 3.0,
-        "impressions": 322.0,
-        "ctr": 0.00932,
-        "position": 8.88
-      },
-      "previous": {
-        "clicks": 7.0,
-        "impressions": 247.0,
-        "ctr": 0.02834,
-        "position": 8.64
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-432",
-      "path": "news-content.php?id=432",
-      "url": "https://chen-yang.com.tw/news-content.php?id=432",
-      "title": "桃園中路特區核心建案「昭揚大和」打造極簡現代高質感正三房 | 桃園室內設計裝修 | 晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 5.0,
-        "impressions": 318.0,
-        "ctr": 0.01572,
-        "position": 7.97
-      },
-      "previous": {
-        "clicks": 16.0,
-        "impressions": 419.0,
-        "ctr": 0.03819,
-        "position": 8.32
+        "clicks": 14.0,
+        "impressions": 428.0,
+        "ctr": 0.03271,
+        "position": 8.85
       },
       "status": "檢查流量下滑原因",
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
@@ -266,15 +194,87 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 3.0,
-        "impressions": 311.0,
-        "ctr": 0.00965,
-        "position": 9.76
+        "impressions": 341.0,
+        "ctr": 0.0088,
+        "position": 9.77
       },
       "previous": {
         "clicks": 1.0,
-        "impressions": 90.0,
-        "ctr": 0.01111,
-        "position": 9.2
+        "impressions": 91.0,
+        "ctr": 0.01099,
+        "position": 9.27
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-226",
+      "path": "news-content.php?id=226",
+      "url": "https://chen-yang.com.tw/news-content.php?id=226",
+      "title": "崗石古典水岸宅，小檜溪重劃區「昭揚天馳」｜ 立燿建設、昭揚機構｜晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 2.0,
+        "impressions": 326.0,
+        "ctr": 0.00613,
+        "position": 9.66
+      },
+      "previous": {
+        "clicks": 9.0,
+        "impressions": 555.0,
+        "ctr": 0.01622,
+        "position": 9.19
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-432",
+      "path": "news-content.php?id=432",
+      "url": "https://chen-yang.com.tw/news-content.php?id=432",
+      "title": "桃園中路特區核心建案「昭揚大和」打造極簡現代高質感正三房 | 桃園室內設計裝修 | 晨陽設計",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 4.0,
+        "impressions": 307.0,
+        "ctr": 0.01303,
+        "position": 7.96
+      },
+      "previous": {
+        "clicks": 16.0,
+        "impressions": 409.0,
+        "ctr": 0.03912,
+        "position": 8.39
+      },
+      "status": "檢查流量下滑原因",
+      "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-337",
+      "path": "news-content.php?id=337",
+      "url": "https://chen-yang.com.tw/news-content.php?id=337",
+      "title": "桃園高鐵A18「宏普画時代-時尚苑」裝修明亮寬敞的日系宅邸 | 宏普建設 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 3.0,
+        "impressions": 302.0,
+        "ctr": 0.00993,
+        "position": 8.83
+      },
+      "previous": {
+        "clicks": 7.0,
+        "impressions": 262.0,
+        "ctr": 0.02672,
+        "position": 8.79
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -290,63 +290,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 0.0,
-        "impressions": 257.0,
+        "impressions": 258.0,
         "ctr": 0.0,
-        "position": 7.56
+        "position": 7.59
       },
       "previous": {
         "clicks": 3.0,
-        "impressions": 174.0,
-        "ctr": 0.01724,
-        "position": 8.15
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-645",
-      "path": "news-content.php?id=645",
-      "url": "https://chen-yang.com.tw/news-content.php?id=645",
-      "title": "台中南區聚富茵之伴，打造純白木質極簡的居家設計 | 台中室內設計 | 晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 2.0,
-        "impressions": 256.0,
-        "ctr": 0.00781,
-        "position": 8.95
-      },
-      "previous": {
-        "clicks": 2.0,
-        "impressions": 24.0,
-        "ctr": 0.08333,
-        "position": 6.67
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-423",
-      "path": "news-content.php?id=423",
-      "url": "https://chen-yang.com.tw/news-content.php?id=423",
-      "title": "新北泰山「碧瑤一品雋」 工業風質感宅｜新北室內設計裝修｜晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 2.0,
-        "impressions": 249.0,
-        "ctr": 0.00803,
-        "position": 8.0
-      },
-      "previous": {
-        "clicks": 4.0,
-        "impressions": 231.0,
-        "ctr": 0.01732,
-        "position": 8.37
+        "impressions": 169.0,
+        "ctr": 0.01775,
+        "position": 8.06
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -362,39 +314,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 235.0,
-        "ctr": 0.00426,
-        "position": 9.36
+        "impressions": 230.0,
+        "ctr": 0.00435,
+        "position": 9.39
       },
       "previous": {
         "clicks": 0.0,
-        "impressions": 176.0,
-        "ctr": 0.0,
-        "position": 9.14
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-232",
-      "path": "news-content.php?id=232",
-      "url": "https://chen-yang.com.tw/news-content.php?id=232",
-      "title": "竹科門戶首席，新竹東區「美麗華大方」 | 美麗華建設 | 晨陽共好機構",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 1.0,
-        "impressions": 216.0,
-        "ctr": 0.00463,
-        "position": 8.56
-      },
-      "previous": {
-        "clicks": 5.0,
         "impressions": 184.0,
-        "ctr": 0.02717,
-        "position": 8.12
+        "ctr": 0.0,
+        "position": 9.12
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -409,16 +337,40 @@
       "title": "「新橫濱2-夢悅城」，四鐵共構南港15分鐘 | 潤隆建設 | 白天鵝機構 | 甲山林機構 | 晨陽共好機構",
       "existing_improvement_task": false,
       "current": {
-        "clicks": 2.0,
-        "impressions": 215.0,
-        "ctr": 0.0093,
-        "position": 7.65
+        "clicks": 3.0,
+        "impressions": 224.0,
+        "ctr": 0.01339,
+        "position": 7.62
       },
       "previous": {
-        "clicks": 12.0,
-        "impressions": 209.0,
-        "ctr": 0.05742,
-        "position": 6.87
+        "clicks": 11.0,
+        "impressions": 204.0,
+        "ctr": 0.05392,
+        "position": 6.88
+      },
+      "status": "檢查流量下滑原因",
+      "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-143",
+      "path": "news-content.php?id=143",
+      "url": "https://chen-yang.com.tw/news-content.php?id=143",
+      "title": "青埔重劃區A19站，中壢「和洲紅不讓」| 和洲建設 | 新理想行銷 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 1.0,
+        "impressions": 217.0,
+        "ctr": 0.00461,
+        "position": 7.72
+      },
+      "previous": {
+        "clicks": 3.0,
+        "impressions": 105.0,
+        "ctr": 0.02857,
+        "position": 6.6
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -427,22 +379,46 @@
       "title_source": "official_h1"
     },
     {
-      "id": "discovery-news-content-170",
-      "path": "news-content.php?id=170",
-      "url": "https://chen-yang.com.tw/news-content.php?id=170",
-      "title": "絕美雙天井透天，竹北「王喬光知樹」｜崇志建設｜王喬建設｜晨陽共好機構",
+      "id": "discovery-news-content-424",
+      "path": "news-content.php?id=424",
+      "url": "https://chen-yang.com.tw/news-content.php?id=424",
+      "title": "桃園觀音「和境初見」北歐風格宅｜桃園室內設計裝修｜晨陽設計",
       "existing_improvement_task": false,
       "current": {
-        "clicks": 4.0,
-        "impressions": 212.0,
-        "ctr": 0.01887,
-        "position": 9.07
+        "clicks": 0.0,
+        "impressions": 217.0,
+        "ctr": 0.0,
+        "position": 8.88
       },
       "previous": {
-        "clicks": 8.0,
-        "impressions": 246.0,
-        "ctr": 0.03252,
-        "position": 9.02
+        "clicks": 2.0,
+        "impressions": 72.0,
+        "ctr": 0.02778,
+        "position": 9.14
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-390",
+      "path": "news-content.php?id=390",
+      "url": "https://chen-yang.com.tw/news-content.php?id=390",
+      "title": "林口A7建案 | 「大華昇耕」格局設計提案 | 林口室內設計裝修 | 晨陽設計",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 3.0,
+        "impressions": 214.0,
+        "ctr": 0.01402,
+        "position": 8.66
+      },
+      "previous": {
+        "clicks": 7.0,
+        "impressions": 215.0,
+        "ctr": 0.03256,
+        "position": 8.55
       },
       "status": "檢查流量下滑原因",
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
@@ -460,13 +436,13 @@
         "clicks": 3.0,
         "impressions": 212.0,
         "ctr": 0.01415,
-        "position": 8.92
+        "position": 8.84
       },
       "previous": {
         "clicks": 5.0,
-        "impressions": 127.0,
-        "ctr": 0.03937,
-        "position": 8.61
+        "impressions": 130.0,
+        "ctr": 0.03846,
+        "position": 8.75
       },
       "status": "檢查流量下滑原因",
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
@@ -475,94 +451,46 @@
       "title_source": "official_h1"
     },
     {
-      "id": "discovery-news-content-143",
-      "path": "news-content.php?id=143",
-      "url": "https://chen-yang.com.tw/news-content.php?id=143",
-      "title": "青埔重劃區A19站，中壢「和洲紅不讓」| 和洲建設 | 新理想行銷 | 晨陽共好機構",
+      "id": "discovery-news-content-232",
+      "path": "news-content.php?id=232",
+      "url": "https://chen-yang.com.tw/news-content.php?id=232",
+      "title": "竹科門戶首席，新竹東區「美麗華大方」 | 美麗華建設 | 晨陽共好機構",
       "existing_improvement_task": false,
       "current": {
-        "clicks": 0.0,
-        "impressions": 210.0,
-        "ctr": 0.0,
-        "position": 7.87
-      },
-      "previous": {
-        "clicks": 3.0,
-        "impressions": 103.0,
-        "ctr": 0.02913,
-        "position": 6.51
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-390",
-      "path": "news-content.php?id=390",
-      "url": "https://chen-yang.com.tw/news-content.php?id=390",
-      "title": "林口A7建案 | 「大華昇耕」格局設計提案 | 林口室內設計裝修 | 晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 2.0,
+        "clicks": 1.0,
         "impressions": 207.0,
-        "ctr": 0.00966,
-        "position": 8.71
-      },
-      "previous": {
-        "clicks": 7.0,
-        "impressions": 216.0,
-        "ctr": 0.03241,
-        "position": 8.55
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-424",
-      "path": "news-content.php?id=424",
-      "url": "https://chen-yang.com.tw/news-content.php?id=424",
-      "title": "桃園觀音「和境初見」北歐風格宅｜桃園室內設計裝修｜晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 0.0,
-        "impressions": 200.0,
-        "ctr": 0.0,
-        "position": 8.96
-      },
-      "previous": {
-        "clicks": 2.0,
-        "impressions": 72.0,
-        "ctr": 0.02778,
-        "position": 9.14
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-445",
-      "path": "news-content.php?id=445",
-      "url": "https://chen-yang.com.tw/news-content.php?id=445",
-      "title": "新北市中和區「弘暉大禧」現代輕奢宅 | 新北室內設計裝修 | 晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 3.0,
-        "impressions": 194.0,
-        "ctr": 0.01546,
-        "position": 9.21
+        "ctr": 0.00483,
+        "position": 8.57
       },
       "previous": {
         "clicks": 5.0,
-        "impressions": 161.0,
-        "ctr": 0.03106,
-        "position": 9.09
+        "impressions": 187.0,
+        "ctr": 0.02674,
+        "position": 8.12
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-170",
+      "path": "news-content.php?id=170",
+      "url": "https://chen-yang.com.tw/news-content.php?id=170",
+      "title": "絕美雙天井透天，竹北「王喬光知樹」｜崇志建設｜王喬建設｜晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 4.0,
+        "impressions": 204.0,
+        "ctr": 0.01961,
+        "position": 9.03
+      },
+      "previous": {
+        "clicks": 8.0,
+        "impressions": 254.0,
+        "ctr": 0.0315,
+        "position": 9.05
       },
       "status": "檢查流量下滑原因",
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
@@ -578,15 +506,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 185.0,
-        "ctr": 0.00541,
-        "position": 8.56
+        "impressions": 192.0,
+        "ctr": 0.00521,
+        "position": 8.68
       },
       "previous": {
         "clicks": 0.0,
-        "impressions": 39.0,
+        "impressions": 40.0,
         "ctr": 0.0,
-        "position": 8.46
+        "position": 8.47
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -602,15 +530,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 183.0,
-        "ctr": 0.00546,
-        "position": 8.8
+        "impressions": 186.0,
+        "ctr": 0.00538,
+        "position": 8.83
       },
       "previous": {
         "clicks": 1.0,
-        "impressions": 133.0,
-        "ctr": 0.00752,
-        "position": 9.62
+        "impressions": 136.0,
+        "ctr": 0.00735,
+        "position": 9.51
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -626,15 +554,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 177.0,
-        "ctr": 0.00565,
-        "position": 9.8
+        "impressions": 171.0,
+        "ctr": 0.00585,
+        "position": 9.86
       },
       "previous": {
         "clicks": 1.0,
-        "impressions": 134.0,
-        "ctr": 0.00746,
-        "position": 9.58
+        "impressions": 124.0,
+        "ctr": 0.00806,
+        "position": 9.46
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -650,15 +578,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 167.0,
-        "ctr": 0.00599,
-        "position": 10.65
+        "impressions": 163.0,
+        "ctr": 0.00613,
+        "position": 10.75
       },
       "previous": {
         "clicks": 7.0,
-        "impressions": 170.0,
-        "ctr": 0.04118,
-        "position": 9.1
+        "impressions": 173.0,
+        "ctr": 0.04046,
+        "position": 9.05
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -674,63 +602,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 159.0,
-        "ctr": 0.00629,
-        "position": 9.35
+        "impressions": 160.0,
+        "ctr": 0.00625,
+        "position": 9.39
       },
       "previous": {
         "clicks": 3.0,
-        "impressions": 171.0,
-        "ctr": 0.01754,
-        "position": 9.83
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-484",
-      "path": "news-content.php?id=484",
-      "url": "https://chen-yang.com.tw/news-content.php?id=484",
-      "title": "新北市板橋區「忠順樂富」北歐風質感宅｜新北設計裝修 | 晨陽設計",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 3.0,
-        "impressions": 157.0,
-        "ctr": 0.01911,
-        "position": 5.93
-      },
-      "previous": {
-        "clicks": 27.0,
-        "impressions": 359.0,
-        "ctr": 0.07521,
-        "position": 5.61
-      },
-      "status": "檢查流量下滑原因",
-      "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-62",
-      "path": "news-content.php?id=62",
-      "url": "https://chen-yang.com.tw/news-content.php?id=62",
-      "title": "與萬坪公園比鄰而居，桃園「宜誠玓瓅」| 宜誠建設 | 晨陽共好機構",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 0.0,
-        "impressions": 157.0,
-        "ctr": 0.0,
-        "position": 10.31
-      },
-      "previous": {
-        "clicks": 0.0,
-        "impressions": 71.0,
-        "ctr": 0.0,
-        "position": 10.89
+        "impressions": 170.0,
+        "ctr": 0.01765,
+        "position": 9.8
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -748,13 +628,85 @@
         "clicks": 1.0,
         "impressions": 157.0,
         "ctr": 0.00637,
-        "position": 9.24
+        "position": 9.23
       },
       "previous": {
         "clicks": 0.0,
-        "impressions": 103.0,
+        "impressions": 105.0,
         "ctr": 0.0,
-        "position": 7.35
+        "position": 7.32
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-62",
+      "path": "news-content.php?id=62",
+      "url": "https://chen-yang.com.tw/news-content.php?id=62",
+      "title": "與萬坪公園比鄰而居，桃園「宜誠玓瓅」| 宜誠建設 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 0.0,
+        "impressions": 150.0,
+        "ctr": 0.0,
+        "position": 10.27
+      },
+      "previous": {
+        "clicks": 0.0,
+        "impressions": 75.0,
+        "ctr": 0.0,
+        "position": 10.95
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-484",
+      "path": "news-content.php?id=484",
+      "url": "https://chen-yang.com.tw/news-content.php?id=484",
+      "title": "新北市板橋區「忠順樂富」北歐風質感宅｜新北設計裝修 | 晨陽設計",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 2.0,
+        "impressions": 140.0,
+        "ctr": 0.01429,
+        "position": 6.01
+      },
+      "previous": {
+        "clicks": 27.0,
+        "impressions": 366.0,
+        "ctr": 0.07377,
+        "position": 5.61
+      },
+      "status": "檢查流量下滑原因",
+      "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-97",
+      "path": "news-content.php?id=97",
+      "url": "https://chen-yang.com.tw/news-content.php?id=97",
+      "title": "緊鄰水岸綠地，高雄楠梓「都市森河畔」| 都市建設 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 1.0,
+        "impressions": 140.0,
+        "ctr": 0.00714,
+        "position": 7.7
+      },
+      "previous": {
+        "clicks": 1.0,
+        "impressions": 25.0,
+        "ctr": 0.04,
+        "position": 4.72
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -770,111 +722,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 143.0,
-        "ctr": 0.00699,
-        "position": 9.07
+        "impressions": 139.0,
+        "ctr": 0.00719,
+        "position": 9.05
       },
       "previous": {
-        "clicks": 4.0,
-        "impressions": 89.0,
-        "ctr": 0.04494,
-        "position": 8.02
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-54",
-      "path": "news-content.php?id=54",
-      "url": "https://chen-yang.com.tw/news-content.php?id=54",
-      "title": "八德大器宅邸「桃大誠」| 桃大機構 | 晨陽共好機構",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 1.0,
-        "impressions": 141.0,
-        "ctr": 0.00709,
-        "position": 9.74
-      },
-      "previous": {
-        "clicks": 4.0,
-        "impressions": 133.0,
-        "ctr": 0.03008,
-        "position": 9.14
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-87",
-      "path": "news-content.php?id=87",
-      "url": "https://chen-yang.com.tw/news-content.php?id=87",
-      "title": "中路特區綠地豪邸，桃園「鴻苑」| 鴻築建設 | 晨陽共好機構",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 0.0,
-        "impressions": 134.0,
-        "ctr": 0.0,
-        "position": 9.13
-      },
-      "previous": {
-        "clicks": 1.0,
-        "impressions": 215.0,
-        "ctr": 0.00465,
-        "position": 8.45
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-275",
-      "path": "news-content.php?id=275",
-      "url": "https://chen-yang.com.tw/news-content.php?id=275",
-      "title": "桃園A18站， 水岸生活宅 「宜誠日日和」 | 華曜建設、宜誠建設 | 晨陽共好機構",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 0.0,
-        "impressions": 133.0,
-        "ctr": 0.0,
-        "position": 9.33
-      },
-      "previous": {
-        "clicks": 2.0,
-        "impressions": 64.0,
-        "ctr": 0.03125,
-        "position": 8.36
-      },
-      "status": "檢查搜尋結果呈現",
-      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
-      "needs_article_review": true,
-      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
-    },
-    {
-      "id": "discovery-news-content-97",
-      "path": "news-content.php?id=97",
-      "url": "https://chen-yang.com.tw/news-content.php?id=97",
-      "title": "緊鄰水岸綠地，高雄楠梓「都市森河畔」| 都市建設 | 晨陽共好機構",
-      "existing_improvement_task": false,
-      "current": {
-        "clicks": 1.0,
-        "impressions": 133.0,
-        "ctr": 0.00752,
-        "position": 7.71
-      },
-      "previous": {
-        "clicks": 1.0,
-        "impressions": 26.0,
-        "ctr": 0.03846,
-        "position": 4.58
+        "clicks": 3.0,
+        "impressions": 92.0,
+        "ctr": 0.03261,
+        "position": 8.24
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -890,15 +746,135 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 0.0,
-        "impressions": 131.0,
+        "impressions": 137.0,
         "ctr": 0.0,
-        "position": 11.39
+        "position": 12.81
       },
       "previous": {
         "clicks": 1.0,
-        "impressions": 101.0,
-        "ctr": 0.0099,
-        "position": 10.0
+        "impressions": 103.0,
+        "ctr": 0.00971,
+        "position": 9.99
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-54",
+      "path": "news-content.php?id=54",
+      "url": "https://chen-yang.com.tw/news-content.php?id=54",
+      "title": "八德大器宅邸「桃大誠」| 桃大機構 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 1.0,
+        "impressions": 137.0,
+        "ctr": 0.0073,
+        "position": 9.71
+      },
+      "previous": {
+        "clicks": 4.0,
+        "impressions": 137.0,
+        "ctr": 0.0292,
+        "position": 9.12
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-87",
+      "path": "news-content.php?id=87",
+      "url": "https://chen-yang.com.tw/news-content.php?id=87",
+      "title": "中路特區綠地豪邸，桃園「鴻苑」| 鴻築建設 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 0.0,
+        "impressions": 137.0,
+        "ctr": 0.0,
+        "position": 9.23
+      },
+      "previous": {
+        "clicks": 1.0,
+        "impressions": 216.0,
+        "ctr": 0.00463,
+        "position": 8.43
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-494",
+      "path": "news-content.php?id=494",
+      "url": "https://chen-yang.com.tw/news-content.php?id=494",
+      "title": "台中豐原區「坤聯富豐原匯」打造兼具高坪效機能的現代質感宅 | 台中室內設計裝修 | 晨陽設計",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 0.0,
+        "impressions": 134.0,
+        "ctr": 0.0,
+        "position": 11.31
+      },
+      "previous": {
+        "clicks": 1.0,
+        "impressions": 27.0,
+        "ctr": 0.03704,
+        "position": 15.67
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-57",
+      "path": "news-content.php?id=57",
+      "url": "https://chen-yang.com.tw/news-content.php?id=57",
+      "title": "沉浸人文咖啡香，台中「惠宇山曦」| 惠宇建設 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 0.0,
+        "impressions": 134.0,
+        "ctr": 0.0,
+        "position": 9.73
+      },
+      "previous": {
+        "clicks": 0.0,
+        "impressions": 23.0,
+        "ctr": 0.0,
+        "position": 9.0
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-275",
+      "path": "news-content.php?id=275",
+      "url": "https://chen-yang.com.tw/news-content.php?id=275",
+      "title": "桃園A18站， 水岸生活宅 「宜誠日日和」 | 華曜建設、宜誠建設 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 0.0,
+        "impressions": 132.0,
+        "ctr": 0.0,
+        "position": 9.33
+      },
+      "previous": {
+        "clicks": 2.0,
+        "impressions": 65.0,
+        "ctr": 0.03077,
+        "position": 8.37
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -914,15 +890,39 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 0.0,
-        "impressions": 126.0,
+        "impressions": 128.0,
         "ctr": 0.0,
-        "position": 8.87
+        "position": 8.76
       },
       "previous": {
         "clicks": 4.0,
-        "impressions": 120.0,
-        "ctr": 0.03333,
-        "position": 10.44
+        "impressions": 124.0,
+        "ctr": 0.03226,
+        "position": 10.47
+      },
+      "status": "檢查搜尋結果呈現",
+      "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
+      "needs_article_review": true,
+      "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
+      "title_source": "official_h1"
+    },
+    {
+      "id": "discovery-news-content-84",
+      "path": "news-content.php?id=84",
+      "url": "https://chen-yang.com.tw/news-content.php?id=84",
+      "title": "桃園高鐵正核心，青埔「昆旺青茵悦」| 昆旺建設 | 晨陽共好機構",
+      "existing_improvement_task": false,
+      "current": {
+        "clicks": 1.0,
+        "impressions": 128.0,
+        "ctr": 0.00781,
+        "position": 11.4
+      },
+      "previous": {
+        "clicks": 1.0,
+        "impressions": 121.0,
+        "ctr": 0.00826,
+        "position": 8.76
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -938,15 +938,15 @@
       "existing_improvement_task": false,
       "current": {
         "clicks": 0.0,
-        "impressions": 122.0,
+        "impressions": 127.0,
         "ctr": 0.0,
-        "position": 10.04
+        "position": 10.02
       },
       "previous": {
         "clicks": 1.0,
         "impressions": 34.0,
         "ctr": 0.02941,
-        "position": 10.59
+        "position": 10.62
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -955,22 +955,22 @@
       "title_source": "official_h1"
     },
     {
-      "id": "discovery-news-content-244",
-      "path": "news-content.php?id=244",
-      "url": "https://chen-yang.com.tw/news-content.php?id=244",
-      "title": "台中蛋黃區， 南區 「大松林裡 」垂直花園純3房 | 大松建設 | 晨陽共好機構",
+      "id": "discovery-news-content-179",
+      "path": "news-content.php?id=179",
+      "url": "https://chen-yang.com.tw/news-content.php?id=179",
+      "title": "海洋休閒景觀宅，基隆「麗寶海豔」| 麗源建設 | 晨陽共好機構",
       "existing_improvement_task": false,
       "current": {
         "clicks": 1.0,
-        "impressions": 121.0,
-        "ctr": 0.00826,
-        "position": 10.28
+        "impressions": 127.0,
+        "ctr": 0.00787,
+        "position": 8.74
       },
       "previous": {
-        "clicks": 0.0,
-        "impressions": 49.0,
-        "ctr": 0.0,
-        "position": 9.69
+        "clicks": 3.0,
+        "impressions": 67.0,
+        "ctr": 0.04478,
+        "position": 6.57
       },
       "status": "檢查搜尋結果呈現",
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
@@ -1015,7 +1015,6 @@
     "news-content.php?id=438": "新北市淡水區「鉅陞ONE」北歐奶茶風打造舒適的居家 | 新北室內設計裝修 | 晨陽設計",
     "news-content.php?id=589": "台南市北區「欣府城-進士樓」質感現代藝文宅邸｜台南室內設計裝修｜晨陽設計",
     "news-content.php?id=253": "林口A7、A8捷運正核心「鴻廣繪青」菁英薈萃宅 | 鴻廣建設 | 晨陽共好機構",
-    "news-content.php?id=84": "桃園高鐵正核心，青埔「昆旺青茵悦」| 昆旺建設 | 晨陽共好機構",
     "news-content.php?id=138": "副都心豪華宅邸，新莊「 遠雄國匯」| 遠雄人壽 | 晨陽共好機構",
     "news-content.php?id=207": "桃園中路特區，日系書苑 「合展悅禾」 | 合展建設 | 晨陽共好機構",
     "news-content.php?id=83": "中路特區豪邸，桃園「青和寬逸」| 青和建設 | 晨陽共好機構",
@@ -1046,45 +1045,49 @@
     "news-content.php?id=451": "桃園中壢「厚陞晴」北歐風宅邸 | 桃園室內設計裝修 | 晨陽設計",
     "news-content.php?id=283": "桃園大園航空城「億邦青溡光 」入住跨國精品宅 | 億邦建設 | 晨陽共好機構",
     "news-content.php?id=388": "林口地區新案「聿見美璟」一席靜墅，藏納光影與心境的慢生活 | 林口室內設計裝修 | 晨陽設計",
+    "news-content.php?id=645": "台中南區聚富茵之伴，打造純白木質極簡的居家設計 | 台中室內設計 | 晨陽設計",
+    "news-content.php?id=423": "新北泰山「碧瑤一品雋」 工業風質感宅｜新北室內設計裝修｜晨陽設計",
+    "news-content.php?id=445": "新北市中和區「弘暉大禧」現代輕奢宅 | 新北室內設計裝修 | 晨陽設計",
+    "news-content.php?id=244": "台中蛋黃區， 南區 「大松林裡 」垂直花園純3房 | 大松建設 | 晨陽共好機構",
     "news-content.php?id=331": "林口A7重劃區「允將大聚」秒入住簡約的療癒空間｜林口室內設計裝修｜晨陽設計",
     "news-content.php?id=182": "新北都會心臟地帶，土城區「金城舞」NO2 都心花園 | 精業建設、茂德機構 | 晨陽共好機構",
     "news-content.php?id=141": "桃園A7站景觀宅邸，龜山「禾悅花園」| 禾聯建設 | 晨陽共好機構",
     "news-content.php?id=217": "天地極緻，林口「立軒天諾」 | 毓軒建設 | 晨陽共好機構",
     "news-content.php?id=721": "南投草屯福寶建設「幸福時光」3房2廳，打造現代輕工業風高效收納美學規劃",
-    "news-content.php?id=534": "新竹縣竹北市「喬立 TIMELESS」質感現代風宅邸｜竹北室內設計裝修｜晨陽設計",
     "news-content.php?id=228": "龜山A7重劃區，「和發大境」台北國際村NO2 | 和發建設 | 晨陽共好機構",
-    "news-content.php?id=226": "崗石古典水岸宅，小檜溪重劃區「昭揚天馳」｜ 立燿建設、昭揚機構｜晨陽共好機構",
-    "news-content.php?id=337": "桃園高鐵A18「宏普画時代-時尚苑」裝修明亮寬敞的日系宅邸 | 宏普建設 | 晨陽共好機構",
-    "news-content.php?id=432": "桃園中路特區核心建案「昭揚大和」打造極簡現代高質感正三房 | 桃園室內設計裝修 | 晨陽設計",
+    "news-content.php?id=534": "新竹縣竹北市「喬立 TIMELESS」質感現代風宅邸｜竹北室內設計裝修｜晨陽設計",
     "news-content.php?id=133": "市中心3400坪都更，台中「皇普莊園」| 皇普建設 | 晨陽共好機構",
+    "news-content.php?id=226": "崗石古典水岸宅，小檜溪重劃區「昭揚天馳」｜ 立燿建設、昭揚機構｜晨陽共好機構",
+    "news-content.php?id=432": "桃園中路特區核心建案「昭揚大和」打造極簡現代高質感正三房 | 桃園室內設計裝修 | 晨陽設計",
+    "news-content.php?id=337": "桃園高鐵A18「宏普画時代-時尚苑」裝修明亮寬敞的日系宅邸 | 宏普建設 | 晨陽共好機構",
     "news-content.php?id=34": "三鐵共構 置產必贏「逸偉站前ONE」｜逸偉建設｜新理想廣告｜晨陽共好機構",
-    "news-content.php?id=645": "台中南區聚富茵之伴，打造純白木質極簡的居家設計 | 台中室內設計 | 晨陽設計",
-    "news-content.php?id=423": "新北泰山「碧瑤一品雋」 工業風質感宅｜新北室內設計裝修｜晨陽設計",
     "news-content.php?id=55": "新北鳳鳴，親民宅邸「微笑海悅」| 海悅國際 | 晨陽共好機構",
-    "news-content.php?id=232": "竹科門戶首席，新竹東區「美麗華大方」 | 美麗華建設 | 晨陽共好機構",
     "news-content.php?id=246": "「新橫濱2-夢悅城」，四鐵共構南港15分鐘 | 潤隆建設 | 白天鵝機構 | 甲山林機構 | 晨陽共好機構",
-    "news-content.php?id=170": "絕美雙天井透天，竹北「王喬光知樹」｜崇志建設｜王喬建設｜晨陽共好機構",
-    "news-content.php?id=187": "A7捷運首選好宅，林口「遠雄文青」| 遠雄建設 | 晨陽共好機構",
     "news-content.php?id=143": "青埔重劃區A19站，中壢「和洲紅不讓」| 和洲建設 | 新理想行銷 | 晨陽共好機構",
-    "news-content.php?id=390": "林口A7建案 | 「大華昇耕」格局設計提案 | 林口室內設計裝修 | 晨陽設計",
     "news-content.php?id=424": "桃園觀音「和境初見」北歐風格宅｜桃園室內設計裝修｜晨陽設計",
-    "news-content.php?id=445": "新北市中和區「弘暉大禧」現代輕奢宅 | 新北室內設計裝修 | 晨陽設計",
+    "news-content.php?id=390": "林口A7建案 | 「大華昇耕」格局設計提案 | 林口室內設計裝修 | 晨陽設計",
+    "news-content.php?id=187": "A7捷運首選好宅，林口「遠雄文青」| 遠雄建設 | 晨陽共好機構",
+    "news-content.php?id=232": "竹科門戶首席，新竹東區「美麗華大方」 | 美麗華建設 | 晨陽共好機構",
+    "news-content.php?id=170": "絕美雙天井透天，竹北「王喬光知樹」｜崇志建設｜王喬建設｜晨陽共好機構",
     "news-content.php?id=363": "高雄後驛生活圈新地標「興富發博愛」享擁捷運車站高機能交通宅｜興富發建設｜晨陽共好機構",
     "news-content.php?id=104": "純正日系宅邸，三重「三松MPARK」| 三松開發建設 | 晨陽共好機構",
     "news-content.php?id=63": "近享青埔與林口生活圈，桃園「新潤捷韻A10二期」| 新潤興業 | 海悅廣告 | 晨陽共好機構",
     "news-content.php?id=341": "置產桃園上南崁好房「佳昕昕境」，一起入住北歐森活療癒宅 | 佳昕建設 | 晨陽共好機構",
     "news-content.php?id=439": "新北市土城區「有富富玉」現代風宅邸 | 新北室內設計裝修 | 晨陽設計",
-    "news-content.php?id=484": "新北市板橋區「忠順樂富」北歐風質感宅｜新北設計裝修 | 晨陽設計",
-    "news-content.php?id=62": "與萬坪公園比鄰而居，桃園「宜誠玓瓅」| 宜誠建設 | 晨陽共好機構",
     "news-content.php?id=65": "正A7捷運核心，龜山「竹城甲子園」| 竹城建設 | 海悅廣告 | 晨陽共好機構",
+    "news-content.php?id=62": "與萬坪公園比鄰而居，桃園「宜誠玓瓅」| 宜誠建設 | 晨陽共好機構",
+    "news-content.php?id=484": "新北市板橋區「忠順樂富」北歐風質感宅｜新北設計裝修 | 晨陽設計",
+    "news-content.php?id=97": "緊鄰水岸綠地，高雄楠梓「都市森河畔」| 都市建設 | 晨陽共好機構",
     "news-content.php?id=23": "休閒度假生活宅！「賓陽悅容莊」| 賓陽建設｜豪廣國際行銷｜晨陽共好機構",
+    "news-content.php?id=378": "桃園青埔A19「誠佳悠閱」都市慢讀的輕盈生活宅| 桃園室內設計裝修 | 晨陽設計",
     "news-content.php?id=54": "八德大器宅邸「桃大誠」| 桃大機構 | 晨陽共好機構",
     "news-content.php?id=87": "中路特區綠地豪邸，桃園「鴻苑」| 鴻築建設 | 晨陽共好機構",
+    "news-content.php?id=494": "台中豐原區「坤聯富豐原匯」打造兼具高坪效機能的現代質感宅 | 台中室內設計裝修 | 晨陽設計",
+    "news-content.php?id=57": "沉浸人文咖啡香，台中「惠宇山曦」| 惠宇建設 | 晨陽共好機構",
     "news-content.php?id=275": "桃園A18站， 水岸生活宅 「宜誠日日和」 | 華曜建設、宜誠建設 | 晨陽共好機構",
-    "news-content.php?id=97": "緊鄰水岸綠地，高雄楠梓「都市森河畔」| 都市建設 | 晨陽共好機構",
-    "news-content.php?id=378": "桃園青埔A19「誠佳悠閱」都市慢讀的輕盈生活宅| 桃園室內設計裝修 | 晨陽設計",
     "news-content.php?id=571": "桃園市八德區「晴邑阿米」質感現代藝文宅邸｜桃園室內設計裝修｜晨陽設計",
+    "news-content.php?id=84": "桃園高鐵正核心，青埔「昆旺青茵悦」| 昆旺建設 | 晨陽共好機構",
     "news-content.php?id=113": "桃園機捷A18站完備機能，青埔「新大南青山」| 新大建設 | 晨陽共好機構",
-    "news-content.php?id=244": "台中蛋黃區， 南區 「大松林裡 」垂直花園純3房 | 大松建設 | 晨陽共好機構"
+    "news-content.php?id=179": "海洋休閒景觀宅，基隆「麗寶海豔」| 麗源建設 | 晨陽共好機構"
   }
 }
