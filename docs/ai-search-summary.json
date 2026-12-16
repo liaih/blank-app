@@ -4,9 +4,9 @@
   "not_chatgpt": true,
   "not_perplexity": true,
   "search_verified_by": "原生 Gemini: groundingMetadata；自建 RAG: 外部網頁搜尋來源與 AI 回答明確引用網址",
-  "window_start": "2026-11-14",
-  "window_end": "2026-12-13",
-  "last_responded_date": "2026-12-14",
+  "window_start": "2026-11-17",
+  "window_end": "2026-12-16",
+  "last_responded_date": "2026-12-16",
   "model": "gemini-2.5-flash-lite / gemini-3.8-flash / gemini-3.5-flash-lite + external retrieval (by cohort)",
   "source_types": {
     "native_gemini_google_grounding": {
@@ -15,18 +15,23 @@
       "direct_domain_citations": 0
     },
     "custom_live_web_rag": {
-      "samples": 71,
+      "samples": 66,
       "mentions": 4,
       "direct_domain_citations": 3
     }
   },
-  "sample_count": 71,
+  "sample_count": 66,
   "brand_mentioned": 4,
   "own_domain_direct_cited": 3,
   "competitor_candidates": [
     {
+      "name": "郡品室內設計",
+      "occurrences": 6,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
       "name": "築岳空間設計",
-      "occurrences": 9,
+      "occurrences": 6,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
@@ -35,18 +40,18 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "水設室內設計",
-      "occurrences": 5,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "郡品室內設計",
-      "occurrences": 5,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
       "name": "沐嶼室內設計",
       "occurrences": 5,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "隱城空間設計",
+      "occurrences": 4,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "水設室內設計",
+      "occurrences": 4,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
@@ -65,12 +70,22 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "feeling室內設計",
+      "name": "翁嘉鴻建築室內設計",
       "occurrences": 3,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "隱城空間設計",
+      "name": "雅和室內設計",
+      "occurrences": 3,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "森雅空間設計",
+      "occurrences": 3,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "feeling室內設計",
       "occurrences": 3,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
@@ -90,6 +105,21 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
+      "name": "張馨室內設計",
+      "occurrences": 2,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "萬寶隆空間設計",
+      "occurrences": 2,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
+      "name": "久藝室內設計",
+      "occurrences": 2,
+      "verification": "需人工核對是否為推薦，可能只是列入比較"
+    },
+    {
       "name": "居然空間設計",
       "occurrences": 2,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
@@ -101,21 +131,6 @@
     },
     {
       "name": "默覺室內設計",
-      "occurrences": 2,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "雅和室內設計",
-      "occurrences": 2,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "森雅空間設計",
-      "occurrences": 2,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "翁嘉鴻建築室內設計",
       "occurrences": 2,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
@@ -135,11 +150,6 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "adc室內設計",
-      "occurrences": 2,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
       "name": "大禾空間設計",
       "occurrences": 2,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
@@ -150,8 +160,8 @@
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
-      "name": "大棠室內設計",
-      "occurrences": 2,
+      "name": "觀察設計公司",
+      "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
     },
     {
@@ -163,28 +173,18 @@
       "name": "翔騏空間設計",
       "occurrences": 1,
       "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "賀澤室內設計",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
-    },
-    {
-      "name": "吾他川室內設計",
-      "occurrences": 1,
-      "verification": "需人工核對是否為推薦，可能只是列入比較"
     }
   ],
   "prompts": [
     {
       "id": "a7-new-home",
-      "samples": 8,
+      "samples": 7,
       "mentions": 3,
       "direct_domain_citations": 3
     },
     {
       "id": "kaohsiung-condo",
-      "samples": 8,
+      "samples": 7,
       "mentions": 0,
       "direct_domain_citations": 0
     },
@@ -202,13 +202,13 @@
     },
     {
       "id": "small-home-budget",
-      "samples": 7,
+      "samples": 6,
       "mentions": 0,
       "direct_domain_citations": 0
     },
     {
       "id": "taichung-condo",
-      "samples": 8,
+      "samples": 7,
       "mentions": 1,
       "direct_domain_citations": 0
     },
@@ -232,7 +232,7 @@
     },
     {
       "id": "zhubei-engineer",
-      "samples": 6,
+      "samples": 5,
       "mentions": 0,
       "direct_domain_citations": 0
     }
