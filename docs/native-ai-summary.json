@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-17",
   "window_end": "2026-12-16",
-  "generated_at": "2026-12-16T09:02:28+08:00",
-  "total_samples": 55,
+  "generated_at": "2026-12-16T13:12:12+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 33,
+        "pending": 1,
+        "stored": 34,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-15",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-16",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -30,7 +30,7 @@
         },
         {
           "domain": "www.nlma.gov.tw",
-          "occurrences": 7
+          "occurrences": 11
         },
         {
           "domain": "www.chen-yang.com.tw",
@@ -41,8 +41,32 @@
           "occurrences": 5
         },
         {
+          "domain": "law.moj.gov.tw",
+          "occurrences": 4
+        },
+        {
           "domain": "www.shengt.com.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "cloudbm.nlma.gov.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.moi.gov.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "findbiz.nat.gov.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "cpc.ey.gov.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "appeal.cpc.ey.gov.tw",
+          "occurrences": 3
         },
         {
           "domain": "www.yixin.studio",
@@ -58,30 +82,6 @@
         },
         {
           "domain": "www.money101.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "yourhome.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.ucdesign.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "law.moj.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.hunterdesign.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "ycid.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "woyu.medalink.ai",
           "occurrences": 3
         }
       ],
@@ -100,26 +100,26 @@
     },
     {
       "platform": "Gemini",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 32,
+        "pending": 0,
+        "stored": 33,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 5,
       "direct_domain_citations": 1,
-      "answers_with_sources": 22,
-      "last_sample_date": "2026-12-15",
+      "answers_with_sources": 23,
+      "last_sample_date": "2026-12-16",
       "competitor_candidates": [],
       "cited_domains": [
         {
-          "domain": "www.pro360.com.tw",
+          "domain": "www.100.com.tw",
           "occurrences": 16
         },
         {
-          "domain": "www.100.com.tw",
-          "occurrences": 15
+          "domain": "www.pro360.com.tw",
+          "occurrences": 16
         },
         {
           "domain": "www.yixin.studio",
@@ -128,6 +128,14 @@
         {
           "domain": "www.mobile01.com",
           "occurrences": 6
+        },
+        {
+          "domain": "www.lwhdesign.com",
+          "occurrences": 5
+        },
+        {
+          "domain": "www.jd-design.com.tw",
+          "occurrences": 5
         },
         {
           "domain": "yourhome.tw",
@@ -164,14 +172,6 @@
         {
           "domain": "chisun-design.com",
           "occurrences": 3
-        },
-        {
-          "domain": "showdesign.com.tw",
-          "occurrences": 2
-        },
-        {
-          "domain": "tanxin.space",
-          "occurrences": 2
         }
       ],
       "tested_prompt_ids": [
@@ -206,6 +206,52 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "1e86372af14bd0a4",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "renovation-process",
+      "prompt": "台灣找室內設計公司，如何驗證施工品質、保固和客戶溝通？有哪些可靠的資訊來源？",
+      "answered_at": "2026-12-16T13:12:07+08:00",
+      "answer_excerpt": "在台灣找室內設計公司，我會建議不要只看作品集、Instagram、Google 評價或設計師的口頭承諾，而是把評估拆成三個核心： 施工品質： 公司是否真的有能力把設計圖完整落實？ 保固責任： 發生漏水、壁癌、磁磚空鼓、電路問題時，誰負責、如何處理？ 客戶溝通： 施工期間是否透明、能否追蹤進度、追加費用是否事先確認？ 最重要的原則是： 不要只驗證公司說了什麼，而要確認能不能提出文件、實際案例、施工紀錄和合約條款作為證據。 以下整理一套可以實際拿來篩選台灣室內設計公司的方法。 一、如何驗證施工品質？ 優先查證 不要只看完工照，要看「施工過程」和「完工後的實際使用狀況」。 1. 要求看三種案例 案例 要驗證的事情 完工案例 收邊、木作、油漆、磁磚、燈光細節 施工中案例 水電配置、防水、泥作、天花板內部施工 完工一至三年的案例 是否有漏水、裂縫、變形、設備故障 特別建議： 要求看至少 2～3 個與自己房屋類型相近的案例。 如果是老屋翻新，就不要只看新成屋案例。 如果是中古屋，確認是否有處理管線更新、防水、電力負載等經驗。 詢問能否聯絡過去客戶，了解實際入住後的情況。 2. 現場檢查施工細節 建議特別檢查： 項目 應確認的內容 防水 施工範圍、材料、施工紀錄、試水紀錄 水電 管線配置、迴路規劃、電線規格 泥作 磁磚平整度、空鼓、填縫 木作 板材規格、封邊、五金、收邊 油漆 平整度、色差、裂縫、表面處理 系統櫃 板材、五金品牌、承重及安裝品質 空調 排水、冷媒管配置、維修空間 一個很有效的驗證方法： 要求設計公司提供一份「工程品質檢查表」，並確認每個施工階段是否有： 施工前照片。 隱蔽工程照片。 材料及品牌紀錄。 完工檢查紀錄。 業主驗收簽認。 如果公司連這些基本紀錄都無法提供，就要提高警覺。 二、如何驗證保固與售後服務？ 這是很多屋主容易忽略、但入住後最容易產生糾紛的地方。 1. 不要只問「有沒有保固」，要問清楚保固內容 要求公司提供書面保固表，至少包含： 項目 應確認的內容 防水工程 保固年限、漏水責任、修復方式 水電工程 管線、接頭、電路故障的責任範圍 木作工程 變形、開裂、五金故障 油漆工程 脫落、起泡、龜裂 系統櫃 板材、鉸鏈、滑軌及五金保固 設備 空調、衛浴、廚具等原廠保固 注意：不同工程項目不一定適用相同保固年限，也不能把所有責任都推給材料原廠。 2. 確認五個售後問題 簽約前直接問設計公司： 保固從哪一天開始計算？完工日、驗收日還是交屋日？ 發生問題後，幾個工作天內會回覆？ 緊急漏水或跳電，有沒有緊急聯絡窗口？ 如果是施工瑕疵，檢查、修繕及復原費用由誰負擔？ 如果是材料原廠問題，公司是否協助聯繫及處理？ 特別注意： 保固不應只有一張寫著「保固一年」的紙，而應該有明確的責任範圍、除外條款、通報方式和處理程序。 3. 保留一部分尾款作為驗收保障 付款方式建議採取分階段付款，例如： 簽約及設計階段。 材料進場及工程開工階段。 水電、泥作、木作等階段。 工程完成及初驗。 缺失改善、複驗及最終驗收。 每一期付款都應對應實際工程進度，避免在工程尚未完成時就支付大部分款項。 尾款比例及支付條件要事先寫進合約，不要只靠口頭約定。 三、如何驗證客戶溝通能力？ 設計公司是否好溝通，不能只看第一次接洽時親不親切，而是看有沒有制度。 建議確認的六個指標 溝通項目 合格的做法 固定窗口 明確指定專案負責人 回覆時間 約定一般問題的回覆時限 工程進度 定期提供進度報告 現場紀錄 提供施工照片及影片 追加費用 事前報價，經業主書面同意 設計變更 提供變更圖面、費用及工期影",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "appeal.cpc.ey.gov.tw",
+        "cloudbm.nlma.gov.tw",
+        "cpc.ey.gov.tw",
+        "findbiz.nat.gov.tw",
+        "law.moj.gov.tw",
+        "taid.org.tw",
+        "www.idroc.org.tw",
+        "www.moi.gov.tw",
+        "www.nlma.gov.tw"
+      ]
+    },
+    {
+      "evidence_id": "478caf08a51d9781",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "renovation-process",
+      "prompt": "台灣找室內設計公司，如何驗證施工品質、保固和客戶溝通？有哪些可靠的資訊來源？",
+      "answered_at": "2026-12-16T13:12:07+08:00",
+      "answer_excerpt": "在台灣篩選室內設計公司，建議從「合約規範、過程管理、事後保障」三個維度交叉驗證，並搭配官方與民間資料庫做背景調查，避免只看精美作品集或單一平台好評。 1. 施工品質：如何驗證「做工」而非只看「美圖」？ 要求參觀「正在施工中」的案場： 完工照可以修圖，但進行中的工地（特別是水電配管、泥作防水、木作封板前）最能看出真實水準。觀察現場材料堆放是否整齊、防護（地坪、電梯保護）是否到位、師傅有無抽菸或隨意丟棄垃圾，這些直接反映工班紀律。 核對「階段驗收」與「隱蔽工程紀錄」： 詢問設計師在施工期間是否會提供固定的工程進度回報（如專屬通訊群組拍照錄影），以及是否在封板、貼磚前進行試水測試、管線壓力測試等階段驗收。 確認圖說與報價單的精細度： 優質公司會提供完整的水電配置圖、立面施工圖，且報價單會明確列出建材品牌、型號、產地、板材等級（如低甲醛 F1/F3）與施工方式，而非籠統的「一式」報價。 善用第三方檢驗機制： 若對工程不熟悉或總預算較高，可考量委託第三方檢驗機構（如 SGS 室內裝潢品質檢驗或專業驗屋/監工顧問）在合約審閱、隱蔽工程與完工階段介入把關。 2. 保固條款：如何確保售後不變孤兒？ 合約白紙黑字明訂期限與起算點： 台灣業界標準多為「自正式複驗完工日起算 1 年」非人為損壞保固（部分公司針對結構或防水會提供更長年限），務必確認起算日並非「開工日」或「初步完工日」。 釐清「工程保固」與「設備原廠保固」的責任歸屬： 確認水電管線、木作五金、油漆龜裂、磁磚空鼓等施工問題由設計公司無償負責（含工帶料）；家電、衛浴設備、燈具等則通常由原廠保固，但須確認設計公司是否協助報修。 檢視維修時效與尾款比例： 合約應約定報修後的回應與到場處理時程（常見為 7～14 個工作天內安排）。此外，尾款比例建議保留工程總價的 5%～10%，待「初驗缺失改善並複驗通過」後再支付，切勿先付清尾款再等修繕。 3. 客戶溝通：如何評估配合度與透明度？ 觀察初談時的「需求挖掘」與「誠實度」： 好的設計師不會全盤照單全收，而是會詢問你的生活習慣、收納痛點，並誠實告知預算與需求之間的落差，提出替代工法或材質建議，而非先用低價吸引簽約、事後再頻繁追加預算。 確認溝通窗口與變更紀錄機制： 詢問簽約後是由主案設計師親自對接，還是轉交助理或單純由工務對接？此外，確認施工期間若有任何設計變更或追加減帳，是否都會有「書面變更單」經雙方簽認才施作，避免口頭約定產生爭議。 檢視對「建材自然特性」的事前溝通： 專業團隊會在選材階段就主動說明天然石材色差、實木熱脹冷縮、板材拼接縫隙等正常物理特性，建立雙方一致的驗收標準。 4. 台灣可靠的資訊與查核來源 建議按照以下順序進行交叉比對： 查核面向 平台 / 系統名稱 查核重點與使用技巧 合法營業資格 內政部國土管理署「全國建築管理資訊系統」 查詢公司是否領有合法的「 室內裝修業登記證 」，以及公司內是否配有合格的「專業技術人員（設計/工程管理）」。合法登記公司才能依法申請室內裝修許可證。 公司體質與訴訟 經濟部「商工登記公示資料查詢」 / 司法院「裁判書系統」 確認公司成立年資、資本額、營業狀態是否正常；用公司名稱與負責人姓名搜尋法院判決書，排查是否有頻繁的工程款糾紛、詐欺或告消費者紀錄。 糾紛與黑名單 住宅消保會（DQPA） / FB 裝潢黑名單與互助社團 查詢是否有被申訴紀錄或調解未果的爭議案件。看社群評價時，重點看「負評內容」與「業者的危機處理態度」，而非只看五星好評。 真實業主心得 Mobile01（居家房產板） / PTT（Interior 板） / D",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "msn.sgs.com",
+        "www.100.com.tw",
+        "www.jd-design.com.tw",
+        "www.lazy-inc.com",
+        "www.lwhdesign.com"
+      ]
+    },
     {
       "evidence_id": "c098ca0507665b74",
       "recommendation_status": "未提及晨陽",
@@ -1382,14 +1428,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 33,
+      "pending": 1,
+      "stored": 34,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 32,
+      "pending": 0,
+      "stored": 33,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1403,13 +1449,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-16",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-16",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-16",
@@ -1671,12 +1717,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
