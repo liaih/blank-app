@@ -6,8 +6,8 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-18",
   "window_end": "2026-12-17",
-  "generated_at": "2026-12-17T04:28:30+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-17T08:53:21+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 33,
+        "pending": 0,
+        "stored": 34,
         "failed": 0,
         "no-evidence": 2
       },
       "mentions": 4,
       "direct_domain_citations": 1,
-      "answers_with_sources": 23,
-      "last_sample_date": "2026-12-16",
+      "answers_with_sources": 24,
+      "last_sample_date": "2026-12-17",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -124,6 +124,18 @@
         {
           "domain": "www.yixin.studio",
           "occurrences": 10
+        },
+        {
+          "domain": "journeylift.com.tw",
+          "occurrences": 8
+        },
+        {
+          "domain": "www.bhouse.com.tw",
+          "occurrences": 8
+        },
+        {
+          "domain": "www.yufang-design.com.tw",
+          "occurrences": 7
         },
         {
           "domain": "www.mobile01.com",
@@ -142,10 +154,6 @@
           "occurrences": 5
         },
         {
-          "domain": "www.bhouse.com.tw",
-          "occurrences": 5
-        },
-        {
           "domain": "www.youtube.com",
           "occurrences": 4
         },
@@ -154,12 +162,8 @@
           "occurrences": 4
         },
         {
-          "domain": "journeylift.com.tw",
-          "occurrences": 4
-        },
-        {
-          "domain": "www.yufang-design.com.tw",
-          "occurrences": 4
+          "domain": "www.ysdaweb.com",
+          "occurrences": 3
         },
         {
           "domain": "www.order.com.tw",
@@ -167,10 +171,6 @@
         },
         {
           "domain": "house.udn.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "chisun-design.com",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,32 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "c4528a7338c578e5",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "taoyuan-renovation",
+      "prompt": "桃園30年老屋翻新，如何選擇有工程管理與售後服務的室內設計公司？請列出公司與來源。",
+      "answered_at": "2026-12-17T08:53:16+08:00",
+      "answer_excerpt": "針對屋齡30年以上的老屋翻新，工程重點在於 基礎工程（水電管線全室更新、防水、泥作與結構補強） ，這類隱蔽工程一旦出問題，後續維修成本極高。因此挑選設計公司時，必須將「合法資格、現場工程管理制度」與「明確的售後保固條款」列為核心指標。 一、 挑選有工程管理與售後服務設計公司的 5 大關鍵 查驗「室內裝修業登記證」與雙證照 30年老屋翻新涉及拆除、隔間變更或管線重拉，依法需申請室內裝修許可。務必上內政部國土管理署查詢該公司是否具備合法的「建築物室內裝修業登記證」 ，以及設計師是否擁有 「室內設計」與「工程管理」乙級技術士證照，避免遇上無牌照的個人工作室或工程蟑螂。 確認工班穩定度與現場監工機制 詢問公司是否有 固定配合的直屬工班 （而非臨時發包），並確認施工期間的回報機制（例如：是否建立工程群組每日/每週拍照回報進度、水電管線埋設前與防水試水階段是否通知屋主到場驗收）。 建議在簽約前，要求參觀該公司「正在施工中的老屋工地」，直接觀察工地整潔度、保護工程與水電管線排列是否整齊，這比看完工美照更準確。 審視「基礎工程」報價透明度 30年老屋預算通常有 50%～60% 集中在基礎工程。報價單不能只寫「水電工程一式」、「浴室防水一式」，必須拆解出 電線品牌與線徑（如太平洋/華新麗華 2.0mm/5.5mm）、給排水管材質（如不鏽鋼壓接管）、防水塗刷高度與層數（如全室塗刷至180cm或天花板） ，減少後續追加減帳爭議。 將「售後保固年限與範圍」白紙黑字寫入合約 一般裝修保固多為 1 年，但老屋翻新建議爭取 結構與防水工程至少 2～3 年保固 ，五金配件或系統櫃則依廠商提供 1～5 年不等保固。合約中需明確載明保固起算日（以驗收交屋日為準）、非人為損壞的免費修繕範圍，以及報修後的響應時間。 檢視「老屋實景完工案例」而非僅看 3D 圖 3D 渲染圖只能證明美感，老屋翻新需要處理壁癌、漏水、採光不良與樑柱畸零地，務必確認該公司有豐富的 桃園在地老屋（老公寓、華廈或透天）實景完工案例 。 二、 桃園具備老屋翻新、工程管理與售後保固之設計公司參考 以下整理自設計平台、在地評比與業者公開資訊，列出明確主打老屋翻新、並具備工程管理或保固制度的桃園在地團隊（建議實際諮詢時仍需核對最新營業登記與合約條款）： 公司名稱 所在區域 服務與老屋翻新特色 工程管理 / 保固資訊 資訊來源 堂朝建築室內設計 桃園區 主打整合規劃、建築與室內設計，強調老屋長久使用價值與動線重整。 主打從設計、工程管理、施工到售後服務的一條龍整合。 經濟日報 / 店家日報 亨特室內設計 桃園區 承接20年以上舊屋翻新（不接局部裝修），提供完整 3D 建模彩圖示意。 工程保固明確（系統櫃6年、其餘工程1年或原廠保固），提供永久專業諮詢。 亨特室內設計官網 采旎室內裝修設計 桃園區 針對不同屋齡分級收費（21～30年及30年以上老屋皆有明確設計費標準）。 流程涵蓋工程施工現場管理（監工費5~10%）、驗收交屋與售後品質保固。 采旎室內裝修設計官網 李楊設計 桃園區 具備國家室內裝修雙證照，專精住宅與老屋翻新、3D圖設計與工程施作。 標榜合法雙證照設計公司，並提供最高五年保固服務。 李楊設計官網 宸舍室內裝修設計 中壢區 定位室內設計與中古屋裝潢，強調安全健康建材與保留老屋原有記憶。 屋主評價提及提供 3D 圖模擬、工務每日回報施工進度，估價透明。 100室內設計 / 在地評比文章 築岳空間設計 中壢區 專攻老屋翻新、結構補強、管線更新及高齡無障礙住宅規劃。 曾發表「桃園老屋翻新實戰手冊」，評論指出施工進度表詳",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "journeylift.com.tw",
+        "money.udn.com",
+        "sasakiyin.com",
+        "www.bhouse.com.tw",
+        "www.cainispacedesign.com",
+        "www.hunterdesign.com.tw",
+        "www.lee-yang.com",
+        "www.sjfm-design.com",
+        "www.ysdaweb.com",
+        "www.yufang-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "b8a897ba5f27917c",
       "recommendation_status": "未提及晨陽",
@@ -1419,8 +1445,8 @@
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 33,
+      "pending": 0,
+      "stored": 34,
       "failed": 0,
       "no-evidence": 2
     },
@@ -1439,8 +1465,8 @@
     },
     "Gemini": {
       "day": "2026-12-17",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-17",
@@ -1501,7 +1527,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 1,
             "direct_citations": 0
           },
