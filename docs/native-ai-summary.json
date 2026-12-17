@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-19",
   "window_end": "2026-12-18",
-  "generated_at": "2026-12-18T01:22:39+08:00",
-  "total_samples": 55,
+  "generated_at": "2026-12-18T03:16:44+08:00",
+  "total_samples": 56,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 35,
+        "pending": 1,
+        "stored": 36,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-17",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-18",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -33,8 +33,16 @@
           "occurrences": 12
         },
         {
+          "domain": "www.google.com",
+          "occurrences": 6
+        },
+        {
           "domain": "www.chen-yang.com.tw",
           "occurrences": 6
+        },
+        {
+          "domain": "www.risingsundesign.com.tw",
+          "occurrences": 5
         },
         {
           "domain": "www.city-design.com.tw",
@@ -47,6 +55,10 @@
         {
           "domain": "www.shengt.com.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "www.amourwood.com.tw",
+          "occurrences": 3
         },
         {
           "domain": "cloudbm.nlma.gov.tw",
@@ -70,18 +82,6 @@
         },
         {
           "domain": "www.yixin.studio",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.dongsendesign.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.desys.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.money101.com.tw",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,26 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "5d654f38877974ae",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "taichung-condo",
+      "prompt": "台中25坪新成屋裝潢，推薦值得比較的室內設計公司與其擅長的風格。",
+      "answered_at": "2026-12-18T03:16:40+08:00",
+      "answer_excerpt": "以台中 25 坪新成屋 來說，我會建議優先找「住宅設計經驗豐富、擅長小坪數空間規劃、工程與設計整合能力好」的室內設計公司，而不是只看作品照片漂亮的公司。 25 坪新成屋通常不需要大幅度拆改，真正值得花預算的地方是： 空間配置： 客餐廳是否開闊、收納是否足夠。 動線規劃： 玄關、廚房、臥室之間是否順暢。 材質搭配： 木皮、系統櫃、油漆、石材如何控制質感與預算。 工程品質： 水電、燈光、冷氣、收邊及施工管理。 以下我會以值得列入第一輪諮詢的台中設計團隊為方向，並比較各家的設計取向。 一、值得比較的 3 間台中室內設計公司 我會先挑這三間，因為能找到與 25 坪住宅相近的作品，且設計方向有所區隔，適合拿來比較。 1. Amour Design 愛沐家居｜室內設計 優先推薦比較 北屯區｜日式北歐、奶油風、現代簡約 擅長淺木色、暖白色、奶茶色的溫潤住宅。 系統櫃整合與收納機能是值得研究的方向。 有 24.8 坪日式北歐新成屋案例，與你的坪數非常接近。 另有 25 坪北歐混搭新成屋作品。 參考作品：白町慢居、汐陽溪夏。 看 24.8 坪作品 [1] · 官方網站 [2] 地圖地址：台中市北屯區敦和二街168號 電話：04-2358-3405 Google 商家評分：5.0（340 則評論，搜尋資料） [3, 1, 4] 2. 九日設計 小坪數值得比較 南屯區｜現代侘寂、日系、北歐、奶油風 擅長自然光影、木質調與柔和色彩。 能看到不同風格的住宅案例，不侷限單一設計語彙。 有 28 坪新成屋案例，原四房改兩房，重新配置公領域與收納。 也有 25 坪日式北歐住宅作品。 參考作品：28 坪現代侘寂、25 坪日式北歐。 官方網站及作品集 [5] · 看 28 坪新成屋案例 [6] 地址：台中市南屯區益豐路四段199號 電話：04-2254-8010 Google 商家評分：4.9（145 則評論） [7, 6, 5, 8] 3. 本設計 | 台中室內設計 毛胚設計 西屯區｜現代風、個性化設計、異材質搭配 偏向俐落、時尚、有個人特色的住宅設計。 擅長透過特殊色彩、藝術漆、玻璃及金屬材質創造視覺重點。 有 22.2 坪新成屋案例，與 25 坪的空間尺度接近。 適合不想做成一般制式奶油風、希望家裡有辨識度的屋主。 參考作品：七期 22.2 坪現代住宅。 看 22.2 坪新成屋作品 [9] · 官方網站 [10] 地址：台中市西屯區龍吉街88號 電話：0980-362-781 Google 商家評分：5.0（139 則評論） [9, 11] 二、其他可以列入第二輪比較的公司 公司 值得比較的設計方向 適合的需求 十光室內設計 建議進一步確認住宅作品風格 增加不同設計團隊的報價比較 解構室內設計 可列入住宅設計候選 想比較不同設計提案 漫蔓繪室內裝修 可列入設計施工候選 想比較整合施工服務 這三家我目前沒有足夠的同坪數公開作品資料來準確判定其風格，因此建議先索取 20～30 坪住宅的完工實景，再決定是否進一步洽談。 三、三間公司的位置 台中室內設計公司位置 重設檢視 展開地圖 位置地圖 Amour Design 愛沐家居｜室內設計 ★ 5 · Interior designer 已關閉 九日設計 ★ 4.9 · Interior designer 已關閉 本設計 | 台中室內設計 毛胚設計 ★ 5 · Interior designer 已關閉 四、25 坪新成屋，預算怎麼抓？ 建議先區分「基礎裝修」與「完整室內設計」，因為兩者價差可能很大。 項目 建議評估內容 天花板 全室平",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "www.amourwood.com.tw",
+        "www.bendesign.tw",
+        "www.google.com",
+        "www.risingsundesign.com.tw"
+      ]
+    },
     {
       "evidence_id": "c4528a7338c578e5",
       "recommendation_status": "未提及晨陽",
@@ -1398,8 +1418,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 35,
+      "pending": 1,
+      "stored": 36,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1419,8 +1439,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-18",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-18",
@@ -1570,7 +1590,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
