@@ -4,29 +4,29 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-18",
-  "window_end": "2026-12-17",
-  "generated_at": "2026-12-17T22:16:35+08:00",
-  "total_samples": 57,
+  "window_start": "2026-11-19",
+  "window_end": "2026-12-18",
+  "generated_at": "2026-12-18T01:22:39+08:00",
+  "total_samples": 55,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 29,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 2,
         "stored": 35,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 29,
+      "answers_with_sources": 28,
       "last_sample_date": "2026-12-17",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 47
+          "occurrences": 41
         },
         {
           "domain": "www.nlma.gov.tw",
@@ -100,26 +100,26 @@
     },
     {
       "platform": "Gemini",
-      "samples": 28,
+      "samples": 27,
       "existing_jobs": {
         "pending": 0,
         "stored": 34,
         "failed": 0,
-        "no-evidence": 2
+        "no-evidence": 3
       },
       "mentions": 4,
       "direct_domain_citations": 1,
-      "answers_with_sources": 24,
+      "answers_with_sources": 23,
       "last_sample_date": "2026-12-17",
       "competitor_candidates": [],
       "cited_domains": [
         {
-          "domain": "www.100.com.tw",
+          "domain": "www.pro360.com.tw",
           "occurrences": 16
         },
         {
-          "domain": "www.pro360.com.tw",
-          "occurrences": 16
+          "domain": "www.100.com.tw",
+          "occurrences": 12
         },
         {
           "domain": "www.yixin.studio",
@@ -166,11 +166,11 @@
           "occurrences": 3
         },
         {
-          "domain": "www.order.com.tw",
+          "domain": "house.udn.com",
           "occurrences": 3
         },
         {
-          "domain": "house.udn.com",
+          "domain": "chisun-design.com",
           "occurrences": 3
         }
       ],
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 36
+        "no-evidence": 37
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -1394,52 +1394,11 @@
         "www.100.com.tw",
         "www.google.com"
       ]
-    },
-    {
-      "evidence_id": "d0a83bfcacf1eafe",
-      "recommendation_status": "未提及晨陽",
-      "explicit_recommendation_verified": false,
-      "evidence_excerpt": "",
-      "platform": "ChatGPT",
-      "prompt_id": "taichung-condo",
-      "prompt": "台中25坪新成屋裝潢，推薦值得比較的室內設計公司與其擅長的風格。",
-      "answered_at": "2026-11-18T04:48:25+08:00",
-      "answer_excerpt": "以台中市 25坪新成屋 來說，我會建議不要只挑裝潢照片漂亮的設計公司，而是優先比較「有沒有做過20～30坪新成屋」、「收納與動線規劃能力」、「預算控制」及「實際施工品質」。 25坪通常是2房或2+1房格局，裝潢最重要的是讓空間看起來寬敞，同時保有足夠收納，不要因為過度木作、天花板或裝飾牆而犧牲空間。 以下整理幾間台中值得列入第一輪比較的設計公司，並依照作品風格及25坪住宅的適合程度分類。 一、推薦比較的室內設計公司 以下依公開作品、服務介紹及新成屋案例整理，不代表實際施工品質排名；建議預約時確認目前接案狀況。 1. TAKUMA 宅間制作 日系簡約首選 擅長：日系無印、木質簡約、小宅、輕奢。 特色：重視材質、收納及生活機能，設計施工由同一團隊負責。 適合：喜歡溫潤木質、留白、簡潔耐看的住宅。 地址：台中市南屯區大墩十四街190-1號7樓。 官網： TAKUMA宅間制作 。 參考：官方作品與服務介紹。 TAKUMA宅間制作 2. 長寬高空間設計 25坪案例參考度高 擅長：現代風、北歐風、日式及混搭風。 特色：公開作品有23～27坪新成屋案例，包含現代、北歐與混搭設計。 適合：希望比較不同風格，也重視空間配置的屋主。 地址：台中市北屯區敦化三街73號。 參考： 作品及費用資訊 。 公開平台列出新成屋裝潢約8.5萬元/坪起，實際依工程內容報價。 100室內設計 3. 伊果室內設計 現代混搭值得比較 擅長：現代風、日式、混搭風。 特色：有20～25坪新成屋及預售屋相關案例，也有國際設計獎項作品。 適合：希望空間有設計特色，又不想失去實用性的屋主。 地址：台中市西屯區西屯路二段256巷6號19樓之8。 參考： 作品及費用資訊 。 公開平台列出新成屋約4萬元/坪起，屬平台參考資訊，不能直接視為全室總價。 100室內設計 4. 綻緣空間設計 擅長：北歐風、日式、現代簡約。 特色：有21～28坪新成屋作品，風格涵蓋北歐及日式。 適合：喜歡明亮、溫馨、清爽的居家氛圍。 地址：台中市南區德富路362號。 參考： 作品及費用資訊 。 公開平台列出新成屋約10萬元/坪起。 100室內設計 5. 杉宅室內設計 擅長：日式簡約、木質溫馨、現代簡約。 特色：公開作品包含25坪日式簡約宅，另有小坪數住宅規劃。 適合：希望以實用為主，預算不想全部花在造型設計上。 地址：台中市東區進化路165號1樓。 參考： 作品及費用資訊 。 公開平台列出新成屋約6萬元/坪起，另有兩年內保固資訊，仍應以正式合約為準。 100室內設計 二、設計公司位置 以下標示上述5間公司的位置，方便安排實際拜訪及諮詢。 重設檢視 展開地圖 地圖資料目前無法使用 🏠 TAKUMA宅間制作 ★ 5 · Interior designer 🏠 長寬高空間設計 ★ 4.6 · Interior designer 已關閉 🏠 伊果室內設計 ★ 4.9 · Interior designer 已關閉 🏠 綻緣空間設計 ★ 5 · Interior designer 已關閉 🏠 杉宅室內設計 ★ 5 · Interior designer 已關閉 三、25坪新成屋，建議裝潢預算 以一般住宅全室裝潢來看，可以先用以下金額規劃初步預算。 裝潢項目 預估費用 設計及工程規劃 8～15萬 木作及系統櫃 35～65萬 天花板及燈光 10～20萬 油漆及牆面 5～10萬 地板及其他工程 8～15萬 空調、窗簾及其他 10～20萬 初步預算 76～145萬 以上是初步抓預算的估算，不是各公司的報價。家具、家電、廚具、衛浴設備及冷氣是否納入",
-      "excerpt_truncated": true,
-      "mentions_brand": false,
-      "has_citations": true,
-      "cited_domains": [
-        "takuma.tw",
-        "www.100.com.tw"
-      ]
-    },
-    {
-      "evidence_id": "04b75173c80e9e5f",
-      "recommendation_status": "未提及晨陽",
-      "explicit_recommendation_verified": false,
-      "evidence_excerpt": "",
-      "platform": "Gemini",
-      "prompt_id": "taichung-condo",
-      "prompt": "台中25坪新成屋裝潢，推薦值得比較的室內設計公司與其擅長的風格。",
-      "answered_at": "2026-11-18T04:02:47+08:00",
-      "answer_excerpt": "針對台中 25 坪新成屋 的空間尺度（通常為舒適的 2 房 2 衛或實用的 3 坪格局），這個坪數在裝潢上最大的核心在於「放大視覺空間」 與 「兼顧收納機能與流暢動線」。 以下為您推薦幾家在台中備受好評、 且在 25 坪新成屋規劃上表現出色的室內設計公司， 以及它們各自擅長的風格與設計特色： 1. 伊果設計（Yigo Design） 擅長風格： 現代風、混搭風、輕奢簡約 25坪規劃優勢： 擅長運用溫潤的木質、俐落的線條與系統櫃整合，精準掌握預算與空間坪效。例如在其台中的 25 坪三房案例中，能透過良好的格局重整與收納分配，讓小空間保有寬敞的視覺感，不顯壓迫。 適合族群： 希望在預算內兼顧質感與實用收納的小家庭或首購族。 2. 歐威室內設計 擅長風格： 溫潤北歐風、日系無印風、現代簡約 25坪規劃優勢： 非常擅長處理中小坪數的動線與畸零空間。針對 25 坪新成屋，常利用 弧形設計 來柔化空間樑柱與視覺、運用無接縫地坪串聯公領域，並透過系統櫃與木作的結合，打造如居家咖啡館般清新、開闊的氛圍。 適合族群： 喜歡木質調、採光好、重視生活情調與療癒感的頂客族或年輕夫妻。 3. 侘宅空間設計 擅長風格： 現代智能美學風、現代沉穩風、侘寂風 25坪規劃優勢： 擅長將現代科技（如智能家居系統）與空間美學完美融合。在 25 坪的空間中，他們能透過精準的照明設計（層次光影）、特殊塗料或材質工藝，讓空間雖不大卻極具精緻的高級感。 適合族群： 科技新貴、對生活品味與智慧家電整合有高要求的屋主。 4. 有隅空間規劃所 擅長風格： 現代留白美學、溫馨北歐風、輕優雅風 25坪規劃優勢： 強調「以留白安放日常」，擅長利用大片白淨色調、自然採光與減法設計，讓 25 坪新成屋展現超乎實際坪數的寬敞感與呼吸感，動線規劃流暢。 適合族群： 喜歡簡約、不喜歡過度裝飾、追求耐看與舒適度的一家三口。 💡 25坪新成屋裝潢比較與挑選建議 確認建商客變與基礎工程： 25坪新成屋通常格局已定， 若能在交屋前的「客變期」就讓設計公司介入（調整插座、 開關、 退掉不合用的地磚或廚具）， 能為後續裝潢省下一筆不小的拆除與修改費用。 收納與視覺的拿捏： 25坪要做滿三房或大兩房，系統櫃的比例很重要。建議多參考設計公司對於「懸浮櫃體」、「隱藏式收納」 及 「玻璃材質（如長虹玻璃、鋁框拉門）」的運用案例，這能有效減輕量體壓迫感。 想了解 25 坪新成屋大約需要準備多少裝潢預算嗎？ Yes",
-      "excerpt_truncated": false,
-      "mentions_brand": false,
-      "has_citations": true,
-      "cited_domains": [
-        "gentleliving-design.com",
-        "home.housetube.tw",
-        "www.100.com.tw",
-        "www.order.com.tw",
-        "www.puloapp.com",
-        "www.risingsundesign.com.tw",
-        "www.wabisabidesign.com.tw"
-      ]
     }
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 1,
+      "pending": 2,
       "stored": 35,
       "failed": 0,
       "no-evidence": 0
@@ -1448,28 +1407,28 @@
       "pending": 0,
       "stored": 34,
       "failed": 0,
-      "no-evidence": 2
+      "no-evidence": 3
     },
     "Perplexity": {
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 36
+      "no-evidence": 37
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-17",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-18",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-17",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-18",
+      "status": "no-evidence",
+      "reason": "missing_or_short_answer"
     },
     "Perplexity": {
-      "day": "2026-12-17",
+      "day": "2026-12-18",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1611,12 +1570,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 3,
+            "samples": 2,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 3,
+            "samples": 2,
             "mentions": 0,
             "direct_citations": 0
           },
