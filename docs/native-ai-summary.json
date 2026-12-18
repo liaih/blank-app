@@ -4,29 +4,29 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-19",
-  "window_end": "2026-12-18",
-  "generated_at": "2026-12-18T22:56:43+08:00",
-  "total_samples": 56,
+  "window_start": "2026-11-20",
+  "window_end": "2026-12-19",
+  "generated_at": "2026-12-19T00:58:04+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 29,
+      "samples": 30,
       "existing_jobs": {
         "pending": 1,
-        "stored": 36,
+        "stored": 37,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 29,
-      "last_sample_date": "2026-12-18",
+      "answers_with_sources": 30,
+      "last_sample_date": "2026-12-19",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 41
+          "occurrences": 43
         },
         {
           "domain": "www.nlma.gov.tw",
@@ -57,6 +57,14 @@
           "occurrences": 4
         },
         {
+          "domain": "chisun-design.com",
+          "occurrences": 3
+        },
+        {
+          "domain": "taid.org.tw",
+          "occurrences": 3
+        },
+        {
           "domain": "www.amourwood.com.tw",
           "occurrences": 3
         },
@@ -74,14 +82,6 @@
         },
         {
           "domain": "cpc.ey.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "appeal.cpc.ey.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.yixin.studio",
           "occurrences": 3
         }
       ],
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 27,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 34,
         "failed": 0,
         "no-evidence": 3
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 37
+        "no-evidence": 38
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,27 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "82bd53e8af1db666",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "small-home-budget",
+      "prompt": "台灣20坪小宅室內裝潢預算80萬，有哪些設計公司和工程管理問題需要比較？",
+      "answered_at": "2026-12-19T00:55:39+08:00",
+      "answer_excerpt": "以台灣目前的裝修行情來看， 20 坪小宅、總預算 80 萬元，是可以執行的，但要採取「實用型設計＋重點收納＋精簡工程」的策略。 我會建議你不要只比較哪家設計公司報價最低，而是同時比較： 設計能力：能不能把 20 坪規劃得寬敞、好住。 工程管理：能不能控制追加費用、施工品質及工期。 報價透明度：80 萬究竟包含哪些項目。 售後服務：漏水、櫃體、五金或施工瑕疵由誰負責。 以下以新北、台北常見的小宅裝修情境來分析。 一、80 萬預算怎麼分配？ 先假設是新成屋，原有廚衛設備可以沿用，不大幅更動格局。 20 坪裝修預算配置 80 萬 系統櫃、收納工程 20 萬 水電、照明工程 10 萬 油漆、地板、天花板 13 萬 局部木作及隔間 9 萬 設計費 8 萬 工程管理、監工 7 萬 家具、窗簾及其他 5 萬 預備金 8 萬 以上是規劃用的示範預算，不是廠商正式報價。各項工程是否包含稅金、清運及家具家電，必須另外確認。 我的建議： 水電、防水等基礎工程不要為了省錢而犧牲。 收納以系統櫃為主，減少大量訂製木作。 電視牆、造型天花板及特殊塗料能省則省。 保留至少 8 萬元預備金，不要一開始就把 80 萬花光。 如果是中古屋或需要整間浴室、廚房翻新，80 萬就會比較吃緊。市場上的報價參考也顯示，新成屋和老屋翻新的預算差距相當明顯。 [1, 2, 3] 二、設計公司應該比較哪些類型？ 我會把候選廠商分成三種類型，而不是只找知名度最高的公司。 建議優先詢價的公司 以下先以板橋及雙北地區為範圍，列出值得納入第一輪比較的對象。這是初步詢價名單，不代表已驗證施工品質或最終報價。 1. 小宅實驗室內裝修有限公司 小宅案例優先研究 地址：板橋區仁化街166巷10號2樓 公開資訊：設計費每坪 6,000 元起，新成屋工程每坪 5 萬元起。 公開接案門檻：整屋 100 萬起。 值得問：能否承接 80 萬的精簡版方案？ 資料來源： 作品與收費資訊 [4] 2. 卡比斯設計 預算彈性值得詢問 主打雙北 15～30 坪中小宅。 公開設計費每坪 3,000 元起。 公開介紹提及 60～400 萬不同預算案例。 值得問：80 萬能否做到完整施工管理及基本收納？ 資料來源： 官方介紹 [5] 3. 初實文創室內裝修設計有限公司 地址：板橋區重慶路35巷8弄1號6樓。 公開設計費每坪 6,500 元起。 整屋接案門檻 100 萬起。 值得問：能否降低木作比例，改成 80 萬內的分階段工程？ 資料來源： 作品與收費資訊 [6] 4. 入入系統設計 地址：板橋區華江三路300號1樓。 系統櫃、家具及室內裝修整合。 值得問：是否能以系統櫃為主，搭配必要水電及油漆工程。 電話：02-2255-5193 5. 三商美福室內設計系統家具 板橋漢生門市 地址：板橋區漢生東路111號。 可作為系統家具及整體規劃的品牌型廠商比較組。 值得問：設計、系統櫃、裝修工程是否能分項報價？ 電話：02-2951-5033 6. 虹橋室內設計 RB Design 板橋總部 地址：板橋區華江一路508號11樓。 室內設計與工程整合型廠商。 值得問：目前是否承接 80 萬以下的新成屋案？設計費及管理費怎麼算？ 電話：0926-258-176 初步篩選建議： 先詢問卡比斯、小宅實驗、入入系統設計這三家，再用三商美福作為品牌型系統家具的比較基準。 特別注意：小宅實驗及初實文創公開的整屋最低接案金額為 100 萬，並不代表一定願意承接 80 萬案子，必須先確認。 三、工程管理最重要的 10 個比較問題 這部分我認為比設計風格還重要。 比較",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "chisun-design.com",
+        "karbizindesign.com",
+        "taid.org.tw",
+        "www.100.com.tw",
+        "www.vraile.com"
+      ]
+    },
     {
       "evidence_id": "5d654f38877974ae",
       "recommendation_status": "未提及晨陽",
@@ -1419,12 +1440,12 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 1,
-      "stored": 36,
+      "stored": 37,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 34,
       "failed": 0,
       "no-evidence": 3
@@ -1433,22 +1454,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 37
+      "no-evidence": 38
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-18",
+      "day": "2026-12-19",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-18",
-      "status": "no-evidence",
-      "reason": "missing_or_short_answer"
+      "day": "2026-12-19",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-18",
+      "day": "2026-12-19",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1678,7 +1699,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
