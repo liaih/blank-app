@@ -6,8 +6,8 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-20",
   "window_end": "2026-12-19",
-  "generated_at": "2026-12-19T00:58:04+08:00",
-  "total_samples": 57,
+  "generated_at": "2026-12-19T03:41:59+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 34,
+        "pending": 0,
+        "stored": 35,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 4,
       "direct_domain_citations": 1,
-      "answers_with_sources": 23,
-      "last_sample_date": "2026-12-17",
+      "answers_with_sources": 24,
+      "last_sample_date": "2026-12-19",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -162,15 +162,15 @@
           "occurrences": 4
         },
         {
+          "domain": "the-w.com.tw",
+          "occurrences": 3
+        },
+        {
           "domain": "www.ysdaweb.com",
           "occurrences": 3
         },
         {
           "domain": "house.udn.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "chisun-design.com",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,28 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "b077baafd8856c45",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "small-home-budget",
+      "prompt": "台灣20坪小宅室內裝潢預算80萬，有哪些設計公司和工程管理問題需要比較？",
+      "answered_at": "2026-12-19T03:41:55+08:00",
+      "answer_excerpt": "在當前的台灣裝潢市場，20坪室內裝修預算抓 80萬元 屬於「精算型／輕裝修或局部整合」區間（平均每坪約4萬元，若含家具家電與備用金，實際工程可投入金額更精簡）。 屋況是決定這80萬能不能住得舒服的關鍵 ：新成屋或屋況佳的中古屋若保留原有廚衛與地板、專注收納與照明，較有機會控制在80萬左右；若是需要全面重拉水電、抓漏或大改格局的老屋，80萬通常只夠處理基礎安全與重點區域。 Opens in a new window 小坪數裝潢設計｜20坪小宅裝潢高坪效- 巧寓舍計｜五成尾款 20坪小宅空間配置參考. Source: 巧寓室內設計 一、 設計公司與接案型態怎麼比較？ 台灣市場上不會只有單一「固定做80萬」的品牌名單，更多時候是依接案模式、區域與屋況來篩選合適團隊（例如主打小宅或首購方案的團隊如「堆設計」曾推出80萬級距專案，或透過裝修媒合平台／在地系統櫃與統包比價）。比較時建議看以下四個維度： 比較維度 室內設計公司 系統櫃／輕裝修團隊 統包工程團隊 核心強項 空間動線、視覺風格、格局與收納整合、完整圖面 櫃體模組化、交期與板材規格清楚、預算好控管 施工排程、工班調度、基礎泥作與水電實務 80萬預算適性 適合屋況單純、重視設計感且設計費占比較低的案子 非常適合新成屋以系統櫃、油漆、燈具為主的案子 適合重機能、少造型、想把錢壓在工程與基礎修繕者 常見收費結構 多為「設計費 + 工程管理費 + 工程款」（部分可折抵或包套） 依櫃體尺寸/板材/五金計價，額外工種另計 依工項單價加總，通常含統包管理費（需確認是否含稅） 潛在風險 設計費與客製木作容易吃掉小預算，監工落實度看人 格局更動與跨工種整合能力較弱，需自行協調部分項目 美感與細節收邊較依賴屋主自己把關，圖面可能較簡略 挑團隊時，務必確認對方是否有合法登記、是否提供「丈量／平面配置／立面與材質說明」的收費標準，以及報價單是否把「一式」拆成明確數量與規格。 二、 80萬預算與工程管理的關鍵問題 預算有限時，工程管理最大的任務不是趕工，而是 守住底線、避免追加與漏項 。建議重點比較與控管以下六件事： 預算切分與備用金 ： 先釐清80萬是否包含冷氣、家電、家具、窗簾、清潔費與設計／管理費。實務上建議先預留約8–12萬元作為拆除後發現隱藏問題的備用金，再回推工程可用金額，避免一開始就把錢花完。 報價單透明度與漏項檢查 ： 逐項核對是否包含「保護工程、拆除與廢棄物清運、完工清潔、冷氣洗洞／管線配合」。避免「油漆一式」「木作一式」這類模糊字眼，應寫明坪數或尺寸、板材等級、五金配件與施作道數。 追加工程（變更設計）規則 ： 施工中臨時加插座、改櫃體或追加造型，很容易讓小預算失控。簽約前就應約定「先估價、書面確認金額與工期影響後再施作」，並建立已付、未付與追加總覽表。 基礎工程與隱蔽工程驗收 ： 水電配置、管線更新、浴室防水試水與泥作打底，完工後會被包覆起來，出問題代價最高。工程管理上要確認關鍵節點是否有現場拍照回報與驗收紀錄。 監工頻率與責任歸屬 ：問清楚是由設計師親自監工、專職工地主任巡檢，還是工班自行進場；發生跨工種衝突（例如水電、木作、冷氣配合尺寸）時，由誰負責協調與承擔返工責任。 工期、社區規定與付款節奏 ：大樓或社區通常對施工時間、貨梯使用、保護措施與裝修申請有規範，開工前要確認清楚；付款比例則建議與實際工程進度綁定，保留合理尾款待驗收完成後再付。 Opens in a new window 施工前你要先懂得工程管理，開工後一馬平川｜矩設計裝修攻略 室內裝修施工與管理重點示意. Source: 矩設計 三、",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "ciaocasa.com.tw",
+        "hstackdesign.com",
+        "plans.com.tw",
+        "the-w.com.tw",
+        "www.gdspace.com.tw",
+        "www.md-envision.com"
+      ]
+    },
     {
       "evidence_id": "82bd53e8af1db666",
       "recommendation_status": "未提及晨陽",
@@ -1445,8 +1467,8 @@
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 34,
+      "pending": 0,
+      "stored": 35,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1465,8 +1487,8 @@
     },
     "Gemini": {
       "day": "2026-12-19",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-19",
@@ -1704,7 +1726,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
