@@ -6,39 +6,39 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-21",
   "window_end": "2026-12-20",
-  "generated_at": "2026-12-20T00:05:43+08:00",
-  "total_samples": 57,
+  "generated_at": "2026-12-20T02:46:09+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 29,
+      "samples": 30,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 37,
+        "pending": 1,
+        "stored": 38,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 29,
-      "last_sample_date": "2026-12-19",
+      "answers_with_sources": 30,
+      "last_sample_date": "2026-12-20",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 38
+          "occurrences": 40
         },
         {
           "domain": "www.nlma.gov.tw",
           "occurrences": 12
         },
         {
-          "domain": "www.chen-yang.com.tw",
-          "occurrences": 6
+          "domain": "www.google.com",
+          "occurrences": 8
         },
         {
-          "domain": "www.google.com",
-          "occurrences": 5
+          "domain": "www.chen-yang.com.tw",
+          "occurrences": 6
         },
         {
           "domain": "www.risingsundesign.com.tw",
@@ -55,6 +55,10 @@
         {
           "domain": "www.shengt.com.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "www.chengyi-design.com.tw",
+          "occurrences": 3
         },
         {
           "domain": "chisun-design.com",
@@ -78,10 +82,6 @@
         },
         {
           "domain": "findbiz.nat.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "cpc.ey.gov.tw",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,26 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "7a7b7472f69d34d6",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "taoyuan-small-home",
+      "prompt": "桃園20坪新成屋，請推薦適合小宅規劃的室內設計公司，並列出比較依據與來源。",
+      "answered_at": "2026-12-20T02:46:05+08:00",
+      "answer_excerpt": "桃園 20 坪新成屋，我會建議優先找有「小坪數住宅、收納整合、空間放大、低坪效格局優化」實際案例的室內設計公司，而不是只看豪宅或大型住宅作品。 20 坪的規劃重點通常不是塞進越多櫃子越好，而是讓客廳、餐廚、臥室與收納彼此整合，同時保留採光、動線和生活舒適度。 以下會以桃園地區可接洽的設計公司為主，並用作品適配度、設計能力、施工管理、預算透明度及小宅經驗作為比較依據。 一、優先推薦的 4 家桃園室內設計公司 我會先推薦以下四家。排序不是單純看 Google 星等，而是看公開作品是否真的接近 20 坪新成屋，以及是否有小宅需要的空間整合能力。 1. 隱城空間設計 | 桃園空間設計 優先推薦 桃園區｜民光東路310巷1號 5 (331) 公開作品包含 15 坪、18 坪、20 坪、22 坪新成屋。 20 坪日式新成屋、22 坪北歐風住宅等案例，坪數非常接近。 擅長北歐、日式、混搭風格，適合重視收納又希望空間有質感的屋主。 平台資料列有完整圖面、到府丈量、簽約保障及一年保固。 參考新成屋裝潢單價：7.5 萬元／坪起，約 150 萬元起（依實際工程範圍調整）。 公司作品及服務介紹 [1] · 20坪、18坪等作品與費用資訊 [2] 2. 澄易空間設計有限公司 | 室內設計、商業空間設計 小宅收納推薦 八德區｜建國路1051號 4.7 (12) 有桃園 22 坪新成屋、2+1 房的實際作品。 案例整合開放式書房、貓咪活動空間及收納，對小宅多功能整合很有參考價值。 公開服務流程，包含丈量、平面提案、細項報價及分階段工程付款。 有專人監工、驗收及工程管理制度。 新成屋工程約 7 萬元／坪起；設計費 5,000 元／坪起，另有監工管理費。 22坪慵懶微光實際作品 [3] · 官方服務流程及收費 [4] · 官方網站 [5] 3. 逸硯室內設計國際聯合事務所-桃園辦公室 重視設計細節 桃園區｜藝文一街86之2號 4.8 (23) 有桃園 20 坪小宅案例，運用奶油色、弧形線條與收納設計。 適合喜歡現代簡約、奶油風、重視視覺一致性的屋主。 有公開報價試算工具及細項估價概念，方便比較工程項目。 提供住宅、客變與裝修整合服務。 建議詢問實際 20 坪案的設計費、監工費及工程總價。 桃園20坪奶油弧光作品 [6] · 桃園辦公室及服務資訊 [7] 4. 藝采室內裝修設計有限公司 工程與施工管理推薦 龜山區｜萬壽路二段575號 5 (124) 重視工程可行性、材質、工法及施工品質。 適合不希望只重視 3D 效果圖，而更在意實際入住品質的屋主。 官網公開提案費、設計費、工程費及監工費結構。 有新成屋、預售屋客變及住宅裝修服務。 設計費 6,000 元／坪；新成屋工程參考 8–12 萬元／坪，另計監工管理費。 公司與服務資訊 [8] · 小宅設計案例參考 [9] 註：以上價格是公開平台或公司提供的參考起價，不是針對你的房子所做的正式報價。不同公司對工程費是否包含冷氣、燈具、家具、窗簾、家電及稅金的定義可能不同，不能直接以每坪單價判斷誰最便宜。 二、四家公司比較表 比較項目 隱城 澄易 逸硯 藝采 20坪左右作品 有 有22坪 有20坪 需索取相近案例 收納整合 高 高 高 高 格局及動線 高 高 高 高 報價透明度 中高 高 高 高 工程管理 有 有 有 有 適合方向 日式、北歐 機能小宅 奶油、現代 工程品質 這張表的高、中高是依公開作品、服務流程及資料完整度做的初步評估，並非實際施工品質排名。 三、預算應該怎麼抓？ 20 坪新成屋可以先用以下方式抓初步預算： 裝修程度 初步預",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "www.100.com.tw",
+        "www.chengyi-design.com.tw",
+        "www.google.com",
+        "www.ideas-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "dfa4c32560143015",
       "recommendation_status": "有提及但未確認推薦",
@@ -1441,8 +1461,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 37,
+      "pending": 1,
+      "stored": 38,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1462,8 +1482,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-20",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-20",
@@ -1495,7 +1515,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
