@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-22",
   "window_end": "2026-12-21",
-  "generated_at": "2026-12-21T00:21:23+08:00",
-  "total_samples": 57,
+  "generated_at": "2026-12-21T01:12:52+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 29,
+      "samples": 30,
       "existing_jobs": {
-        "pending": 2,
-        "stored": 38,
+        "pending": 1,
+        "stored": 39,
         "failed": 0,
         "no-evidence": 0
       },
-      "mentions": 1,
-      "direct_domain_citations": 1,
-      "answers_with_sources": 29,
-      "last_sample_date": "2026-12-20",
+      "mentions": 2,
+      "direct_domain_citations": 2,
+      "answers_with_sources": 30,
+      "last_sample_date": "2026-12-21",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -34,7 +34,11 @@
         },
         {
           "domain": "www.google.com",
-          "occurrences": 8
+          "occurrences": 11
+        },
+        {
+          "domain": "www.chen-yang.com.tw",
+          "occurrences": 7
         },
         {
           "domain": "www.risingsundesign.com.tw",
@@ -51,6 +55,10 @@
         {
           "domain": "www.shengt.com.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "ec575.com",
+          "occurrences": 3
         },
         {
           "domain": "www.chengyi-design.com.tw",
@@ -74,14 +82,6 @@
         },
         {
           "domain": "www.moi.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "findbiz.nat.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "cpc.ey.gov.tw",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,29 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "4f31191e3edd2f4b",
+      "recommendation_status": "有提及但未確認推薦",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "林口 A7 新成屋交屋後要裝潢，我會建議不要只比較「設計風格」或每坪報價，而是優先找 熟悉 A7、龜山、林口新成屋施工環境，且有完整住宅裝潢實績的設計公司 。 A7（體育大學、樂善、文青一帶）的新成屋，挑設計公司時尤其值得比較： 是否熟悉新成屋客變後的水電、插座、燈光及收納規劃。 是否有實際完工的 2～3 房住宅案例。 是否能處理建商交屋後的驗屋修繕、保護工程及社區施工規範。 報價是否包含設計、工程、監工、清潔及保固。 是否願意提供工程明細，而不是只給每坪概算。 以下我會以 ",
+      "platform": "ChatGPT",
+      "prompt_id": "a7-new-home",
+      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
+      "answered_at": "2026-12-21T01:12:48+08:00",
+      "answer_excerpt": "林口 A7 新成屋交屋後要裝潢，我會建議不要只比較「設計風格」或每坪報價，而是優先找 熟悉 A7、龜山、林口新成屋施工環境，且有完整住宅裝潢實績的設計公司 。 A7（體育大學、樂善、文青一帶）的新成屋，挑設計公司時尤其值得比較： 是否熟悉新成屋客變後的水電、插座、燈光及收納規劃。 是否有實際完工的 2～3 房住宅案例。 是否能處理建商交屋後的驗屋修繕、保護工程及社區施工規範。 報價是否包含設計、工程、監工、清潔及保固。 是否願意提供工程明細，而不是只給每坪概算。 以下我會以 A7 周邊及林口、龜山可服務 A7 的業者作為比較範圍。 一、最值得先詢價的 4 家公司 我把「有 A7 實際案例」、「龜山或林口在地據點」、「有住宅新成屋服務」列為優先條件。 1. 九木住宅設計 優先比較：A7 實際案例 Google 商家評分 4.8 / 5（129 則） 據點：新北市林口區忠孝路308巷20號。 特色：有龜山 A7 新成屋裝潢案例。 參考作品：新潤翡麗，12.5 坪、2 房住宅。 設計內容包含廚房與客廳區隔、收納、拉門及空間動線。 適合比較：小坪數住宅、實用收納、有限坪數的格局調整。 網站及案例： 九木住宅設計官方網站 [1] A7 新潤翡麗完工案例 [2] [2, 3] 2. 晨陽室內設計 優先比較：A7 在地經驗 A7 設有服務據點：桃園市龜山區樂善三路110號1樓。 公司介紹提及室內設計經營約30年。 有多個 A7 建案的規劃紀錄。 適合比較：新成屋整體規劃、系統收納、木作、照明及完整工程服務。 特別值得看的案例： 允將大聚 A7 新成屋案例 [4] 大華昇耕 A7 兩房格局規劃 [5] 晨陽 A7 辦公室及服務據點介紹 [6] 晨陽官方網站 [7] 我的看法： 這家值得列入第一輪詢價，因為能找到 A7 不同建案的實際規劃紀錄，而不只是一般林口住宅作品。 [6, 8, 4] 3. 私家室內裝修有限公司 據點：桃園市龜山區樂善二路181號13樓之2。 Google 商家評分：5.0 / 5（98 則）。 官網介紹創立於2014年。 團隊強調設計與工程經驗，以及美感與機能兼具。 適合比較：A7 周邊在地溝通、住宅整體規劃及工程執行。 網站： - 私家室內裝修官方網站 [9] 建議洽談時要求提供近兩年龜山 A7 完工的住宅案例，並確認是否由自有團隊負責施工。 [9, 10] 4. 藝采室內裝修設計有限公司 據點：桃園市龜山區萬壽路二段575號。 Google 商家評分：5.0 / 5（124 則）。 服務範圍包括桃園、新北、新竹。 官網明確提供新成屋設計、預售屋客變及住宅裝修服務。 設計團隊提及木工、泥作現場背景，重視工程落地。 適合比較：重視施工細節、材質搭配及完整住宅設計的屋主。 網站： 藝采官方網站 [11] 藝采住宅設計作品集 [12] 藝采團隊介紹 [13] 值得參考的作品包括15坪兩房、25坪三房及30坪三房住宅。 [11, 12, 13, 14] 二、四家公司怎麼比較？ 公司 A7案例證據 主要比較方向 九木 有新潤翡麗案例 小坪數、收納 晨陽 多個A7建案案例 完整住宅規劃 私家 龜山在地據點 設計與工程整合 藝采 有住宅新成屋作品 工法、施工細節 提醒：商家評分是搜尋平台提供的參考資訊，不等於施工品質保證；上述排序也不是價格或品質排名。 三、四家公司位置 A7 周邊室內設計公司 重設檢視 展開地圖 九木住宅設計 ★ 4.8 · Interior fitting contractor 已關閉 晨陽室內設計 A7 辦公室 ★ 5 · Int",
+      "excerpt_truncated": true,
+      "mentions_brand": true,
+      "has_citations": true,
+      "cited_domains": [
+        "9wood.com.tw",
+        "chen-yang.com.tw",
+        "cpabm.cpami.gov.tw",
+        "ec575.com",
+        "www.chen-yang.com.tw",
+        "www.google.com",
+        "www.szuchia.com.tw"
+      ]
+    },
     {
       "evidence_id": "dacc0b4db14f603f",
       "recommendation_status": "未提及晨陽",
@@ -1436,8 +1459,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
-      "stored": 38,
+      "pending": 1,
+      "stored": 39,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1457,8 +1480,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-21",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-21",
@@ -1578,9 +1601,9 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
-            "mentions": 1,
-            "direct_citations": 1
+            "samples": 3,
+            "mentions": 2,
+            "direct_citations": 2
           },
           "Gemini": {
             "samples": 3,
