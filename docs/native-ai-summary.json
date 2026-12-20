@@ -4,23 +4,23 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-11-21",
-  "window_end": "2026-12-20",
-  "generated_at": "2026-12-20T20:01:55+08:00",
-  "total_samples": 58,
+  "window_start": "2026-11-22",
+  "window_end": "2026-12-21",
+  "generated_at": "2026-12-21T00:21:23+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 30,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 1,
+        "pending": 2,
         "stored": 38,
         "failed": 0,
         "no-evidence": 0
       },
-      "mentions": 2,
-      "direct_domain_citations": 2,
-      "answers_with_sources": 30,
+      "mentions": 1,
+      "direct_domain_citations": 1,
+      "answers_with_sources": 29,
       "last_sample_date": "2026-12-20",
       "competitor_candidates": [],
       "cited_domains": [
@@ -35,10 +35,6 @@
         {
           "domain": "www.google.com",
           "occurrences": 8
-        },
-        {
-          "domain": "www.chen-yang.com.tw",
-          "occurrences": 6
         },
         {
           "domain": "www.risingsundesign.com.tw",
@@ -83,6 +79,10 @@
         {
           "domain": "findbiz.nat.gov.tw",
           "occurrences": 3
+        },
+        {
+          "domain": "cpc.ey.gov.tw",
+          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -103,14 +103,14 @@
       "samples": 28,
       "existing_jobs": {
         "pending": 0,
-        "stored": 36,
+        "stored": 37,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 5,
       "direct_domain_citations": 2,
       "answers_with_sources": 24,
-      "last_sample_date": "2026-12-20",
+      "last_sample_date": "2026-12-21",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -134,7 +134,7 @@
           "occurrences": 8
         },
         {
-          "domain": "www.mobile01.com",
+          "domain": "yourhome.tw",
           "occurrences": 6
         },
         {
@@ -150,7 +150,7 @@
           "occurrences": 5
         },
         {
-          "domain": "yourhome.tw",
+          "domain": "www.mobile01.com",
           "occurrences": 5
         },
         {
@@ -166,11 +166,11 @@
           "occurrences": 4
         },
         {
-          "domain": "the-w.com.tw",
+          "domain": "www.mrturnkey.com.tw",
           "occurrences": 3
         },
         {
-          "domain": "www.ysdaweb.com",
+          "domain": "www.goodstart.com.tw",
           "occurrences": 3
         }
       ],
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 39
+        "no-evidence": 40
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,27 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "dacc0b4db14f603f",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "a7-new-home",
+      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
+      "answered_at": "2026-12-21T00:21:08+08:00",
+      "answer_excerpt": "針對林口 A7 重劃區的新成屋裝潢，建議橫跨 林口與龜山在地設計公司 及 全室統包團隊 進行比較，並優先挑選熟悉大樓管委會施工規範、小坪數收納與機電／冷氣管線配置（如 A7 常見的 2～3 房住宅格局）的廠商。 以下整理可透過公開網站查核的在地與區域代表廠商： 1. 寓宇宏空間設計 服務區域與定位 ： 位於新北林口（文化三路一段），主要服務林口與 A7 重劃區，提供新成屋裝潢、預售屋客變與空間規劃，風格涵蓋北歐侘寂風、法式奶油風與韓系奶茶風，並搭配 3D 示意圖溝通。 公開資訊亮點 ：官網揭露設計費計價基準（每坪 6,300 元含稅，低於 15 坪以 15 坪計，廚浴陽台不更動不計入設計坪數）與平日洽談模式。 驗證來源 ： 寓宇宏空間設計官網 、 林口 A7 室內設計文章 2. 黑川室內設計 服務區域與定位 ： 位於新北林口，服務涵蓋林口、龜山與 A7 重劃區，承接新成屋裝潢、格局調整、木工、客製木櫃、系統櫃與統包裝修。 公開資訊亮點 ： 網站整理林口與桃園約 17～32 坪住宅完工案例，適合重視小宅收納與木作／系統櫃整合的新成屋屋主。 驗證來源 ： 黑川室內設計官網 、 龜山／A7 裝潢與統包頁面 3. 卡法斯曼室內設計 服務區域與定位 ： 深耕桃園與林口區域多年，主打從生活動線與收納出發的新成屋規劃，並將「基礎必要項目」與「加值選項」分開列出，搭配 3D 模擬圖與材質燈光討論。 公開資訊亮點 ： 強調預算拆解透明、施工監工與完工後調整協助，適合希望先控管基礎預算再評估加值項目的屋主。 驗證來源 ： 卡法斯曼關於我們 、 桃園／林口室內設計服務頁 4. 統包先生（桃園龜山店） 服務區域與定位 ： 設有桃園龜山據點，服務範圍包含龜山、林口與 A7 重劃區，提供新成屋裝修與全室統包，由單一窗口整合水電、木作、泥作、衛浴、廚具、鋁窗與地板工種。 公開資訊亮點 ：若你的新成屋格局變動不大、已有明確風格或家具配置想法，想以「重工程整合、少設計客製」的方式控制總預算，可將統包團隊納入平行比價。 驗證來源 ： 統包先生桃園龜山店頁面 、 統包先生官網 新成屋交屋比價重點 比較維度 建議確認的具體項目 報價與坪數算法 確認設計費、監工費與工程管理費是否分開列示；室內實坪／權狀坪數如何計算、天花板與櫃體是否另計工料。 社區施工規定 林口 A7 大樓社區普遍對施工時段、假日限制、貨梯使用、保護工程與室內裝修審查有嚴格規範，簽約前先確認工期與社區配合經驗。 機電與冷氣管線 新成屋交屋後常涉及冷氣排水／管線走位、燈具迴路、網路弱電與除濕／全熱交換配置，建議請廠商在平面圖階段就標示管線與維修孔位置。 保固與驗收標準 確認木作、油漆、水電與五金的保固年限、尾款比例，以及完工驗收清單。 如果想進一步縮小選擇或準備比價資料，可以接著做這些事： 整理新成屋裝潢比價與驗收清單 依坪數與預算估算裝潢方向",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "www.blackriver.com.tw",
+        "www.goodstart.com.tw",
+        "www.google.com",
+        "www.mrturnkey.com.tw",
+        "yourhome.tw"
+      ]
+    },
     {
       "evidence_id": "7a7b7472f69d34d6",
       "recommendation_status": "未提及晨陽",
@@ -1411,64 +1432,18 @@
         "www.openworld.tv",
         "www.pro360.com.tw"
       ]
-    },
-    {
-      "evidence_id": "bc8b604f3ae8c3f2",
-      "recommendation_status": "有提及但未確認推薦",
-      "explicit_recommendation_verified": false,
-      "evidence_excerpt": "如果是林口 A7 重劃區的新成屋，交屋後才開始裝潢，我會建議不要只找「林口評價最高」的設計公司，而是優先比較 有 A7 或林口新成屋實際完工案例、熟悉小坪數收納、能掌握施工及驗收的團隊 。 我整理了幾家值得列入第一輪詢價的公司，優先考慮林口在地或有 A7 實績的業者，並附上可直接查驗的官方網站及案例。 一、優先比較的 5 家室內設計公司 以下是依照在地性、公開案例及新成屋服務資訊整理的比較名單，不是單純依網路星等排名。 1. 九木住宅設計 優先詢價 有 A7 案例 在地優勢：",
-      "platform": "ChatGPT",
-      "prompt_id": "a7-new-home",
-      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
-      "answered_at": "2026-11-21T07:19:22+08:00",
-      "answer_excerpt": "如果是林口 A7 重劃區的新成屋，交屋後才開始裝潢，我會建議不要只找「林口評價最高」的設計公司，而是優先比較 有 A7 或林口新成屋實際完工案例、熟悉小坪數收納、能掌握施工及驗收的團隊 。 我整理了幾家值得列入第一輪詢價的公司，優先考慮林口在地或有 A7 實績的業者，並附上可直接查驗的官方網站及案例。 一、優先比較的 5 家室內設計公司 以下是依照在地性、公開案例及新成屋服務資訊整理的比較名單，不是單純依網路星等排名。 1. 九木住宅設計 優先詢價 有 A7 案例 在地優勢： 有林口及 A7 周邊住宅的實際案例。 值得看的案例： 九揚華尚｜林口新成屋 26.5 坪 [1] 新潤翡麗｜A7 新建案裝潢 [2] 設計特色： 收納整合、空間隔間、廚房與客廳動線。 適合比較： 2～3 房、重視坪效、希望有完整收納的家庭。 地址：新北市林口區南勢街一帶，南勢路巷弄內。 我會特別請他們依照你的建案、格局，提供相近坪數的完整完工照，而不只是挑漂亮的客廳照片。 2. 層層室內設計 CCID 在地優先比較 hhhdesignlab.com.tw 在地優勢： 公司位於林口，公開介紹有提到服務林口多年。 服務項目： 新成屋設計、舊屋翻新、系統收納、工程統籌。 設計特色： 從生活動線、採光、收納機能著手。 適合比較： 希望設計師從生活需求出發，而不是只做風格造型的屋主。 地址：新北市林口區南勢街232-1號1樓。 電話：02-2608-6530。 官方網站： 層層室內設計 CCID [3] 值得詢問：設計費、工程監工是否分開計價，以及現場監工頻率。 3. 晨陽室內設計 A7 建案實績 這家我認為值得特別比較，因為公開資料中直接找到 A7 建案的設計規劃。 A7 案例一： 富來舞綻 A1、A3 等戶型規劃 [4] A7 案例二： 大亮．泊 B1、B3、B8 戶型規劃 [5] 服務項目： 新成屋、預售屋客變、住宅裝潢、老屋翻新。 適合比較： 想了解 A7 建案格局、坪效規劃及整體工程整合的屋主。 林口服務據點：桃園市龜山區樂善三路110號1樓。 官方網站： 晨陽共好機構 [6] 我的建議是直接拿自己的建案格局圖，請他們說明有哪些地方會採用不同的配置，而不是只看建案展示圖。 4. 寓宇宏空間設計 Your Home 有 A7 相關案例 chen-yang.com.tw 公開服務： 住宅空間規劃、老屋翻新、預售屋客變。 值得看的案例： 林口 A7 法式奶油風、韓系奶茶風 [7] 林口預售屋客變與新成屋裝潢 [7] 適合比較： 喜歡奶油風、溫潤色系、重視整體視覺一致性的屋主。 官方網站： 寓宇宏 Your Home [7] 建議詢問其 A7 案例是否為自家團隊從設計到施工完成，以及是否能安排已入住屋主的實際案例參觀。 5. 禾貳設計室內裝修 在地服務 ho-indesign.com 公開服務： 預售屋客變、舊屋翻新、成屋裝潢。 特色： 官網強調從需求訪談、設計到工程管理的一站式服務。 適合比較： 想要整體規劃、希望設計與施工由同一團隊協調的屋主。 官方網站： 禾貳設計 [8] 特別要問清楚：官網所列的案例數量、年資與滿意度是公司自述，實際施工品質仍應透過完工案例、合約及現場查驗確認。 二、位置分布 以下標出三家有明確在地據點、且有公開住宅案例的業者，方便安排現場諮詢。 重設檢視 展開地圖 地圖資料目前無法使用 三、五家公司應該怎麼比較？ 我建議不要只比較每坪多少錢，應該把下面幾個項目放進同一張比較表。 比較項目 重要程度 要確認的事 A7 實際案例 很高 是否做過相同建案或相近格",
-      "excerpt_truncated": true,
-      "mentions_brand": true,
-      "has_citations": true,
-      "cited_domains": [
-        "9wood.com.tw",
-        "cc-interior.com",
-        "www.chen-yang.com.tw",
-        "www.ho-indesign.com",
-        "yourhome.tw"
-      ]
-    },
-    {
-      "evidence_id": "7534fc5700f0b33c",
-      "recommendation_status": "未提及晨陽",
-      "explicit_recommendation_verified": false,
-      "evidence_excerpt": "",
-      "platform": "Gemini",
-      "prompt_id": "a7-new-home",
-      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
-      "answered_at": "2026-11-21T03:17:57+08:00",
-      "answer_excerpt": "在林口 A7 重劃區（行政區歸屬龜山， 但緊鄰林口生活圈）交屋後規劃新成屋裝潢， 選擇 熟悉在地環境、且有該區新成屋施作經驗 的設計公司， 能大幅減少施工溝通成本。 以下整理幾家在林口及龜山 A7 重劃區具有實際交屋或新成屋設計案例的在地室內設計公司供評估比較： 一、 推薦比較的在地設計公司 1. 九木住宅設計（9WOOD） 特色 ： 深耕桃園龜山與林口地區，在 A7 重劃區（如新潤翡麗等建案）有許多新成屋及合宜住宅的裝潢案例。擅長空間收納規劃與整體工程統籌。 適合族群 ： 小坪數、首購族、有新生兒或重視系統收納機能的家庭。 可驗證網站 ： 九木住宅設計 官方網站 2. 寓宇宏空間設計（Your Home） 特色 ： 總部位於林口，專精於 A7 重劃區新成屋的空間規劃，主打韓系奶茶風、法式奶油風及北歐侘寂風等流行風格。 適合族群 ：偏好日韓系溫暖質感、 奶茶色調或奶油風美學的屋主。 可驗證網站 ： 寓宇宏空間設計 官方網站 3. 禾貳設計（Ho-In Design） 特色 ： 深耕林口地區，提供預售屋客變與新成屋一站式室內設計與裝修工程。熟悉在地建案格局與施工規範。 適合族群 ： 需要全屋整體規劃、講究空間動線與生活細節者。 可驗證網站 ： 禾貳設計 官方網站 4. 層層室內設計（CCID） 特色 ： 總部位於新北林口，專注於住宅空間設計、系統收納與工程統籌。設計風格多元且講究耐用性與居住體驗。 適合族群 ：重視現代風格、 注重空間比例與高標準工程品質者。 可驗證網站 ： 層層室內設計 官方網站 二、 林口 A7 新成屋裝潢評估重點 在與上述設計公司接洽時， 建議針對以下在地特性進行重點比對： 除濕與防潮規劃 ：林口台地冬季較為潮濕， 需討論全熱交換器、 全戶除濕系統或特定防潮建材的預留配置。 建案驗收與社區規範 ：A7 許多大型社區管委會對施工時間、 電梯防護及垃圾運棄規範較嚴格， 選擇有該社區經驗的團隊能避免施工糾紛。 收納與公領域動線 ：A7 許多建案坪數落於 20–30 坪， 重點在於公領域坪數釋放與複合式收納設計。",
-      "excerpt_truncated": false,
-      "mentions_brand": false,
-      "has_citations": true,
-      "cited_domains": [
-        "9wood.com.tw",
-        "cc-interior.com",
-        "chisun-design.com",
-        "www.dream-house.com.tw",
-        "www.ho-indesign.com",
-        "www.keidesign.com.tw",
-        "www.mobile01.com",
-        "www.rtube.com.tw",
-        "yourhome.tw"
-      ]
     }
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 1,
+      "pending": 2,
       "stored": 38,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 36,
+      "stored": 37,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1476,22 +1451,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 39
+      "no-evidence": 40
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-20",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-21",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-20",
+      "day": "2026-12-21",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-20",
+      "day": "2026-12-21",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1603,9 +1578,9 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 3,
-            "mentions": 2,
-            "direct_citations": 2
+            "samples": 2,
+            "mentions": 1,
+            "direct_citations": 1
           },
           "Gemini": {
             "samples": 3,
