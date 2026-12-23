@@ -6,8 +6,8 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-25",
   "window_end": "2026-12-24",
-  "generated_at": "2026-12-24T02:13:46+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-24T06:50:10+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 27,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 39,
+        "pending": 0,
+        "stored": 40,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 5,
       "direct_domain_citations": 2,
-      "answers_with_sources": 23,
-      "last_sample_date": "2026-12-23",
+      "answers_with_sources": 24,
+      "last_sample_date": "2026-12-24",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -134,12 +134,12 @@
           "occurrences": 7
         },
         {
-          "domain": "yourhome.tw",
+          "domain": "www.yufang-design.com.tw",
           "occurrences": 6
         },
         {
-          "domain": "www.yufang-design.com.tw",
-          "occurrences": 5
+          "domain": "yourhome.tw",
+          "occurrences": 6
         },
         {
           "domain": "www.lwhdesign.com",
@@ -166,11 +166,11 @@
           "occurrences": 4
         },
         {
-          "domain": "hezhi-id.com.tw",
+          "domain": "11recommend.com",
           "occurrences": 3
         },
         {
-          "domain": "jun-yu-yuan.com",
+          "domain": "www.gdspace.com.tw",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,31 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "8128923383f050b8",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "zhubei-engineer",
+      "prompt": "竹北工程師家庭要裝修新成屋，推薦哪些室內設計公司？比較施工溝通和預算透明度。",
+      "answered_at": "2026-12-24T06:50:02+08:00",
+      "answer_excerpt": "針對竹北工程師家庭的新成屋裝修需求，最核心的痛點通常在於： 工時長、無法頻繁跑工地 ，同時對 邏輯條理、圖面精準度、弱電/設備整合 以及 報價明細是否清晰、有無隱藏追加 高度敏感。 2026年竹北地區新成屋室內設計費常見行情約在 每坪 4,000 至 10,000 元 之間，且多會將「設計費」與「工程費/監工費」分開計算，並在簽約前確認丈量提案費或抵扣規則。以下整理竹北在地常見且貼近家庭/理性規劃需求的設計團隊方向，並比較其 施工溝通 與 預算透明度 特點（實際接案與報價仍需以各家最新合約為準）： 竹北設計團隊方向與特色對照 設計團隊 定位與適合族群 施工溝通特點 預算透明度特點 有拾居家設計 專精新成屋、客變與翻新；適合重視流程架構與視覺還原的家庭。 流程結構化，搭配 3D 渲染圖輔助溝通，降低想像落差。 主打價格透明、合約範圍明確，強調減少隱性追加。 極簡室內設計 偏重極簡、現代、北歐、寂侘風；適合忙碌、需要遠端掌握進度的屋主。 強調主動提供施工報告，對不常跑工地的族群較友善。 可依預算彈性調整項目，溝通時較能兼顧預算取捨。 水設室內設計 注重居家健康與環保板材；適合有小孩、重視空氣品質與過敏防護的家庭。 溝通步調相對有條理，偏向協助屋主做機能與預算取捨。 較少硬推超出預算的配置，適合希望把預算花在實用與健康建材的家庭。 南邑室內裝修設計 / 一方適所 深耕竹北/新竹的在地團隊；重視生活機能、收納秩序與環保板材把關。 強調工地管理與穩定工班把關，從丈量、提案到完工交付流程完整。 著重前期需求與規格釐清，讓機能配置與預算對應更清楚。 矩設計 專注預售客變與新成屋規劃；適合偏好理性分析、精準配置預算的屋主。 強調理性規劃與需求對齊，減少無效來回。 主打透明報價，強調將預算集中在核心需求與機能。 工程師家庭簽約前必核對的 4 件事 工地回報頻率與形式 ：確認是每週固定文字/照片/影片回報，還是僅在關鍵工項（水電、泥作、木作、油漆）驗收時通知；若平日加班多，建議把「雲端進度回報」寫入溝通共識。 報價單是否拆解到「工料分離」與「尺寸單位」 ：避免只有籠統的一式（1式）報價。務必確認五金品牌型號、板材等級、燈具/冷氣/廚衛設備是否包含在工程費內，以及變更設計的計價方式。 弱電、網路與家電負載預留 ：新成屋入住前先盤點 NAS、Mesh Wi-Fi、智慧家庭中樞、烘衣機/洗碗機/IH爐迴路與插座位置，比完工後再修改更省時省錢。 保固範圍與售後回應時間 ：釐清木作/五金/水電/油漆的保固年限，以及入住後出現小瑕疵時的派工處理流程。 你目前鎖定的新成屋大約幾坪、幾房，以及希望把裝修預算控制在多少範圍內？若你也有偏好的風格（例如極簡、無印、現代機能或親子宅），我可以幫你進一步縮小篩選重點與比價提問清單。",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "11recommend.com",
+        "blog.udn.com",
+        "www.chongxdesign.com.tw",
+        "www.fertility-design.com",
+        "www.gdspace.com.tw",
+        "www.nanyi-design.com",
+        "www.thesquare.tw",
+        "www.vp-creation.com",
+        "www.yufang-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "47d415ed1da68290",
       "recommendation_status": "未提及晨陽",
@@ -1415,8 +1440,8 @@
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 39,
+      "pending": 0,
+      "stored": 40,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1435,8 +1460,8 @@
     },
     "Gemini": {
       "day": "2026-12-24",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-24",
@@ -1527,7 +1552,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 1,
             "direct_citations": 0
           },
