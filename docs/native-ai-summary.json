@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-26",
   "window_end": "2026-12-25",
-  "generated_at": "2026-12-25T01:58:01+08:00",
-  "total_samples": 57,
+  "generated_at": "2026-12-25T06:11:35+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 3,
-        "stored": 41,
+        "pending": 2,
+        "stored": 42,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-23",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-25",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -49,6 +49,18 @@
           "occurrences": 4
         },
         {
+          "domain": "www.yixin.studio",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.city-design.com.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "www.dongsendesign.com",
+          "occurrences": 3
+        },
+        {
           "domain": "www.money101.com.tw",
           "occurrences": 3
         },
@@ -70,18 +82,6 @@
         },
         {
           "domain": "www.amourwood.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "cloudbm.nlma.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.moi.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "findbiz.nat.gov.tw",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,31 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "4c05037ac69e70fc",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "tainan-renovation",
+      "prompt": "台南舊屋翻新，有哪些室內設計公司具住宅翻修作品？請給可查證的案例來源。",
+      "answered_at": "2026-12-25T06:11:31+08:00",
+      "answer_excerpt": "台南有不少室內設計公司承接老屋翻新，但我會建議優先看 是否有實際住宅翻修案例、是否公開屋齡與坪數、是否說明原屋問題及施工內容 ，而不是只看完工照片。 我查到以下幾家有可追溯的住宅翻修作品。當中有透天老屋、30～40 年中古屋，也有一般公寓住宅翻新，適合拿來比較。 一、值得優先研究的 7 家設計團隊 1. 一新設計｜台南永康近 40 年透天老屋翻新 案例資料完整 dcard.tw 一新設計 代表案例：永康張宅。 屋齡：近 40 年。 空間：約 40 坪，三層透天。 工程期間：2023 年 6 月至 2024 年 1 月。 案例特色：退休住宅、兩代生活需求、三層樓動線重整、儲藏機能整合。 值得注意：案例頁提供改造前後照片、平面圖及施工紀錄。 案例來源： 一新設計｜台南老屋翻新案例作品集 [1] 我的看法：如果你是要翻修台南傳統透天厝，這家值得優先列入詢價名單，尤其可以觀察它如何處理老透天的樓層分配與生活動線。 2. 逸硯室內設計｜31 坪台南老屋翻新 ideas-design.com.tw 逸硯室內設計 代表案例：多雲時晴。 地點：台南。 坪數：31 坪。 風格：北歐簡約。 案例特色：玄關收納、弧形天花、梁體修飾、隱藏式燈光。 值得注意：案例介紹有說明如何改善老屋梁體造成的壓迫感。 案例來源： 逸硯室內設計｜多雲時晴作品 [2] 我的看法：適合想做公寓或大樓中古屋翻新、重視空間視覺與收納整合的人。 3. 秀空間設計 Showdesign｜台南麻豆 26 年老屋翻新 homify.com.ve 秀空間 室內設計 老屋翻新 代表案例：麻豆郭宅。 屋齡：26 年。 地點：台南麻豆。 坪數：52 坪。 設計師：Andy Tseng。 案例特色：奶茶色與白色基調、懸浮電視牆、樓梯下茶室、臥室收納。 值得注意：有公開作品介紹及設計概念，但主要以 3D 設計示意呈現，不能直接當成完工實景驗收。 案例來源： 秀空間｜麻豆郭宅官方作品 [3] 麻豆郭宅老屋翻新影片 [4] 我的看法：適合重視風格、空間美感及大坪數住宅重新規劃的屋主。簽約前建議另外要求看已完工的實景住宅。 4. 城藝室內裝修｜台南東區住宅翻新 city-design.com.tw 城藝室內裝修 代表案例：台南單層住宅翻新。 地點：台南市東區。 坪數：21 坪。 格局：3 房 2 廳 2 衛。 案例特色：玄關落塵區、懸浮鞋櫃、寵物友善設計、隱藏佛堂、上下層空間規劃。 值得注意：案例有相當完整的設計故事、建材及空間配置說明。 案例來源： 城藝室內裝修｜台南單層住宅翻新 [5] 我的看法：適合小坪數住宅、家庭成員需求較複雜，或有寵物、收納、佛堂等特殊生活機能的翻修案。 5. 冬森室內設計｜台南安南區老屋翻新 dongsendesign.com 冬森室內設計 代表案例：旭禾。 地點：台南安南區。 坪數：20 坪。 格局：3 房 2 廳 1 衛。 居住成員：2 大 2 小。 案例特色：重新調整隔間、增加臥室、改善生活動線，兼顧採光。 案例來源： 冬森室內設計｜旭禾老屋翻新 [6] 我的看法：如果是 20～30 坪、需要重新安排房間數量的住宅，這個案例值得參考。 6. 君鼎空間｜台南北區中古屋翻新 ideas-design.com.tw 君鼎空間 代表案例：弧光之境。 地點：台南市北區，僑昱 I Life。 屋齡：約 11 年。 居住成員：夫妻及兩名孩子。 案例特色：開放式餐廚、中島、玻璃書房、玄關收納及弧形空間設計。 案例來源： 君鼎空間｜弧光之境中古屋翻新 [7] 我的看法：這個案子的屋齡較新，嚴格來說偏向中古",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "showdesign.com.tw",
+        "www.city-design.com.tw",
+        "www.dongsendesign.com",
+        "www.genedicsdesign.com.tw",
+        "www.ideas-design.com.tw",
+        "www.stanleylove.com.tw",
+        "www.yixin.studio",
+        "www.youtube.com",
+        "zinniadesign2020.com"
+      ]
+    },
     {
       "evidence_id": "30dfafbc61afbf6d",
       "recommendation_status": "未提及晨陽",
@@ -1432,8 +1457,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 3,
-      "stored": 41,
+      "pending": 2,
+      "stored": 42,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1453,8 +1478,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-25",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-25",
@@ -1633,7 +1658,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
