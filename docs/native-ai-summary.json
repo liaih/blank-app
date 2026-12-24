@@ -6,14 +6,14 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-26",
   "window_end": "2026-12-25",
-  "generated_at": "2026-12-25T01:39:54+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-25T01:58:01+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 28,
       "existing_jobs": {
-        "pending": 2,
+        "pending": 3,
         "stored": 41,
         "failed": 0,
         "no-evidence": 0
@@ -100,30 +100,30 @@
     },
     {
       "platform": "Gemini",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
         "pending": 0,
-        "stored": 40,
+        "stored": 41,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 5,
       "direct_domain_citations": 2,
-      "answers_with_sources": 24,
-      "last_sample_date": "2026-12-24",
+      "answers_with_sources": 25,
+      "last_sample_date": "2026-12-25",
       "competitor_candidates": [],
       "cited_domains": [
         {
-          "domain": "www.pro360.com.tw",
-          "occurrences": 13
+          "domain": "www.yixin.studio",
+          "occurrences": 14
         },
         {
           "domain": "www.100.com.tw",
-          "occurrences": 12
+          "occurrences": 13
         },
         {
-          "domain": "www.yixin.studio",
-          "occurrences": 10
+          "domain": "www.pro360.com.tw",
+          "occurrences": 13
         },
         {
           "domain": "journeylift.com.tw",
@@ -154,6 +154,10 @@
           "occurrences": 5
         },
         {
+          "domain": "showdesign.com.tw",
+          "occurrences": 4
+        },
+        {
           "domain": "zhuyueinteriordesign.com.tw",
           "occurrences": 4
         },
@@ -167,10 +171,6 @@
         },
         {
           "domain": "11recommend.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.gdspace.com.tw",
           "occurrences": 3
         }
       ],
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 43
+        "no-evidence": 44
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,28 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "30dfafbc61afbf6d",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "tainan-renovation",
+      "prompt": "台南舊屋翻新，有哪些室內設計公司具住宅翻修作品？請給可查證的案例來源。",
+      "answered_at": "2026-12-25T01:57:46+08:00",
+      "answer_excerpt": "在台南進行舊屋翻新（特別是透天厝、街屋或屋齡 25 年以上的老宅），多數屋主會同時面對 管線更新、漏水壁癌抓漏、採光通風改善與格局動線重整 等課題。 以下整理 4 家具住宅翻修作品與公開案例頁面的室內設計公司，供你初步比對與查證： 設計公司 翻修住宅案例方向 可查證案例來源 一新設計 台南各區透天老屋翻新（如東區 30 年四層透天改「新加坡式建築」邏輯、北區 30 年以上三層透天動線與石棉瓦屋頂改造、永康近 40 年透天等），案例頁附改造前後對比、平面圖與施工紀錄。 一新設計老屋翻新案例總覽 ／ 東區辜宅案例 ／ 北區邱宅案例 冬森空間設計 台南老屋翻修改造（如「台南的前奏與夜曲」，20 坪 3 房 2 廳 2 衛現代北歐風），著重打通隔間放大公領域、延用既有家具與低 VOC 建材。 冬森老屋翻新案例：台南的前奏與夜曲 久藝室內設計 台南老屋翻修住宅案例（如 25 年老宅「幻境」與 30 坪美式風老屋翻新案例），聚焦收納重整與現代居住機能。 久藝老屋翻修實例開箱 ／ 100 室內設計 AmCosy 案例 秀空間設計 台南善化、安平、新市、中西區等中古屋與透天老屋翻新，涵蓋現代簡約與寵物友善等居住需求。 秀空間設計老屋翻新作品集 ／ 善化中古屋翻新案例 挑選與諮詢前的實用檢核點 先看「基礎工程與動線」再看風格： 台南透天或老屋常見樓梯口直通車庫、中段採光不足、壁癌或老舊管線問題；比對作品時，建議優先留意與自家 屋型（透天／街屋／華廈） 及 屋齡 相近的案例。 準備基本資料再洽談： 整理房屋現況照片、樓層與坪數、預計裝修預算、家庭成員與生活習慣（例如是否需孝親房、工作區、寵物空間或出租規劃），有助於快速評估是否契合。 如果你想進一步縮小範圍或做功課，我可以接著協助： 整理台南老屋翻新諮詢與驗屋重點 依你的房屋類型與預算篩選方向",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "showdesign.com.tw",
+        "www.100.com.tw",
+        "www.91design.tw",
+        "www.dongsendesign.com",
+        "www.yixin.studio",
+        "yuechen-id.com"
+      ]
+    },
     {
       "evidence_id": "8128923383f050b8",
       "recommendation_status": "未提及晨陽",
@@ -1410,14 +1432,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
+      "pending": 3,
       "stored": 41,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 40,
+      "stored": 41,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1425,22 +1447,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 43
+      "no-evidence": 44
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "status": "pending",
-      "reason": "vendor_snapshot_too_large"
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-24",
+      "day": "2026-12-25",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1616,7 +1638,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
