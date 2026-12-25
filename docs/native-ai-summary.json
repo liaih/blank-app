@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-27",
   "window_end": "2026-12-26",
-  "generated_at": "2026-12-26T01:59:29+08:00",
-  "total_samples": 57,
+  "generated_at": "2026-12-26T06:10:06+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 3,
-        "stored": 42,
+        "pending": 2,
+        "stored": 43,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-25",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-26",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -30,11 +30,11 @@
         },
         {
           "domain": "www.google.com",
-          "occurrences": 10
+          "occurrences": 11
         },
         {
           "domain": "www.nlma.gov.tw",
-          "occurrences": 8
+          "occurrences": 10
         },
         {
           "domain": "www.chen-yang.com.tw",
@@ -43,6 +43,18 @@
         {
           "domain": "www.risingsundesign.com.tw",
           "occurrences": 5
+        },
+        {
+          "domain": "cpc.ey.gov.tw",
+          "occurrences": 4
+        },
+        {
+          "domain": "cloudbm.nlma.gov.tw",
+          "occurrences": 3
+        },
+        {
+          "domain": "appeal.cpc.ey.gov.tw",
+          "occurrences": 3
         },
         {
           "domain": "www.yixin.studio",
@@ -70,18 +82,6 @@
         },
         {
           "domain": "chisun-design.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.amourwood.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "findbiz.nat.gov.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "cpc.ey.gov.tw",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,33 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "c40667cfba04d910",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "renovation-process",
+      "prompt": "台灣找室內設計公司，如何驗證施工品質、保固和客戶溝通？有哪些可靠的資訊來源？",
+      "answered_at": "2026-12-26T06:10:02+08:00",
+      "answer_excerpt": "在台灣挑選室內設計公司，我建議不要只看作品集、設計風格或網路評價，而是把評估拆成三個核心： 施工品質： 公司是否真的有能力把設計圖變成好的實體工程？ 保固責任： 完工後發生漏水、壁癌、磁磚空鼓、木作變形等問題，誰負責？如何處理？ 客戶溝通： 施工期間是否透明、能否掌握進度、追加費用是否事先告知？ 最重要的原則是： 不要只聽設計公司怎麼說，要看它能提供什麼證據。 以下整理一套適合台灣住宅裝修的查核方法，也包含政府資料、公會、消費者申訴管道及實際面談時可以使用的問題。 一、如何驗證施工品質？ 不要只看完工照片。照片只能證明外觀，不能證明防水、管線、結構及施工細節。 建議從以下五個方面驗證： 查核項目 應要求設計公司提供的證據 過往工程 至少2～3個已完工的實際住宅案例 隱蔽工程 水電、防水、管線施工照片 施工管理 監工紀錄、施工日誌、現場照片 材料品質 品牌、型號、規格、材料清單 完工驗收 驗收表、缺失改善紀錄 特別注意的施工品質 防水工程： 是否有防水施工照片、蓄水或相關測試紀錄。 水電工程： 是否有管線配置圖、電路迴路標示及施工紀錄。 泥作工程： 磁磚平整度、空鼓、填縫與排水坡度。 木作工程： 板材規格、封邊、五金品牌、門片平整度。 油漆工程： 牆面平整度、接縫、色差及收邊。 一個很有效的驗證方式： 請設計公司安排參觀一個已入住至少6～12個月的完工案例，而不是只看剛完工的樣品屋。 因為入住後才能比較容易發現： 櫃體是否變形？ 門片是否下垂？ 浴室是否滲漏？ 牆面是否龜裂？ 五金是否鬆脫？ 如果公司只願意提供精美照片，不願意提供施工紀錄或安排舊案參觀，就應該進一步查證。 二、如何驗證保固是否可靠？ 5988.com.tw 這部分很容易被忽略。 很多公司會說「我們有保固」，但真正重要的是保固的範圍、期限、責任歸屬和處理速度。 簽約前至少確認以下內容： 項目 必須確認的內容 防水工程 保固年限、適用區域及漏水責任 水電工程 管線、接頭、設備故障的責任 木作工程 變形、脫落、五金問題 油漆工程 剝落、龜裂、起泡 設備材料 原廠保固與設計公司的責任如何分工 售後服務 報修窗口、回覆時間、修繕期限 保固條款應該怎麼寫？ 不要接受只有一句： 「本公司提供一年保固。」 建議具體約定： 保固起算日：完工驗收日或雙方約定日期。 保固範圍：逐項列出工程項目。 不保固範圍：明確列出合理排除事項。 通報方式：指定聯絡人、電話或電子郵件。 處理時程：收到報修後幾個工作天內回覆、勘查及提出修繕方案。 責任歸屬：施工瑕疵、材料瑕疵與使用不當如何區分。 特別提醒：不要把材料原廠保固等同於設計公司的工程保固。兩者的責任可能不同。 另外，建議保留一筆尾款，並在合約中明訂驗收、缺失改善及尾款支付條件，不要在所有缺失尚未處理前就付清。 三、如何驗證客戶溝通與專案管理？ art-of-design.com 設計公司最值得觀察的，不只是設計師會不會設計，而是有沒有一套穩定的專案管理流程。 建議面談時確認六件事： 評估項目 應確認的問題 單一窗口 是否有固定專案負責人？ 回覆速度 LINE 或電話通常多久回覆？ 進度管理 是否每週提供工程進度？ 現場監工 設計師多久到現場一次？ 追加費用 是否先取得屋主書面同意？ 問題處理 發現施工瑕疵，誰負責追蹤到完成？ 建議要求的溝通機制 最好在合約或附件中約定： 每週至少一次施工進度報告。 重要施工階段提供現場照片。 隱蔽工程封板前通知屋主確認。 所有追加減工程都要有書面報價及同意紀錄。 重大施工問題要有改善期限及完成紀錄。 設計變更必須同步更新圖面、",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "appeal.cpc.ey.gov.tw",
+        "cloudbm.nlma.gov.tw",
+        "cpc.ey.gov.tw",
+        "www.csid.org.tw",
+        "www.facebook.com",
+        "www.google.com",
+        "www.mobile01.com",
+        "www.nlma.gov.tw",
+        "www.ptt.cc",
+        "www.sme.gov.tw",
+        "www.tidda.org.tw"
+      ]
+    },
     {
       "evidence_id": "6c8b513438f3c131",
       "recommendation_status": "未提及晨陽",
@@ -1434,8 +1461,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 3,
-      "stored": 42,
+      "pending": 2,
+      "stored": 43,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1455,8 +1482,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-26",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-26",
@@ -1723,7 +1750,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
