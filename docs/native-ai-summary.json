@@ -6,14 +6,14 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-27",
   "window_end": "2026-12-26",
-  "generated_at": "2026-12-26T01:22:41+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-26T01:59:29+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 28,
       "existing_jobs": {
-        "pending": 2,
+        "pending": 3,
         "stored": 42,
         "failed": 0,
         "no-evidence": 0
@@ -100,34 +100,42 @@
     },
     {
       "platform": "Gemini",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
         "pending": 0,
-        "stored": 41,
+        "stored": 42,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 5,
       "direct_domain_citations": 2,
-      "answers_with_sources": 25,
-      "last_sample_date": "2026-12-25",
+      "answers_with_sources": 26,
+      "last_sample_date": "2026-12-26",
       "competitor_candidates": [],
       "cited_domains": [
         {
-          "domain": "www.yixin.studio",
+          "domain": "www.100.com.tw",
           "occurrences": 14
         },
         {
-          "domain": "www.100.com.tw",
-          "occurrences": 13
+          "domain": "www.yixin.studio",
+          "occurrences": 14
         },
         {
           "domain": "www.pro360.com.tw",
           "occurrences": 13
         },
         {
+          "domain": "www.jd-design.com.tw",
+          "occurrences": 8
+        },
+        {
           "domain": "journeylift.com.tw",
           "occurrences": 8
+        },
+        {
+          "domain": "www.lwhdesign.com",
+          "occurrences": 7
         },
         {
           "domain": "www.bhouse.com.tw",
@@ -140,14 +148,6 @@
         {
           "domain": "yourhome.tw",
           "occurrences": 6
-        },
-        {
-          "domain": "www.lwhdesign.com",
-          "occurrences": 5
-        },
-        {
-          "domain": "www.jd-design.com.tw",
-          "occurrences": 5
         },
         {
           "domain": "www.mobile01.com",
@@ -170,7 +170,7 @@
           "occurrences": 4
         },
         {
-          "domain": "11recommend.com",
+          "domain": "www.dotbrand.design",
           "occurrences": 3
         }
       ],
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 44
+        "no-evidence": 45
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,27 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "6c8b513438f3c131",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "renovation-process",
+      "prompt": "台灣找室內設計公司，如何驗證施工品質、保固和客戶溝通？有哪些可靠的資訊來源？",
+      "answered_at": "2026-12-26T01:59:15+08:00",
+      "answer_excerpt": "在台灣挑選室內設計公司，最怕「圖面好看但施工走鐘、保固找不到人、溝通全靠猜」。建議從 合法資格與施工品質、保固條款與驗收機制、溝通與流程透明度 三方面交叉驗證，並善用官方與真實屋主社群的資訊來源。 一、 如何驗證施工品質？ 先查合法承攬資格，再看工地細節 台灣法規中，承接受管制的室內裝修工程需具備合法「室內裝修業登記」與專任專業技術人員。可先核對公司統一編號與登記證字號，確認公司是否真實存續且具施工資格。 洽談時詢問誰擔任現場監工（設計師兼任或專職工務）、巡場頻率，以及是否能安排參觀 施工中工地 （看現場整潔、材料堆放與保護措施），而非只看精修完工照。 要求「階段驗收」與「隱蔽工程」留底 水電管線、防水層、木作封板前屬於隱蔽工程。優質團隊會在封板或覆蓋前拍照/錄影存檔，並安排屋主階段確認（例如浴室防水試水測試）。 報價單與建材規格透明化 報價單應列出工項、尺寸/數量、材料品牌與型號（例如板材等級、五金品牌、油漆型號），避免只寫「一式」或模糊的「依現場狀況」。材料進場時可比對是否與報價單及樣品一致。 二、 如何驗證保固與售後保障？ 保固不能只聽口頭承諾，必須寫入合約 台灣業界常見基礎工程保固期多為完工驗收後 1 年 左右（部分項目或公司會有不同規範），合約中應載明保固起算日、保固項目、修繕時程與責任歸屬。 釐清「施工瑕疵」與「設備原廠保固／人為耗損」 牆面龜裂、磁磚空心、櫃體五金調整不良、管線漏水等通常屬施工或安裝範疇；冷氣、廚具、衛浴設備或家電多半依各品牌原廠保固處理，消耗品與天災／使用不當則另計。確認清楚日後報修要找設計公司還是原廠窗口。 保留尾款與建立驗收單制度 依工程進度分期付款，尾款應與完工初驗／複驗改善完成連動。驗收時逐項列出缺失、拍照存證並簽認「工程驗收單」，改善完成後再複驗與結清尾款。 三、 如何驗證客戶溝通與合作模式？ 看前期的「傾聽與拆解能力」 ：初次諮詢時，好的設計師會先問生活習慣、家庭成員、收納痛點、預算上限與時程，而不是急著推銷風格或報超低價。 確認溝通管道與變更紀錄 ： 詢問日常回報方式（例如專屬群組、定期工地進度照片）、設計變更或追加減工程是否採 書面確認 並同步更新費用與工期，避免口頭約定各說各話。 觀察回覆節奏與界線 ：洽談期約定時間是否準時、圖面與報價說明是否清楚、是否願意坦誠說明缺點與限制（例如格局無法更動的結構牆或承重限制）。 四、 可靠的資訊來源有哪些？ 資訊類型 可靠來源方向 查詢與判讀重點 官方登記與法規 內政部國土管理署「建築管理資訊系統」（室內裝修業登記與專業技術人員查詢）、經濟部商工登記資料查詢、內政部／消保會公告之室內裝修契約範本 核對公司統編、登記證與技術人員資格；對照契約範本檢視審閱期（依法定型化契約通常提供至少 7 天審閱期）、付款比例與違約條款。 真實裝修經驗與踩雷討論 PTT（如居家裝修／室內設計相關看板）、Mobile01 居家裝修版、Dcard 居家生活／裝潢版 搜尋公司名稱或關鍵字時，留意長文開箱、施工過程照片與後續糾紛處理描述；對一面倒吹捧或短帳號留言保持保留。 作品集與設計脈絡 設計公司官網、Instagram／Facebook 粉專、台灣室內設計媒體與裝修平台專欄 觀察是否提供完整空間前後對比、平面配置邏輯與完工實景，而非僅有 3D 渲染圖。 在地口碑與鄰居經驗 社區管委會或住戶群組、親友實際完工經驗 同一社區的戶型與管線條件相近，在地施工經驗與售後配合度最具參考價值。 小提醒：若你目前是未登入狀態，登入 Google 帳號可方便保存對話紀錄與查核清單，隨時回來整理比較不同",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "www.100.com.tw",
+        "www.dotbrand.design",
+        "www.jd-design.com.tw",
+        "www.lwhdesign.com",
+        "www.wotel.com.tw"
+      ]
+    },
     {
       "evidence_id": "4c05037ac69e70fc",
       "recommendation_status": "未提及晨陽",
@@ -1413,14 +1434,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
+      "pending": 3,
       "stored": 42,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 41,
+      "stored": 42,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1428,22 +1449,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 44
+      "no-evidence": 45
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-25",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-26",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1707,7 +1728,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
