@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-28",
   "window_end": "2026-12-27",
-  "generated_at": "2026-12-27T01:02:24+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-27T03:42:26+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 3,
-        "stored": 43,
+        "pending": 2,
+        "stored": 44,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-26",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-27",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 42,
+        "pending": 0,
+        "stored": 43,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 4,
       "direct_domain_citations": 2,
-      "answers_with_sources": 25,
-      "last_sample_date": "2026-12-26",
+      "answers_with_sources": 26,
+      "last_sample_date": "2026-12-27",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -146,6 +146,10 @@
           "occurrences": 6
         },
         {
+          "domain": "zhuyueinteriordesign.com.tw",
+          "occurrences": 5
+        },
+        {
           "domain": "www.yufang-design.com.tw",
           "occurrences": 5
         },
@@ -154,11 +158,11 @@
           "occurrences": 5
         },
         {
-          "domain": "showdesign.com.tw",
+          "domain": "www.ysdaweb.com",
           "occurrences": 4
         },
         {
-          "domain": "zhuyueinteriordesign.com.tw",
+          "domain": "showdesign.com.tw",
           "occurrences": 4
         },
         {
@@ -168,10 +172,6 @@
         {
           "domain": "hhh.com.tw",
           "occurrences": 4
-        },
-        {
-          "domain": "www.dotbrand.design",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -206,6 +206,50 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "d3f6582bfede7d91",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "taoyuan-renovation",
+      "prompt": "桃園30年老屋翻新，如何選擇有工程管理與售後服務的室內設計公司？請列出公司與來源。",
+      "answered_at": "2026-12-27T03:42:21+08:00",
+      "answer_excerpt": "桃園30年老屋翻新：室內設計公司推薦與挑選指南 如果是桃園屋齡約30年的老屋，我會建議優先找具備以下三種能力的室內設計公司： 老屋整體翻修能力 ：不只是美化空間，還能處理水電管線、防水、浴室、廚房、牆面及老舊建材。 工程管理能力 ：有完整施工圖、工程預算表、工期表、工地巡查及進度回報。 售後保固服務 ：有正式保固條款、保固期限、維修聯絡窗口，而不是完工交屋後就找不到人。 我整理了桃園地區幾家值得優先洽詢的公司，以下以其公開的老屋翻修案例、工程管理流程及售後服務資訊作為初步篩選依據。 一、桃園室內設計公司推薦名單 優先洽詢 以下前三家特別值得先比較 1. 亨特室內設計 桃園區｜設計、工程管理、售後保固 老屋翻新：承接屋齡20年以上的老屋翻新。 工程管理：工程管理費為總工程款8%。 工程預算：舊屋翻新每坪10萬元起，實際依施工內容估價。 售後保固：系統櫃6年，其他工程項目1年或依產品原廠保固。 完工後提供永久專業諮詢。 最低工程接案金額80萬元。 推薦理由： 公開資訊對工程管理費、施工預算、保固年限都有明確說明，適合重視工程制度與售後責任的屋主。 地址：桃園市桃園區正光二街261巷3號 官方來源： 亨特室內設計－服務流程與售後保固 [1] 2. 燕居室內設計 中壢｜老屋翻修專業 專注老屋翻修、退休宅及新成屋設計。 針對30至40年老屋，從結構與水電問題開始評估。 考量漏水、管線老舊、格局不合等問題。 強調完善售後服務及保固。 可協助評估老宅延壽補助申請資格。 推薦理由： 這家特別值得列入30年老屋翻修的比較名單，因為其公開服務內容直接針對三、四十年老屋常見問題。 地址：桃園市中壢地區，服務涵蓋桃園及雙北。 官方來源： 燕居室內設計－老屋翻修及售後服務 [2] 3. 如魚得水室內裝修設計有限公司 楊梅｜工程進度回報與明確保固 有桃園平鎮、楊梅老屋翻新案例。 施工前繪製立面施工圖及3D圖。 安排工程進度表。 設計師全程監工並回報進度。 完工驗收後提供保固卡。 系統櫃體保固6年，木作工程保固1年。 推薦理由： 工程流程相對透明，特別是有工程進度表、監工回報及書面保固卡，適合希望掌握施工狀況的屋主。 地址：桃園市楊梅區金山街263號 電話：03-4756766 官方來源： 如魚得水－老屋翻新及服務流程 [3] 4. 森之屋室內設計 八德｜工程控管及進度管理 提供舊屋翻新、室內設計及室內裝修。 有完整設計圖冊、平立面圖及材料設備規格表。 工程期間提供進度報告及施工照片。 舊屋翻新監工費公開為8%。 完工驗收後啟動售後服務保固。 推薦理由： 工程管理流程相對完整，且有明確列出舊屋翻新的監工費用，值得納入報價比較。 地址：桃園市八德區忠勇一街59號1樓 電話：03-2184060 官方來源： 森之屋室內設計－服務流程及收費 [4] 5. 錡羽創意空間設計《室內裝修設計服務》\"需要先預約\"八德區北歐風裝潢｜老屋翻修｜住家裝潢｜商業空間規劃｜日式無印風｜預售屋客變 八德｜設計施工整合 提供住宅設計、室內裝修工程及老屋翻修。 強調設計與施工一體化。 設計師全程監工及施工品質控管。 完工後提供全場驗收。 提供售後諮詢及後續維修建議。 推薦理由： 適合希望由同一團隊處理設計、施工及後續維護的屋主。 地址：桃園市八德區仁德路211號1樓 電話：03-368-7946 官方來源： 錡羽創意空間設計－服務流程 [5] 二、五家公司比較 公司 工程管理 售後保固 特別值得比較的地方 亨特 管理費8% 系統櫃6年、其他工程1年 保固及收費明確 燕居 工程承包整合 有售後保固承諾 30",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "hemusih.com",
+        "www.hunterdesign.com.tw",
+        "www.likeafishdesign.com",
+        "ycid.com.tw"
+      ]
+    },
+    {
+      "evidence_id": "435e9777a4d51523",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "taoyuan-renovation",
+      "prompt": "桃園30年老屋翻新，如何選擇有工程管理與售後服務的室內設計公司？請列出公司與來源。",
+      "answered_at": "2026-12-27T03:42:19+08:00",
+      "answer_excerpt": "挑選桃園 30 年老屋翻新的室內設計公司時，核心重點在於 基礎工程能力（水電管線重拉、壁癌與防水、結構安全） 、 透明的施工排程與監工制度 ，以及 白紙黑字的售後保固範圍 。30 年屋齡的房屋常見老舊管線、滲漏水與格局不符現況等問題，建議選擇具備老屋實績且流程清楚的團隊。 一、 篩選具備「工程管理」與「售後服務」的 5 個關鍵指標 老屋基礎工程與管線更新經驗 30 年老屋通常需要全室重拉給排水與電線（含電箱升壓、獨立迴路規劃）及重新施作防水層。 確認公司是否能針對壁癌、漏水抓源頭，而非僅做表面遮蓋；若涉及老舊公寓或透天公共修繕，也可留意是否熟悉相關補助與法規規範。 完整的工程管理流程與報價明細 優先選擇有明確階段流程（丈量、提案、報價、合約排程、施工管理、完工驗收）的公司。 報價單應列出工項、材料規格、數量與單價，並釐清「設計費」與「工程管理／監工費」如何計算，避免後續追加減爭議。 固定工班與現場監工頻率 了解是由設計師親自監工、配置專職工地主任，或搭配長期配合的固定工班，以及施工進度回報方式。 書面保固契約與分項保固年限 口頭承諾不如書面保障。確認驗收時是否提供正式保固書或保固條款，並區分木作、泥作、防水、水電管線、油漆等不同工項的保固起算日與責任範圍。 售後維修窗口與處理機制 詢問入住後若發生五金鬆脫、油漆裂紋或滲漏水等狀況，聯絡窗口、派工速度與保固期滿後的付費維修標準。 二、 桃園老屋翻新相關設計公司與來源參考 以下整理公開資料中於桃園提供老屋翻新／舊屋翻修服務，且提及施工管理、流程或保固相關資訊的公司（實際合作前仍需依您的房屋屋況、預算與合約條款親自洽談確認）： 公司／品牌名稱 服務與特色摘要 來源連結 蛻殼研究所（雅和室內設計相關品牌） 專注老屋改造與住宅空間設計，服務涵蓋桃園、雙北與竹北；官網說明涵蓋丈量、報價與合約排程、施工管理、完工驗收與保固，並整理老屋防水工法與管線更新等議題。 蛻殼研究所官網 / 老屋改造流程 雅和室內設計 服務涵蓋桃園等地區，提供新屋規劃與舊屋翻修；公開文章提及驗收時提供保固合約與說明，記載木作、泥作、防水、管線、油漆等工項的保固起訖與責任範圍。 瓦特兄弟推薦文章 / 裝潢保固說明文章 堂朝建築室內設計 位於桃園，提供住宅與商空設計及老屋翻新相關內容；報導與評比提及具備建築設計思維與專業工班協助，從空間配置、材質選用到施工監工皆有掌握。 經濟日報報導 / Hippolife 評比 采旎室內裝修設計有限公司 位於桃園，提供室內設計、老宅改造與裝修工程；官網服務項目包含「售後服務・品質保固」，並列出依屋齡分級的設計費參考與監工費比例。 采旎室內裝修設計服務頁 大心室內設計裝修工程 位於桃園區，服務項目包含住宅空間與老屋翻新。 瓦特兄弟推薦文章 三、 洽談與簽約前的實務建議 先做屋況初勘再比價： 30 年老屋的拆除清運、水電重拉與防水補強往往占預算大宗，建議請 2～3 家團隊到場丈量勘查後再比較報價與工期。 確認「室內裝修許可」需求： 若涉及變更隔間或達一定規模的室內裝修，應確認是否需要申請室內裝修許可及相關費用歸屬。 保留驗收與保固文件： 完工驗收時逐項測試水壓、排水、插座迴路與門窗開關，並將保固書、建材型錄與竣工圖說妥善留存。 若想針對您的老屋狀況進一步縮小範圍，可以從以下方向繼續： 整理老屋翻新報價與監工必問清單 說明老屋水電與防水施工重點",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "hippolife.tw",
+        "money.udn.com",
+        "wattbrother.com",
+        "wmn.com.tw",
+        "www.cainispacedesign.com",
+        "www.workband.com.tw",
+        "www.ysdaweb.com",
+        "zhuyueinteriordesign.com.tw"
+      ]
+    },
     {
       "evidence_id": "c40667cfba04d910",
       "recommendation_status": "未提及晨陽",
@@ -1412,14 +1456,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 3,
-      "stored": 43,
+      "pending": 2,
+      "stored": 44,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 42,
+      "pending": 0,
+      "stored": 43,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1433,13 +1477,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-27",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-27",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-27",
@@ -1495,12 +1539,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
