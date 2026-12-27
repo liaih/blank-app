@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-29",
   "window_end": "2026-12-28",
-  "generated_at": "2026-12-28T01:34:24+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-28T05:23:40+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 3,
-        "stored": 44,
+        "pending": 2,
+        "stored": 45,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-27",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-28",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -43,6 +43,10 @@
         {
           "domain": "cpc.ey.gov.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "www.bendesign.tw",
+          "occurrences": 3
         },
         {
           "domain": "cloudbm.nlma.gov.tw",
@@ -79,10 +83,6 @@
         {
           "domain": "chisun-design.com",
           "occurrences": 3
-        },
-        {
-          "domain": "www.amourwood.com.tw",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 1,
-        "stored": 43,
+        "pending": 0,
+        "stored": 44,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 4,
       "direct_domain_citations": 2,
-      "answers_with_sources": 25,
-      "last_sample_date": "2026-12-27",
+      "answers_with_sources": 26,
+      "last_sample_date": "2026-12-28",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -138,6 +138,10 @@
           "occurrences": 7
         },
         {
+          "domain": "www.bhouse.com.tw",
+          "occurrences": 6
+        },
+        {
           "domain": "yourhome.tw",
           "occurrences": 6
         },
@@ -147,10 +151,6 @@
         },
         {
           "domain": "www.yufang-design.com.tw",
-          "occurrences": 5
-        },
-        {
-          "domain": "www.bhouse.com.tw",
           "occurrences": 5
         },
         {
@@ -206,6 +206,50 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "6ff90e7f062cf2dc",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "taichung-condo",
+      "prompt": "台中25坪新成屋裝潢，推薦值得比較的室內設計公司與其擅長的風格。",
+      "answered_at": "2026-12-28T05:23:35+08:00",
+      "answer_excerpt": "台中 25 坪新成屋，我會建議優先比較 3～5 間有住宅實績、擅長中小坪數規劃的室內設計公司 ，不要只看作品照片，也要比較平面配置、收納能力、工程管理及報價透明度。 25 坪新成屋通常不需要做太多複雜裝修，最值得投資的是： 空間配置： 客餐廳動線、開放式廚房、房間尺度。 收納設計： 玄關、電視牆、臥室衣櫃及儲藏空間。 材質與燈光： 讓空間有質感，又不會因為過多造型而顯得狹小。 預算控制： 把預算放在木作、櫃體、燈光、空調及必要工程，而不是過度裝飾。 以下整理值得納入初步比較的台中設計團隊。 一、值得比較的 8 間台中室內設計公司 我把名單分成「風格美感型」、「機能收納型」及「新成屋實績型」。以下風格是依照目前可查到的作品及公司介紹整理，不代表公司只做這一種風格。 1. 芽米室內設計 優先比較 擅長：現代人文、木質調、沉穩簡約。 特色：有台中 28 坪新成屋案例，重視開放式客餐廳、木質櫃體及燈光層次。 適合：喜歡溫潤、耐看、不過度華麗的住宅。 28 坪新成屋作品參考 [1] 台中西屯區｜Google 評價 4.8／5（59 則） 2. 盛毅設計 擅長：現代簡約、北歐、灰白留白、工業混搭。 特色：新成屋、老屋及系統櫃整合，從設計到施工管理都有服務。 適合：重視預算控制、實用收納與整體施工整合的屋主。 官方網站與作品集 [2] 台中南屯區 3. 羿辰室內設計 25 坪實績值得看 擅長：現代簡約、客製化住宅風格。 特色：作品集有多個約 25 坪新成屋案例，包括 3 房 2 廳格局。 適合：希望參考相近坪數、相近格局實際完工成果的人。 官方作品集 [3] 4. 初寓設計 擅長：現代簡約、俐落質感、生活導向設計。 特色：強調從屋主生活習慣出發，整合格局、動線、收納及材質。 適合：不想套用制式風格，希望設計師依生活需求量身規劃。 台中住宅作品與介紹 [4] 5. 空房子室內設計 擅長：日式溫潤、低調奢華、大面收納。 特色：作品包括梧棲新成屋的日式溫潤風，以及清水新成屋的大面收納設計。 適合：喜歡無印風、木質調、乾淨俐落的居家氛圍。 官方作品集 [5] 6. 工緒空間設計 擅長：依屋主需求客製化、現代質感、自然材質。 特色：重視生活習慣、光線、材質及軟裝細節。 適合：對居家氛圍、家具搭配及細節完整度有要求的人。 官方介紹 [6] 7. 勝利室內裝修 擅長：現代簡約、機能收納、質感住宅。 特色：從丈量、設計到施工監管的一條龍服務。 適合：重視工程管理及施工過程有人統籌的屋主。 官方網站 [7] 8. 本設計 Ben Design 擅長：日式侘寂、奶茶色、現代質感。 特色：有新成屋裝潢及預售屋客變服務，作品著重材質與光影。 適合：喜歡溫柔色系、侘寂風及細膩氛圍的人。 官方網站與作品 [8] 台中西屯區｜Google 評價 5.0／5（139 則） 二、8 間公司的風格快速比較 公司 主要風格 25 坪參考價值 芽米 現代人文、木質 高 盛毅 北歐、現代簡約 高 羿辰 現代簡約 很高 初寓 生活感、現代質感 高 空房子 日式、無印 高 工緒 客製化、自然材質 中高 勝利 現代、機能收納 中高 本設計 侘寂、奶茶色 高 我會優先約談 芽米、羿辰、盛毅、空房子、本設計 這五間。 原因是它們的作品方向或案例中，有比較值得拿來對照 25 坪住宅的條件，不必只比較誰的樣品照最漂亮。 三、25 坪新成屋，裝潢預算怎麼抓？ 以下是初步規劃預算，不是上述公司的正式報價。假設 25 坪為權狀坪數，實際施作範圍會依室內實坪及格局而不同。 裝潢程度 初步預算 基礎實用型 80～120 萬 ",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "frich-design.com.tw",
+        "gongxuind.com",
+        "www.bendesign.tw",
+        "www.inspace-interior.com",
+        "www.winning0602.com",
+        "www.yamspace.com",
+        "www.yichen-design.com.tw",
+        "www.yulungroup.com"
+      ]
+    },
+    {
+      "evidence_id": "2090fd8943d6351e",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "taichung-condo",
+      "prompt": "台中25坪新成屋裝潢，推薦值得比較的室內設計公司與其擅長的風格。",
+      "answered_at": "2026-12-28T05:23:34+08:00",
+      "answer_excerpt": "在台中規劃 25 坪新成屋裝潢時，空間正好落在「可做兩房放大公區或三房但需精算尺度」的關鍵坪數。挑選團隊時，除了看風格是否對頻，更要確認該公司對 25 坪動線、收納與新成屋基礎交屋細節的掌握度。 Opens in a new window 台中25坪現代風新成屋設計｜木蘊微光的溫潤日常- 居然空間設計｜Gentle ... 台中25坪現代風客餐廳參考. Source: 居然空間設計 台中值得比較的室內設計公司與擅長風格 以下整理在台中有公開 25 坪住宅或新成屋案例、且風格與定位各有特色的設計公司供比較（註：部分品牌如「浩室設計」已有公開資訊顯示永久歇業，洽詢前請先確認最新營業與接案狀態）： 設計公司 擅長風格 25坪／新成屋定位與特色 適合哪類屋主 豐聚設計 現代輕奢風、簡約質感風 有明確 25 坪新成屋案例（如兩房兩廳兩衛搭配玻璃隔間書房、礦物塗料與鍍鈦細節），重視格局取捨與公區放大。 重視格局規劃（兩房／書房／三房比較）、偏好低調輕奢與機能平衡者。 九日設計 現代輕工業風、混搭風、北歐與鄉村混搭 公開作品含 25 坪新成屋案例，擅長灰白與木質平衡、自然光影與彈性機能角落（如窗邊臥榻結合書桌）。 喜歡理性線條搭配木質溫度、希望將收納與生活動線做細緻整合者。 珥本設計 簡約人文、現代義式、洗鍊都會風 強調「人、生活、空間、材質、光、形式」的秩序與留白，重比例與材質真實性，不靠過度裝飾堆疊。 偏好安靜克制、重視比例與材質細節，不想讓家被流行元素綁架者。 Salt 空間設計 北歐風、鹽系侘寂、自然簡約 有台中 25 坪簡約渡假寓所案例，擅長淨透色調、自然底色與無壓空間感。 想要回家像渡假、偏好明亮通透或帶點自然靜謐氛圍者。 歐威室內設計 現代簡約／機能住宅 有台中 25 坪新成屋案例紀錄，適合用來對照不同格局配置與預算拿捏方式。 希望多方比對平面配置、預算分配與實務施工細節者。 25 坪新成屋比稿與預算評估重點 先定格局再談風格： 25 坪做三房容易壓縮客廳與單間臥室尺度，建議請設計師同一張平面畫出「寬敞兩房」、「兩房加書房」與「三房」版本對照，確認採光、動線與收納位置。 新成屋預算抓法： 台中新成屋裝潢依設計深淺、材料與工程項目不同，常見抓法多以室內坪數估算，若含設計與工程、但不含冷氣家電家具窗簾，一般會抓在每坪約 4～7 萬元區間（以 25 坪計約 100 萬～175 萬元不等，實際仍依材質與客製程度浮動）。 洽談前先準備的資訊： 攜帶建商家配圖、明確列出家庭成員與未來 3～5 年變化、標註哪些建商附屬設備要沿用或替換，以及總預算上限（分清裝潢工程費與冷氣、家電、家具、窗簾費）。 想進一步推進哪一項？ 整理 25 坪格局配置與預算分配建議 列出見設計師時的必問與比價清單",
+      "excerpt_truncated": false,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "gentleliving-design.com",
+        "money.udn.com",
+        "www.bhouse.com.tw",
+        "www.order.com.tw"
+      ]
+    },
     {
       "evidence_id": "d3f6582bfede7d91",
       "recommendation_status": "未提及晨陽",
@@ -1411,14 +1455,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 3,
-      "stored": 44,
+      "pending": 2,
+      "stored": 45,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 1,
-      "stored": 43,
+      "pending": 0,
+      "stored": 44,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1432,13 +1476,13 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-28",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-28",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Perplexity": {
       "day": "2026-12-28",
@@ -1583,12 +1627,12 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 1,
+            "samples": 2,
             "mentions": 0,
             "direct_citations": 0
           },
