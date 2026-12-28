@@ -6,14 +6,14 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-30",
   "window_end": "2026-12-29",
-  "generated_at": "2026-12-29T03:58:04+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-29T05:45:07+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 28,
       "existing_jobs": {
-        "pending": 2,
+        "pending": 3,
         "stored": 45,
         "failed": 0,
         "no-evidence": 0
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
         "pending": 0,
-        "stored": 44,
+        "stored": 45,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 4,
       "direct_domain_citations": 2,
-      "answers_with_sources": 25,
-      "last_sample_date": "2026-12-28",
+      "answers_with_sources": 26,
+      "last_sample_date": "2026-12-29",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -118,12 +118,12 @@
           "occurrences": 14
         },
         {
-          "domain": "www.pro360.com.tw",
+          "domain": "www.100.com.tw",
           "occurrences": 11
         },
         {
-          "domain": "www.100.com.tw",
-          "occurrences": 10
+          "domain": "www.pro360.com.tw",
+          "occurrences": 11
         },
         {
           "domain": "www.jd-design.com.tw",
@@ -138,6 +138,14 @@
           "occurrences": 7
         },
         {
+          "domain": "plans.com.tw",
+          "occurrences": 6
+        },
+        {
+          "domain": "www.yufang-design.com.tw",
+          "occurrences": 6
+        },
+        {
           "domain": "www.bhouse.com.tw",
           "occurrences": 6
         },
@@ -147,10 +155,6 @@
         },
         {
           "domain": "zhuyueinteriordesign.com.tw",
-          "occurrences": 5
-        },
-        {
-          "domain": "www.yufang-design.com.tw",
           "occurrences": 5
         },
         {
@@ -168,10 +172,6 @@
         {
           "domain": "www.youtube.com",
           "occurrences": 4
-        },
-        {
-          "domain": "money.udn.com",
-          "occurrences": 3
         }
       ],
       "tested_prompt_ids": [
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 47
+        "no-evidence": 48
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,26 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "b8fa88dc6d05c003",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "small-home-budget",
+      "prompt": "台灣20坪小宅室內裝潢預算80萬，有哪些設計公司和工程管理問題需要比較？",
+      "answered_at": "2026-12-29T05:44:33+08:00",
+      "answer_excerpt": "在 20 坪小宅、預算 80 萬元 的條件下，這筆金額屬於「精準控管型」預算。若是 屋況佳的新成屋或輕裝潢 （不大幅拆改格局、不動水電與泥作大工程），80 萬可涵蓋基礎照明、必要櫃體、油漆與局部軟裝或家電；若是 老屋翻新 （需重拉管線、防水或大量泥作），80 萬通常只能聚焦在核心安全與局部區域，很難做到全室精裝修。 以下整理適合此預算級距的廠商類型與挑選方向，以及必須比較的工程管理重點。 一、 預算 80 萬可比較的設計與裝修類型 台灣市面上接 80 萬案子的團隊，通常不會是主打高單價客製化訂製的大型設計公司（許多大型設計案起跳在 150 萬以上），建議從以下三類對象切入比較，並向各家索取針對 20 坪、80 萬上限 的初步提案與報價邏輯： 廠商類型 適合情境 優勢 比較與風險提醒 中小型設計工作室／接小坪數案件的設計公司 （如部分主打小宅或輕裝修之團隊，如公開資訊顯示有 80 萬起跳或 20 坪輕裝修案例之工作室/公司） 新成屋、輕裝潢、需要動線與收納整合、重視視覺與風格一致性 兼顧空間規劃與美感，較能協助把關圖面與施工細節 需確認 設計費 是否另計、最低承接門檻是否含稅，以及工班是否為長期配合團隊 系統櫃／局部裝修整合廠商 預算集中在衣櫃、鞋櫃、餐邊櫃等收納，搭配油漆、燈具與地板 櫃體板材與五金計價較透明，交期與組裝效率高 較少處理複雜格局變更或老屋水電/泥作；跨工種（如水電、木作、冷氣）協調需確認由誰負責 統包／工班團隊 屋況明確、需求偏實用機能、希望把預算多留給工程本體與家電家具 省去部分設計費溢價，溝通直接、成本彈性較高 設計圖面與美感搭配較仰賴屋主自己做功課，合約與施工標準需寫得更細 挑選建議： 實務上建議至少比較 2～3 家不同類型或報價結構的團隊 。先確認「80 萬是純工程款，還是包含設計費、冷氣、窗簾、家具家電與備用金」，避免拿「只算工程」與「全包總預算」的報價直接互比。 二、 80 萬預算必比較的 6 大工程管理問題 小預算最怕「低報高走」或「完工後發現漏算必備項目」。比價與簽約前，建議逐項核對以下工程管理問題： 1. 預算結構與備用金配置 工程與非工程切分： 確認報價中是否已含設計費、工程管理費、稅金、保護工程、廢棄物清運與完工清潔。 預留備用金： 裝潢預算應預留約 10% 以上的備用金（以 80 萬為例，約 8～12 萬區間），用來因應拆除後才浮現的壁癌、管線老化或地面不平，不要為了讓初版報價壓在 80 萬內而把備用金歸零。 2. 估價單明細與「一式」陷阱 拒絕模糊籠統： 遇到「油漆一式」「水電一式」「木作一式」等項目，務必要求列出具體坪數、施作道數、材料品牌/型號、櫃體尺寸與五金規格（如鉸鏈、滑軌）。 確認排除項目： 明確寫出冷氣洗孔/安裝、燈具安裝、衛浴設備拆裝、窗簾盒或窗簾軌道是否包含在內，避免入住前才被迫追加。 3. 變更追加規則與書面流程 先報價、後施工： 施工期間若要新增插座、調整櫃體深度或變更材質，必須先由對方提供書面追加/減單金額與工期影響，經屋主確認後再施作，切忌口頭答應。 帳目追蹤： 要求建立清楚的總帳表，同步呈現「合約總價、已付金額、追加減項目、剩餘應付金額」。 4. 施工排程、監工頻率與現場溝通 工期與工序： 確認預計開工日、各階段工期（如拆除、水電、泥作、木作/系統櫃、油漆、清潔）與完工交屋日，並了解工種銜接是否順暢。 監工與回報機制： 詢問現場由設計師、專案經理還是工頭負責監工，一週巡場幾次、是否提供施工進度照片回報，以及遇到現場問題時的回報窗口。 5. 付款條件與合約保障 分期付款： 避免一次",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "plans.com.tw",
+        "www.100.com.tw",
+        "www.openworld.tv",
+        "www.yufang-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "6ff90e7f062cf2dc",
       "recommendation_status": "未提及晨陽",
@@ -1410,14 +1430,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
+      "pending": 3,
       "stored": 45,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 44,
+      "stored": 45,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1425,22 +1445,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 47
+      "no-evidence": 48
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-28",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-29",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1675,7 +1695,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
