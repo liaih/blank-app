@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-11-30",
   "window_end": "2026-12-29",
-  "generated_at": "2026-12-29T05:45:07+08:00",
-  "total_samples": 57,
+  "generated_at": "2026-12-29T10:55:05+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 3,
-        "stored": 45,
+        "pending": 2,
+        "stored": 46,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-28",
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-29",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -41,8 +41,16 @@
           "occurrences": 7
         },
         {
+          "domain": "chisun-design.com",
+          "occurrences": 4
+        },
+        {
           "domain": "cpc.ey.gov.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "taid.org.tw",
+          "occurrences": 3
         },
         {
           "domain": "www.bendesign.tw",
@@ -74,14 +82,6 @@
         },
         {
           "domain": "ec575.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.chengyi-design.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.amourwood.com.tw",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,27 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "31b9adcc0ab4bd92",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "small-home-budget",
+      "prompt": "台灣20坪小宅室內裝潢預算80萬，有哪些設計公司和工程管理問題需要比較？",
+      "answered_at": "2026-12-29T10:54:58+08:00",
+      "answer_excerpt": "以台灣目前的裝潢市場來看， 20坪小宅、總預算80萬元，建議採取「設計簡化、工程品質優先、收納整合」的策略。 這個預算並非不能做出有質感的住宅，但最重要的是控制工程範圍，避免設計費、木作、系統櫃及追加工程吃掉預算。 我會建議你不要只比較設計公司的作品，而是同時比較以下三件事： 設計能力： 能否把20坪空間規劃得寬敞、實用。 工程管理： 是否有完整報價、工期、監工及驗收制度。 預算透明度： 80萬元能否涵蓋實際入住需要，而不是只有漂亮的初始報價。 一、20坪、80萬元的建議預算分配 先以一般中古屋、沒有大規模拆除或結構問題為假設，提供一個初步配置： 總裝潢預算 80萬元 基礎工程（水電、泥作、拆除） 16 萬 天花板、油漆、地板 13 萬 系統櫃、收納及局部木作 20 萬 廚房、衛浴局部更新 10 萬 燈具、窗簾及五金 6 萬 設計及工程管理費 7 萬 預備追加款 8 萬 以上為規劃用的目標分配，不是廠商報價。若需要全室換水電、全室衛浴重做或大量拆除，必須重新調整。 我的建議是： 系統櫃優先於大量訂製木作。 不做過多造型天花板。 優先處理插座、照明、收納及動線。 保留至少8～10萬元作為不可預期的工程預備金。 二、台中可以優先詢價的設計公司 如果你的房子在台中，我會建議先找3～5家公司詢價，不要一開始就只鎖定高單價的風格型設計公司。 以下是依照台中地區搜尋到的業者，作為第一輪比較名單。這不是施工品質排名，也不代表已確認都能承接80萬元的預算。 1. 十光室內設計 TenLight Interior Design 台中北區 電話：0923-255-683 建議詢問：是否有20坪左右、控制在80萬元內的完整住宅案例。 2. 解構室內設計有限公司 台中北屯 電話：04-2426-9952 建議詢問：小坪數格局、系統櫃配置，以及設計和工程是否分開報價。 3. 漫蔓繪室內裝修有限公司 | 台中店 台中北屯 電話：04-2243-1914 建議詢問：工程承攬內容、材料規格、工班管理及保固方式。 4. 九日設計 台中南屯 電話：04-2254-8010 建議詢問：是否能提供與你預算相近的完工案例及工程明細。 5. 渼家室內裝修有限公司 - 台中北屯專業室內設計師 台中北屯 電話：0975-821-836 建議詢問：設計、裝修、系統櫃是否能整合在同一份預算計畫中。 台中室內設計公司位置 重設檢視 展開地圖 十光室內設計 TenLight Interior Design ★ 5 · Interior designer 已關閉 解構室內設計有限公司 ★ 4.8 · Interior designer 已關閉 漫蔓繪室內裝修有限公司 | 台中店 ★ 5 · Interior fitting contractor 已關閉 九日設計 ★ 4.9 · Interior designer 已關閉 渼家室內裝修有限公司 - 台中北屯專業室內設計師 ★ 5 · Interior designer 已關閉 另外，有兩家值得參考其公開收費與流程資訊： 駿品設計 [1] ：公開說明設計、工程分階段簽約，並列出小坪數設計服務與保固流程。 主月室內裝修設計 [2] ：公開設計費、工程管理費及不同屋齡的預算參考。 這兩家的公開資訊可以作為比較報價制度的參考，但要特別注意：公開工程預算不代表能符合你的80萬元上限。 [1, 2] 三、挑選設計公司，最重要的10個比較問題 我建議你把下面這份清單帶去跟每家公司洽談。 比較項目 必須詢問的問題 1. 設計費 每坪多少？是否有最低收費？ 2. 工程管理",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "chisun-design.com",
+        "fliphtml5.com",
+        "taid.org.tw",
+        "www.immanuel-77.com",
+        "www.jyunpin.com"
+      ]
+    },
     {
       "evidence_id": "b8fa88dc6d05c003",
       "recommendation_status": "未提及晨陽",
@@ -1430,8 +1451,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 3,
-      "stored": 45,
+      "pending": 2,
+      "stored": 46,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1451,8 +1472,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-29",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-29",
@@ -1690,7 +1711,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
