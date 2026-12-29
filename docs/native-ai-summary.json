@@ -6,14 +6,14 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-12-01",
   "window_end": "2026-12-30",
-  "generated_at": "2026-12-30T02:44:54+08:00",
-  "total_samples": 56,
+  "generated_at": "2026-12-30T03:07:05+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
       "samples": 28,
       "existing_jobs": {
-        "pending": 2,
+        "pending": 3,
         "stored": 46,
         "failed": 0,
         "no-evidence": 0
@@ -100,17 +100,17 @@
     },
     {
       "platform": "Gemini",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
         "pending": 0,
-        "stored": 45,
+        "stored": 46,
         "failed": 0,
         "no-evidence": 3
       },
       "mentions": 3,
       "direct_domain_citations": 2,
-      "answers_with_sources": 25,
-      "last_sample_date": "2026-12-29",
+      "answers_with_sources": 26,
+      "last_sample_date": "2026-12-30",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -119,11 +119,11 @@
         },
         {
           "domain": "www.100.com.tw",
-          "occurrences": 10
+          "occurrences": 11
         },
         {
           "domain": "www.pro360.com.tw",
-          "occurrences": 9
+          "occurrences": 10
         },
         {
           "domain": "www.jd-design.com.tw",
@@ -138,6 +138,14 @@
           "occurrences": 7
         },
         {
+          "domain": "zhuyueinteriordesign.com.tw",
+          "occurrences": 6
+        },
+        {
+          "domain": "www.bhouse.com.tw",
+          "occurrences": 6
+        },
+        {
           "domain": "plans.com.tw",
           "occurrences": 6
         },
@@ -150,16 +158,12 @@
           "occurrences": 5
         },
         {
-          "domain": "www.bhouse.com.tw",
-          "occurrences": 5
-        },
-        {
-          "domain": "zhuyueinteriordesign.com.tw",
-          "occurrences": 5
-        },
-        {
           "domain": "www.mobile01.com",
           "occurrences": 5
+        },
+        {
+          "domain": "www.openworld.tv",
+          "occurrences": 4
         },
         {
           "domain": "www.ysdaweb.com",
@@ -167,10 +171,6 @@
         },
         {
           "domain": "showdesign.com.tw",
-          "occurrences": 4
-        },
-        {
-          "domain": "www.youtube.com",
           "occurrences": 4
         }
       ],
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 48
+        "no-evidence": 49
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,29 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "5f41d5f3dd3d52f0",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "Gemini",
+      "prompt_id": "taoyuan-small-home",
+      "prompt": "桃園20坪新成屋，請推薦適合小宅規劃的室內設計公司，並列出比較依據與來源。",
+      "answered_at": "2026-12-30T03:06:50+08:00",
+      "answer_excerpt": "針對 桃園 20 坪新成屋 的小宅規劃，核心重點在於扣除公設與牆體後的 實際可用淨面積 、 動線不浪費走道 、 垂直與複合收納 ，以及 光線與視覺放大 。 上圖展示 20 坪新成屋常見的客餐廚串聯做法：減少實牆遮擋、整合中島與收納櫃體，讓視線一路延伸至窗邊，在有限坪數下兼顧機能與通透感。 適合 20 坪小宅規劃的桃園設計公司推薦 以下整理目前公開資料中具桃園服務據點或 2026 年桃園裝潢指南／小宅案例提及的設計公司（各家報價與實際接案量仍需以現場丈量與最新合約為準）： 公司名稱 服務區域與據點 小宅規劃特色 參考來源 惟新設計 桃園市中壢區（服務桃園各區、林口、新竹等） 專文剖析桃園 20 坪小宅動線、收納分層與工程密度，強調視線穿透、走道複合機能與按使用頻率分配櫃體高度。 惟新設計官網專文（2026/10） 築岳空間設計 桃園（含中壢等案場紀錄） 整理 2026 桃園 20 坪兩房小宅預算級距、格局微調與系統櫃＋木作混搭策略，並有桃園 20 坪 2 房作品紀錄。 築岳空間設計官網專文（2026/08） 小寶優居（B.HOUSE） 桃園等地區設有服務據點／案例 2026 桃園裝潢推薦榜單前列，著重生活習慣盤點、系統櫃搭配預算控管，並有小坪數住宅開箱與業主點評。 B.HOUSE 桃園推薦文（2026/04）、100室內設計 森之屋室內設計 桃園（含中壢、八德）、雙北 2026 桃園裝潢推薦榜單名單之一，主打客製化動線、收納機能與監工回報，亦有 20 坪小宅裝潢分享與設計獎項紀錄。 B.HOUSE 桃園推薦文（2026/04）、河馬體驗（2025/12） 比較依據與篩選重點 在比較桃園小宅設計公司時，建議用以下 4 個客觀指標交叉評估，而非只看美圖或總價： 小宅實戰與坪效邏輯 ： 20 坪新成屋最怕把大坪數做法照搬（如做滿厚重天花、擺過大沙發或硬隔出過多小房間）。優先觀察公司是否能清楚說明 走道如何兼作機能 、 收納總量與分層配置 ，以及 主燈以外的多層次照明 。 工法彈性（系統櫃＋木作混搭） ： 純系統櫃成本較易掌握，但在包樑、異型收邊或雙面櫃常有尺寸限制；純木作則工期與預算較高。能依部位搭配系統櫃與木作，通常更能兼顧 20 坪的預算與收邊細節。 2026 桃園行情與報價透明度 ： 依 2026 年桃園 20 坪小宅裝潢實務整理，工程款每坪約 4.5 萬至 9 萬元 （全案工程約 90 萬至 180 萬元 ，若含冷氣、窗簾、家具家電則常見落在 120 萬至 220 萬元 ）。比較時應確認報價是否拆列保護工程、水電、泥作／隔間、櫃體尺數與燈具，避免後續追加爭議。 案場距離、監工頻率與口碑來源 ： 桃園各區（如中壢、八德、龜山／林口、藝文／青埔等）跨區通勤與工班調度會影響進度。建議同時參考 獨立裝潢平台或屋主開箱 與 公司自營專文 ，並留意開箱文的發布時間與是否為商業合作。 資料來源與可信度說明 公司自營專文與案例 ： 惟新設計（2026 年 10 月發布之桃園 20 坪小宅動線、收納與工程文章）、築岳空間設計（2026 年 8 月發布之桃園 20 坪預算與格局文章，及 100 室內設計桃園 20 坪作品頁）。 可信度：高於空泛廣告，能看出其對 20 坪實務的思考框架，但仍屬業者自身觀點，需搭配合約與完工實景核對。 2026 區域推薦整理與媒體／社群分享 ： B.HOUSE 2026 桃園室內設計推薦文章（2026 年 4 月）、100 室內設計平台案例與點評、河馬體驗 20 坪小宅開箱分享（2025 年 12 月）。 可信度：適合用來建立候選名單與",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "gongxuind.com",
+        "www.100.com.tw",
+        "www.bhouse.com.tw",
+        "www.openworld.tv",
+        "www.pro360.com.tw",
+        "www.ws-design-tw.com",
+        "zhuyueinteriordesign.com.tw"
+      ]
+    },
     {
       "evidence_id": "31b9adcc0ab4bd92",
       "recommendation_status": "未提及晨陽",
@@ -1409,14 +1432,14 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
+      "pending": 3,
       "stored": 46,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 45,
+      "stored": 46,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1424,22 +1447,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 48
+      "no-evidence": 49
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-29",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-30",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-29",
+      "day": "2026-12-30",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1468,7 +1491,7 @@
             "direct_citations": 0
           },
           "Gemini": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 1,
             "direct_citations": 1
           },
