@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:09:04+08:00",
+  "generated_at": "2026-12-31T01:46:38+08:00",
   "source": "私人 GSC page 維度的每日已存檔資料，無新增外部 API 呼叫",
   "scope": "已授權官網的 NEWS／開箱頁面；只涵蓋 GSC 已回傳的 page 維度，非全站無限制爬取",
   "last_gsc_day": "2026-12-26",
@@ -827,7 +827,7 @@
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
       "needs_article_review": true,
       "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
+      "title_source": "last_verified_official_h1"
     },
     {
       "id": "discovery-news-content-143",
@@ -851,7 +851,7 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "needs_article_review": true,
       "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
+      "title_source": "last_verified_official_h1"
     },
     {
       "id": "discovery-news-content-544",
@@ -875,7 +875,7 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "needs_article_review": true,
       "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
+      "title_source": "last_verified_official_h1"
     },
     {
       "id": "discovery-news-content-445",
@@ -899,7 +899,7 @@
       "reason": "點擊比前 28 天明顯減少；需先區分曝光、排名、季節性及裝置因素，不能直接整篇重寫。",
       "needs_article_review": true,
       "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
+      "title_source": "last_verified_official_h1"
     },
     {
       "id": "discovery-news-content-390",
@@ -923,7 +923,7 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "needs_article_review": true,
       "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
+      "title_source": "last_verified_official_h1"
     },
     {
       "id": "discovery-news-content-65",
@@ -947,7 +947,7 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "needs_article_review": true,
       "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
+      "title_source": "last_verified_official_h1"
     },
     {
       "id": "discovery-news-content-137",
@@ -971,7 +971,7 @@
       "reason": "本頁近 28 天已有曝光且 CTR 偏低，先檢查實際 SERP 標題、競爭結果與搜尋意圖；不是證明文章品質不佳。",
       "needs_article_review": true,
       "evidence_level": "GSC page 維度；未核對該 URL 的搜尋字詞或正文內容",
-      "title_source": "official_h1"
+      "title_source": "last_verified_official_h1"
     }
   ],
   "important": "新發現的 URL 僅為候選，不自動建立可上稿 HTML；必須先檢查原文、格局圖及 GSC query×page。",
@@ -1063,6 +1063,13 @@
     "news-content.php?id=224": "桃園高鐵A18「站前新銳」，入住建築大師李天鐸設計的日式美學宅 | 興富發建設 | 晨陽共好機構",
     "news-content.php?id=176": "新北世界級市政核心，三重「築禾交響院」| 築禾建設 | 晨陽共好機構",
     "news-content.php?id=113": "桃園機捷A18站完備機能，青埔「新大南青山」| 新大建設 | 晨陽共好機構",
+    "news-content.php?id=463": "桃園市桃園區「鴻築麗苑」打造簡約北歐風 | 桃園室內設計裝修 | 晨陽設計",
+    "news-content.php?id=143": "青埔重劃區A19站，中壢「和洲紅不讓」| 和洲建設 | 新理想行銷 | 晨陽共好機構",
+    "news-content.php?id=544": "新北市永和區「恆詠」靜雅風質感宅邸｜新北室內設計裝修｜晨陽設計",
+    "news-content.php?id=445": "新北市中和區「弘暉大禧」現代輕奢宅 | 新北室內設計裝修 | 晨陽設計",
+    "news-content.php?id=390": "林口A7建案 | 「大華昇耕」格局設計提案 | 林口室內設計裝修 | 晨陽設計",
+    "news-content.php?id=65": "正A7捷運核心，龜山「竹城甲子園」| 竹城建設 | 海悅廣告 | 晨陽共好機構",
+    "news-content.php?id=137": "高鐵特區國際級指標建案，青埔「日勝新京站」| 集順生活科技 | 晨陽共好機構",
     "news-content.php?id=750": "桃園小檜溪昭揚大河院，薄荷綠情調的現代法式輕奢宅",
     "news-content.php?id=182": "新北都會心臟地帶，土城區「金城舞」NO2 都心花園 | 精業建設、茂德機構 | 晨陽共好機構",
     "news-content.php?id=331": "林口A7重劃區「允將大聚」秒入住簡約的療癒空間｜林口室內設計裝修｜晨陽設計",
@@ -1095,13 +1102,6 @@
     "news-content.php?id=363": "高雄後驛生活圈新地標「興富發博愛」享擁捷運車站高機能交通宅｜興富發建設｜晨陽共好機構",
     "news-content.php?id=494": "台中豐原區「坤聯富豐原匯」打造兼具高坪效機能的現代質感宅 | 台中室內設計裝修 | 晨陽設計",
     "news-content.php?id=57": "沉浸人文咖啡香，台中「惠宇山曦」| 惠宇建設 | 晨陽共好機構",
-    "news-content.php?id=55": "新北鳳鳴，親民宅邸「微笑海悅」| 海悅國際 | 晨陽共好機構",
-    "news-content.php?id=463": "桃園市桃園區「鴻築麗苑」打造簡約北歐風 | 桃園室內設計裝修 | 晨陽設計",
-    "news-content.php?id=143": "青埔重劃區A19站，中壢「和洲紅不讓」| 和洲建設 | 新理想行銷 | 晨陽共好機構",
-    "news-content.php?id=544": "新北市永和區「恆詠」靜雅風質感宅邸｜新北室內設計裝修｜晨陽設計",
-    "news-content.php?id=445": "新北市中和區「弘暉大禧」現代輕奢宅 | 新北室內設計裝修 | 晨陽設計",
-    "news-content.php?id=390": "林口A7建案 | 「大華昇耕」格局設計提案 | 林口室內設計裝修 | 晨陽設計",
-    "news-content.php?id=65": "正A7捷運核心，龜山「竹城甲子園」| 竹城建設 | 海悅廣告 | 晨陽共好機構",
-    "news-content.php?id=137": "高鐵特區國際級指標建案，青埔「日勝新京站」| 集順生活科技 | 晨陽共好機構"
+    "news-content.php?id=55": "新北鳳鳴，親民宅邸「微笑海悅」| 海悅國際 | 晨陽共好機構"
   }
 }
