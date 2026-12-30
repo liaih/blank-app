@@ -4,23 +4,23 @@
   "not_first_party_analytics": true,
   "not_real_consumer_query_volume": true,
   "not_own_tavily_rag": true,
-  "window_start": "2026-12-01",
-  "window_end": "2026-12-30",
-  "generated_at": "2026-12-30T23:31:55+08:00",
-  "total_samples": 58,
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-31",
+  "generated_at": "2026-12-31T02:45:01+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 29,
+      "samples": 28,
       "existing_jobs": {
-        "pending": 2,
+        "pending": 3,
         "stored": 47,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 2,
       "direct_domain_citations": 2,
-      "answers_with_sources": 29,
+      "answers_with_sources": 28,
       "last_sample_date": "2026-12-30",
       "competitor_candidates": [],
       "cited_domains": [
@@ -29,11 +29,11 @@
           "occurrences": 32
         },
         {
-          "domain": "www.google.com",
-          "occurrences": 11
+          "domain": "www.nlma.gov.tw",
+          "occurrences": 10
         },
         {
-          "domain": "www.nlma.gov.tw",
+          "domain": "www.google.com",
           "occurrences": 10
         },
         {
@@ -103,14 +103,14 @@
       "samples": 29,
       "existing_jobs": {
         "pending": 0,
-        "stored": 46,
+        "stored": 47,
         "failed": 0,
         "no-evidence": 3
       },
-      "mentions": 3,
-      "direct_domain_citations": 2,
-      "answers_with_sources": 26,
-      "last_sample_date": "2026-12-30",
+      "mentions": 4,
+      "direct_domain_citations": 3,
+      "answers_with_sources": 27,
+      "last_sample_date": "2026-12-31",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -130,6 +130,10 @@
           "occurrences": 8
         },
         {
+          "domain": "yourhome.tw",
+          "occurrences": 7
+        },
+        {
           "domain": "www.lwhdesign.com",
           "occurrences": 7
         },
@@ -147,10 +151,6 @@
         },
         {
           "domain": "plans.com.tw",
-          "occurrences": 6
-        },
-        {
-          "domain": "yourhome.tw",
           "occurrences": 6
         },
         {
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 49
+        "no-evidence": 50
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,29 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "f13564f4b855a4d0",
+      "recommendation_status": "有提及但未確認推薦",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "林口 A7 重劃區橫跨林口與龜山生活圈，新成屋交屋後的裝潢重點通常在於： 收納配置、防潮與除濕動線、冷氣管線與吊隱式設備安排，以及社區管委會裝潢規定（如施工時段、裝潢保證金、電梯保護與垃圾清運） 。 以下整理幾家可透過公開網站查詢作品或公司資訊的林口／A7 周邊設計公司，並附上可直接核對的官方或查詢來源： 1. 建議比較的在地與周邊設計公司 公司名稱 區域與特色重點 可驗證來源 寓宇宏空間設計 登記於林口區文化三路一段，提供新成屋、客變與舊屋翻新規劃；官網有列出新成屋流程與設",
+      "platform": "Gemini",
+      "prompt_id": "a7-new-home",
+      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
+      "answered_at": "2026-12-31T02:44:45+08:00",
+      "answer_excerpt": "林口 A7 重劃區橫跨林口與龜山生活圈，新成屋交屋後的裝潢重點通常在於： 收納配置、防潮與除濕動線、冷氣管線與吊隱式設備安排，以及社區管委會裝潢規定（如施工時段、裝潢保證金、電梯保護與垃圾清運） 。 以下整理幾家可透過公開網站查詢作品或公司資訊的林口／A7 周邊設計公司，並附上可直接核對的官方或查詢來源： 1. 建議比較的在地與周邊設計公司 公司名稱 區域與特色重點 可驗證來源 寓宇宏空間設計 登記於林口區文化三路一段，提供新成屋、客變與舊屋翻新規劃；官網有列出新成屋流程與設計費計價說明（供洽詢基準參考）。 寓宇宏空間設計官網 ／ 經濟部商工登記查詢 禾貳設計（HO INTERIOR DESIGN） 官網標示深耕林口地區，涵蓋居家設計、客變、舊屋翻新與 3D 繪製、施工監工流程。 禾貳設計官網 晨陽室內設計 在林口 A7 樂善三路設有據點，官網有針對 A7 建案格局與裝修規劃整理案例導覽。 晨陽室內設計官網（A7 建案導覽） 齊岩設計 服務範圍涵蓋林口、龜山、雙北與桃園，官網設有住宅作品導覽與聯絡資訊。 齊岩設計官網（作品導覽） 萊尼薾室內設計 商工登記位於桃園龜山區，專注住宅設計、系統家具與客變規劃。 萊尼薾室內設計官網 ／ 經濟部商工登記查詢 2. 交屋後比價與篩選的 4 個實務檢查點 先核對社區規約與管委會規定： 交屋後進場前，先向社區管委會確認施工時間、假日是否可施工、裝潢保證金金額、保護材範圍，以及是否需要建築師或專業技師簽證（涉及隔間變更或特定裝修規模時）。 查核公司登記與裝修資格： 簽約前可透過 經濟部商工登記公示資料查詢服務 核對公司名稱、資本額與登記狀態；若涉及法定室內裝修審查項目，可進一步查詢業者是否具備合法室內裝修業登記資格。 要求「分項報價」而非「一式統包」： 比較 2～3 家提案時，確認木作、系統櫃、水電、油漆、燈具、清潔與監工費是否逐項列明材質規格與計價單位，避免後期追加預算爭議。 確認 A7 案場經驗與售後保固： 詢問對方近期在 A7 或相似格局建案的施工經驗，並確認完工後的保固年限、保固範圍（例如五金、板材、油漆裂縫或水電）與維修回應方式。 3. 洽談前建議準備的資料 建商提供的 竣工圖／室內平面配置圖 與水電、冷氣管線位置圖。 家庭成員人數、生活作息、收納需求（如衣物、家電、嬰幼童用品或工作區）與總預算上限。 偏好的空間風格參考圖與預計入住時間。",
+      "excerpt_truncated": false,
+      "mentions_brand": true,
+      "has_citations": true,
+      "cited_domains": [
+        "findbiz.nat.gov.tw",
+        "www.chen-yang.com.tw",
+        "www.chiyandesign.com",
+        "www.cj-design.com.tw",
+        "www.ho-indesign.com",
+        "www.lainier-space.com",
+        "yourhome.tw"
+      ]
+    },
     {
       "evidence_id": "9a3f9537aef92605",
       "recommendation_status": "未提及晨陽",
@@ -1410,56 +1433,18 @@
         "www.100.com.tw",
         "www.gomag.com.tw"
       ]
-    },
-    {
-      "evidence_id": "ae6627f84ff91a9c",
-      "recommendation_status": "未提及晨陽",
-      "explicit_recommendation_verified": false,
-      "evidence_excerpt": "",
-      "platform": "Gemini",
-      "prompt_id": "a7-new-home",
-      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
-      "answered_at": "2026-12-01T08:19:32+08:00",
-      "answer_excerpt": "林口 A7（桃園龜山文青生活圈、樂善一路至文化一路一帶）近年交屋量大，新成屋裝潢多集中在 2～3 房小宅收納、預售客變微調、現代簡約與北歐無印風 。挑選在地設計公司時，建議優先選擇在 林口、龜山 A7／A8／A9 設有實體據點 ，且有該區新成屋（如遠雄、富宇、竹城、興富發等建案）實績的團隊，能大幅降低工班車程成本與溝通時間。 以下整理 4 家在林口與 A7 區域深耕、具備公開作品與實體據點的設計公司供比較，並附上查核標準： 一、林口／A7 在地設計公司比較 公司名稱 據點位置 主打風格與強項 適合屋主類型 官網與可驗證平台來源 日作空間設計 新北市林口區文化三路一段 現代簡約、日式無印、小坪數機能收納與動線重整；在林口與 A7 重劃區累積大量新成屋實績 注重收納機能、喜歡溫潤木質調的 2～3 房首購族 搜尋「日作空間設計」官網及 100室內設計、幸福空間專頁 思銳室內設計 新北市林口區（鄰近林口長庚／A8 生活圈） 現代風、輕奢風、系統櫃與木作整合；擅長處理樑柱修飾與採光引導 預算精準控制、希望兼顧質感與耐用度的家庭 搜尋「思銳室內設計」官網及設計家 Searchome 專頁 三宅一秀空間創藝 桃園市龜山區／林口生活圈（服務涵蓋 A7～A9） 現代人文、混搭風、格局微調與軟裝搭配；對重劃區大樓管委會裝修規範熟悉 希望整體美感一致、包含家具軟裝統籌的屋主 搜尋「三宅一秀空間創藝」官網及 100室內設計專頁 歐德傢俱連鎖事業（林口店） 新北市林口區文化二路一段 系統櫃起家、綠建材板材認證、全台連鎖保固與透明計價 屋況單純（不需大動泥作水電）、重視環保無毒與快速完工者 搜尋「歐德傢俱 林口店」官網門市資訊 (註：因目前系統限制無法直接輸出可點擊的超連結網址，建議您直接透過「公司全名＋100室內設計」或「公司全名＋設計家 Searchome」檢索，這些第三方室內設計平台皆有經過審核的真實完工案例、坪數與預算區間可交叉比對。) 二、比較與接洽 A7 設計公司的 4 個關鍵步驟 查詢政府合法登記（避開無牌工作室） 前往內政部國土管理署「建築物室內裝修業登記資料查詢系統」或經濟部「商工登記公示資料查詢服務」，輸入公司名稱，確認其具備 「建築物室內裝修業登記證」 （擁有專業設計與施工技術人員資格），才能合法向 A7 社區管委會與桃園市政府申請室內裝修許可。 鎖定「同社區或同建商」實績 A7 許多建案（如遠雄新未來、富宇敦峰、竹城甲子園等）擁有相似的格局通病（如暗廳、穿堂煞、大樑壓床、廚房狹小）。諮詢時直接詢問設計師是否有做過「同社區」或「同建商」的案子，有經驗的團隊能直接提出針對該建案樑位與管線的成熟解法。 釐清計費結構與最低接案門檻 設計費： 林口 A7 區域行情約落在每坪 3,500～6,500 元 （視設計師資歷而定）。 工程管理費： 約為總工程款的 8%～12% 。 低消門檻： 新成屋裝潢總預算建議抓在 每坪 5～8 萬元 （不含家電與活動家具）；部分設計公司對新成屋設有最低工程款門檻（例如 80 萬或 100 萬元以上），初步諮詢時應先確認。 確認「統包＋系統櫃」與「純設計公司」的差異 若您的新成屋不需敲牆改格局、水電只需微調插座，可比較 系統櫃品牌（如歐德、綠的傢俱） 或 在地統包工程行 ，省下設計費並縮短工期（約 1～1.5 個月）。 若需要改動格局、天花板造型、隱藏門或全室風格統籌，則建議委由 合法室內設計公司 繪製完整施工圖並監工（工期約 2～3 個月）。 您可以告訴我更多房屋條件，我能幫您進一步規劃： 依據坪數與預算試算 A7 新成屋裝潢費用",
-      "excerpt_truncated": true,
-      "mentions_brand": false,
-      "has_citations": false,
-      "cited_domains": []
-    },
-    {
-      "evidence_id": "7c138ba2feb8d905",
-      "recommendation_status": "未提及晨陽",
-      "explicit_recommendation_verified": false,
-      "evidence_excerpt": "",
-      "platform": "ChatGPT",
-      "prompt_id": "a7-new-home",
-      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
-      "answered_at": "2026-12-01T00:42:28+08:00",
-      "answer_excerpt": "如果是 林口 A7 重劃區的新成屋，交屋後才開始裝潢 ，我會建議不要只比較林口市區的設計公司，也要把龜山樂善、文化一路、長庚周邊的設計團隊納入。 A7 新成屋常見的裝潢需求包括： 建商附贈設備如何保留或整合，避免重複花錢。 玄關、餐廳、客廳的收納與動線規劃。 全室天花板、燈光、窗簾、冷氣與空調管線整合。 主臥、更衣室、次臥及書房的空間利用。 系統櫃與木作比例，避免預算失控。 新成屋施工保護、驗收及保固。 我會優先比較「有林口／龜山服務經驗、有住宅作品、能提供完整工程管理」的公司，而不是單純看網路評價。 一、值得優先比較的設計公司 以下是依據在地服務範圍、官方網站、住宅作品及公開服務資訊整理的初步名單。這是值得詢價的候選名單，不代表已經實地查核施工品質。 1. 華豐室內設計 優先詢價 龜山樂善二路 官方網站有多個龜山、林口新成屋案例。 自有施工團隊，強調工程管理。 適合想做完整住宅裝潢、重視施工整合的屋主。 Google 商家資料：4.7／5，34 則評論。 官方網站： 華豐室內設計 [1] [1] 2. 藝采室內裝修設計有限公司 優先詢價 龜山區萬壽路二段575號 公開資料提及創辦人有木作、泥作背景。 適合希望比較施工細節、木作與工程整合的屋主。 商家資料：5.0／5，123 則評論。 建議索取最近兩年的新成屋完工案例及完整報價。 網站與公開收費資訊可再向業者核實；目前不把第三方介紹文章當成官方報價。 [2, 3] 3. 參寓室內設計 3fcondo 服務北北桃，規劃 A7 據點 官網公開設計費：基本風格每坪 5,000 元，重度風格每坪 6,500 元。 新成屋工程監管費：工程總價 5%。 提供丈量、平面配置、工程估價及進度管理。 適合重視報價透明度、希望事前掌握費用的屋主。 官方網站： 參寓室內設計 [4] 注意：官網聯絡頁曾公告 A7 辦公室預計 2026 年開幕，建議確認目前實際營業據點。 [4, 5] 4. 寓宇宏空間設計 Your Home 林口／A7 住宅設計 官網有林口 A7 新成屋、預售屋客變相關作品。 有多種住宅風格案例可參考。 適合希望從作品風格、空間規劃及居住需求來挑選設計師的屋主。 官方網站： Your Home 寓宇宏 [6] [6] 5. UC 設計 林口區民生路22號1樓 官網列有建築室內設計乙級及室內裝修工程管理乙級證照。 重視材質、動線及收納機能。 有 10～30 坪左右住宅作品資訊。 適合希望確認設計與工程專業證照的屋主。 官方網站： UC 設計 [7] [8] 6. 明象空間設計 M.X Space Design 桃園龜山／林口服務 官網列出新成屋、毛胚屋、預售屋及中古屋服務。 設計風格偏向簡約、留白、自然材質。 適合重視整體視覺、質感及居家氛圍的屋主。 官方網站： 明象空間設計 [9] [9] 二、公司位置與 A7 周邊分布 以下先標示有取得在地商家地址的幾間公司，方便安排實際拜訪。 A7、龜山周邊設計公司位置 重置视图 展开地图 地图数据当前不可用 🏠 華豐室內設計 ★ 4.7 · Interior designer 已关闭 🏠 藝采室內裝修設計有限公司 ★ 5 · Interior designer 已关闭 🏠 私家室內設計 ★ 5 · Interior designer 已关闭 🏠 桔舍建築空間設計-桃園室內設計裝修工程 ★ 5 · Interior designer 已关闭 🏠 歐德系統傢俱連鎖事業(長庚店) | 室內設計、居家裝潢 ★ 4.9 · Interior designer 已关闭 地圖",
-      "excerpt_truncated": true,
-      "mentions_brand": false,
-      "has_citations": true,
-      "cited_domains": [
-        "3fcondo.com",
-        "huafengs.com.tw",
-        "journeylift.com.tw",
-        "www.google.com",
-        "www.mxspacedesign.com",
-        "www.ucdesign.com.tw",
-        "yourhome.tw"
-      ]
     }
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 2,
+      "pending": 3,
       "stored": 47,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
       "pending": 0,
-      "stored": 46,
+      "stored": 47,
       "failed": 0,
       "no-evidence": 3
     },
@@ -1467,22 +1452,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 49
+      "no-evidence": 50
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-30",
-      "status": "stored",
-      "reason": ""
+      "day": "2026-12-31",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Gemini": {
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "status": "stored",
       "reason": ""
     },
     "Perplexity": {
-      "day": "2026-12-30",
+      "day": "2026-12-31",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1594,14 +1579,14 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 3,
+            "samples": 2,
             "mentions": 2,
             "direct_citations": 2
           },
           "Gemini": {
             "samples": 3,
-            "mentions": 1,
-            "direct_citations": 1
+            "mentions": 2,
+            "direct_citations": 2
           },
           "Perplexity": {
             "samples": 0,
