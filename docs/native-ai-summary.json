@@ -6,27 +6,31 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-12-02",
   "window_end": "2026-12-31",
-  "generated_at": "2026-12-31T02:45:01+08:00",
-  "total_samples": 57,
+  "generated_at": "2026-12-31T05:38:59+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 3,
-        "stored": 47,
+        "pending": 2,
+        "stored": 48,
         "failed": 0,
         "no-evidence": 0
       },
-      "mentions": 2,
-      "direct_domain_citations": 2,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-30",
+      "mentions": 3,
+      "direct_domain_citations": 3,
+      "answers_with_sources": 29,
+      "last_sample_date": "2026-12-31",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 32
+          "occurrences": 33
+        },
+        {
+          "domain": "www.chen-yang.com.tw",
+          "occurrences": 11
         },
         {
           "domain": "www.nlma.gov.tw",
@@ -37,8 +41,8 @@
           "occurrences": 10
         },
         {
-          "domain": "www.chen-yang.com.tw",
-          "occurrences": 7
+          "domain": "9wood.com.tw",
+          "occurrences": 5
         },
         {
           "domain": "chisun-design.com",
@@ -47,6 +51,10 @@
         {
           "domain": "cpc.ey.gov.tw",
           "occurrences": 4
+        },
+        {
+          "domain": "www.lu-woo.com",
+          "occurrences": 3
         },
         {
           "domain": "taid.org.tw",
@@ -74,14 +82,6 @@
         },
         {
           "domain": "www.dongsendesign.com",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.money101.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "ec575.com",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,27 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "aa194f44a1e992d0",
+      "recommendation_status": "有提及但未確認推薦",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "林口 A7 新成屋裝潢：值得比較的室內設計公司 如果是林口 A7 重劃區的新成屋，交屋後才開始裝潢，我會建議先找 3～5 家有林口、龜山實際服務經驗，而且能提供新成屋作品的設計公司 比價。 不要只看 Instagram 或完工照片。A7 新成屋通常需要特別比較： 空間坪數有限時，玄關、餐廳、客廳與臥室的收納整合。 建商原始格局、水電、插座與燈具配置是否需要修改。 系統櫃、木作、天花板與冷氣管線的整合。 工程報價是否透明，有沒有追加減管理機制。 監工頻率、工程進度及完工保固。 ",
+      "platform": "ChatGPT",
+      "prompt_id": "a7-new-home",
+      "prompt": "林口A7新成屋交屋後想裝潢，應該比較哪些在地設計公司？附可驗證網站來源。",
+      "answered_at": "2026-12-31T05:38:55+08:00",
+      "answer_excerpt": "林口 A7 新成屋裝潢：值得比較的室內設計公司 如果是林口 A7 重劃區的新成屋，交屋後才開始裝潢，我會建議先找 3～5 家有林口、龜山實際服務經驗，而且能提供新成屋作品的設計公司 比價。 不要只看 Instagram 或完工照片。A7 新成屋通常需要特別比較： 空間坪數有限時，玄關、餐廳、客廳與臥室的收納整合。 建商原始格局、水電、插座與燈具配置是否需要修改。 系統櫃、木作、天花板與冷氣管線的整合。 工程報價是否透明，有沒有追加減管理機制。 監工頻率、工程進度及完工保固。 以下是我找到的第一輪比較名單。這是依據在地服務、A7 案例及公開資訊整理的候選名單，不代表已經實地查核施工品質或推薦排名。 一、優先比較的 6 家 1. 晨陽室內設計／晨陽共好機構 A7 在地優先洽詢 A7 設有服務據點：龜山區樂善三路110號1樓。 有 A7「欣時代」、「富宇上城」等實際住宅規劃案例。 提供新成屋裝潢、預售屋客變及住宅設計。 值得比較：團隊規模、工程管理及售後服務。 要問清楚：設計師是否親自負責你的案場、監工是否固定。 網站： 晨陽官方網站 [1] 案例： 欣時代 A7 案例 [2] ｜ 富宇上城案例 [3] 來源：公司官方網站。 [4, 2, 3] 2. 九木住宅設計 有 A7 周邊案例 有龜山新成屋「新潤翡麗」案例。 有林口「九揚華尚」新成屋案例。 公開作品包含收納、格局調整、廚房隔間等需求。 值得比較：小坪數收納及生活動線的設計能力。 網站： 九木住宅設計 [5] 案例： 新潤翡麗 [6] ｜ 九揚華尚 [7] 來源：公司作品頁。 [6, 7] 3. 光寓空間設計 地址：新北市林口區仁愛路二段263號2樓。 公開作品有 A7 35 坪新成屋、31 坪新成屋等。 平台公開資訊列出新成屋裝潢每坪 8 萬元起，整屋接案 100 萬元起。 公開資訊列有一年保固。 值得比較：中坪數住宅的預算配置及收納設計。 網站： 100室內設計－光寓空間設計 [8] 來源：設計公司平台檔案及作品資訊。 [8] 4. 綠屋室內裝修空間設計 林口設有門市 林口、龜山均為服務範圍。 有新成屋、預售屋客變及老屋翻新服務。 公開新屋設計費每坪 5,000 元。 工程管理費公開列為工程款的 5%。 強調設計、施工、監工整合及完工保固。 值得比較：收費透明度及工程管理制度。 網站： 綠屋林口室內設計 [9] ｜ 桃園服務資訊 [10] 來源：公司官方網站。 [10, 9] 5. 華豐室內設計 地址：龜山區樂善二路217號。 官方網站公開近 20 年北台灣服務經驗。 表示有自己的施工團隊。 作品包含龜山及林口的新成屋。 值得比較：自有施工團隊及工程品質管理。 網站： 華豐室內設計 [11] 來源：官方網站及商家資料。 [11] 6. 統包先生室內裝修龜山店 地址：龜山區文化七路182巷26弄1號。 主要定位為整合式住宅裝修統包。 公開服務範圍包含龜山、林口、A7。 設計、工程發包、施工管理及售後支援整合。 值得比較：如果不追求高度客製化設計，而希望工程整合順暢，可以納入比價。 來源：商家公開資料。此輪尚未找到可確認的官方作品網站，建議先索取完工案例及報價單。 二、地理位置參考 以下標示有商家地址可供定位的龜山在地選項： A7 周邊裝潢公司位置 重設檢視 展開地圖 華豐室內設計 ★ 4.7 · Interior designer 已關閉 統包先生室內裝修龜山店 ★ 5 · Interior fitting contractor 已關閉 三、這幾家應該怎麼比較？ 公司 最值得比較的地方 我會優先",
+      "excerpt_truncated": true,
+      "mentions_brand": true,
+      "has_citations": true,
+      "cited_domains": [
+        "9wood.com.tw",
+        "huafengs.com.tw",
+        "www.100.com.tw",
+        "www.chen-yang.com.tw",
+        "www.lu-woo.com"
+      ]
+    },
     {
       "evidence_id": "f13564f4b855a4d0",
       "recommendation_status": "有提及但未確認推薦",
@@ -1437,8 +1458,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 3,
-      "stored": 47,
+      "pending": 2,
+      "stored": 48,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1458,8 +1479,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2026-12-31",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2026-12-31",
@@ -1579,9 +1600,9 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
-            "mentions": 2,
-            "direct_citations": 2
+            "samples": 3,
+            "mentions": 3,
+            "direct_citations": 3
           },
           "Gemini": {
             "samples": 3,
