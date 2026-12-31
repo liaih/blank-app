@@ -6,27 +6,27 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-12-03",
   "window_end": "2027-01-01",
-  "generated_at": "2027-01-01T01:29:03+08:00",
-  "total_samples": 56,
+  "generated_at": "2027-01-01T03:03:08+08:00",
+  "total_samples": 57,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
         "pending": 2,
-        "stored": 48,
+        "stored": 49,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 3,
       "direct_domain_citations": 3,
-      "answers_with_sources": 28,
-      "last_sample_date": "2026-12-31",
+      "answers_with_sources": 29,
+      "last_sample_date": "2027-01-01",
       "competitor_candidates": [],
       "cited_domains": [
         {
           "domain": "www.100.com.tw",
-          "occurrences": 30
+          "occurrences": 35
         },
         {
           "domain": "www.chen-yang.com.tw",
@@ -102,7 +102,7 @@
       "platform": "Gemini",
       "samples": 28,
       "existing_jobs": {
-        "pending": 0,
+        "pending": 1,
         "stored": 47,
         "failed": 0,
         "no-evidence": 3
@@ -194,7 +194,7 @@
         "pending": 0,
         "stored": 0,
         "failed": 0,
-        "no-evidence": 50
+        "no-evidence": 51
       },
       "mentions": 0,
       "direct_domain_citations": 0,
@@ -206,6 +206,24 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "770f7dd80ec065b4",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "kaohsiung-condo",
+      "prompt": "高雄首購族規劃室內裝潢，怎麼挑選設計公司？有哪幾家公司值得比較？",
+      "answered_at": "2027-01-01T03:00:29+08:00",
+      "answer_excerpt": "高雄首購族挑選室內設計公司，我會建議不要一開始就找「最漂亮、最有名」的設計公司，而是先找 能控制預算、懂小坪數收納、工程透明，而且願意把報價寫清楚的團隊 。 因為首購族通常同時要負擔房貸、家具家電、搬家及裝潢費用，最怕的不是裝潢不夠漂亮，而是裝潢到一半預算失控，或入住後才發現插座、收納、動線都不符合生活習慣。 以下從高雄在地找公司、比較方式及預算規劃三個方向整理。 一、首購族挑設計公司的 6 個重點 評估項目 建議注意事項 預算透明度 是否提供分項報價、材料品牌及數量 設計能力 是否有類似坪數、格局的完工案例 收納規劃 是否考量日常用品、清潔工具及行李收納 工程管理 是否有固定工班、工地主任及施工進度表 合約保障 是否載明付款節點、追加減項及保固 溝通服務 是否願意解釋材料差異，而非一味推銷高價方案 特別提醒： 不要只看 3D 渲染圖。一定要看實際完工照片，最好能看與自己房屋坪數、格局相近的案例。 二、高雄值得列入比較的 4 家設計公司 我會先挑以下四家做第一輪諮詢。這不是單純依網路評分排名，而是依照首購族比較在意的預算、住宅案例、工程管理及服務內容來篩選。 1. 歐印空間設計 優先比較 苓雅區｜新成屋、小坪數、系統收納 公開接案門檻約 70 萬起。 設計費約 4,000 元／坪起。 新成屋裝潢約 4 萬元／坪起。 有 16～25 坪住宅案例，包含日式、現代風。 提供設計、施工圖、工程管理及完工驗收流程。 適合：想兼顧美觀、收納與預算的首購族。 資料： [1, 2] 官方網站與作品集 [3] 2. 日景室內設計 首購族可優先詢價 仁武區｜小宅、生活機能、收納 公開接案門檻約 100 萬起。 設計費約 3,800 元／坪起。 新成屋裝潢約 4 萬元／坪起。 有 15 坪及 18 坪新成屋案例。 公開資料有完工驗收、保固及分階段付款資訊。 適合：重視日常動線、預算分配及施工後服務的人。 資料： [4] 作品與業主評價 [4] 3. 三屏設計 SPDesign 楠梓區｜工程整合、系統櫃、老屋翻新 公開接案門檻約 50 萬起。 設計費約 3,500 元／坪起。 新成屋裝潢約 4 萬元／坪起。 提供自營工班、分階段付款及完工保固等服務資訊。 也承接局部裝修。 適合：希望有工程團隊協助，並重視合約及施工進度的人。 資料： [5] 作品與業主評價 [6] 4. 楓藝高雄室內設計 左營區｜整體設計、質感住宅、全案工程 公開接案門檻約 100 萬起。 設計費約 5,000 元／坪起。 官網公開新成屋工程約 8～10 萬元／坪起。 有自營工班、分階段付款及一年內保固等資訊。 適合：預算較充裕，希望完整規劃設計與工程品質的人。 資料： [7] 作品與業主評價 [7] 我的初步建議： 預算 60～100 萬：先問三屏、歐印是否符合承接條件。 預算 100～150 萬：歐印、日景、三屏都可以詢價。 預算 150 萬以上：再把楓藝納入比較，評估完整設計及工程品質。 以上是各平台公開的起始價格與接案門檻，不是最終報價；坪數、施工範圍、材料及家具家電都會影響總價。 三、公司位置分布 以下標出四家公司的位置，方便安排實地諮詢。 高雄室內設計公司位置 重設檢視 展開地圖 歐印空間設計 ★ 5 · Interior designer 日景室內設計 ★ 5 · Interior designer 已關閉 楓藝高雄室內設計 ★ 4.8 · Interior designer 已關閉 三屏設計 SPDesign ★ 4.7 · Interior designer 已關閉 四、首購族最容易忽",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "ohindesign.com",
+        "www.100.com.tw"
+      ]
+    },
     {
       "evidence_id": "aa194f44a1e992d0",
       "recommendation_status": "有提及但未確認推薦",
@@ -1416,12 +1434,12 @@
   "existing_job_status": {
     "ChatGPT": {
       "pending": 2,
-      "stored": 48,
+      "stored": 49,
       "failed": 0,
       "no-evidence": 0
     },
     "Gemini": {
-      "pending": 0,
+      "pending": 1,
       "stored": 47,
       "failed": 0,
       "no-evidence": 3
@@ -1430,22 +1448,22 @@
       "pending": 0,
       "stored": 0,
       "failed": 0,
-      "no-evidence": 50
+      "no-evidence": 51
     }
   },
   "latest_job_status": {
     "ChatGPT": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "status": "stored",
       "reason": ""
     },
     "Gemini": {
-      "day": "2026-12-31",
-      "status": "stored",
-      "reason": ""
+      "day": "2027-01-01",
+      "status": "pending",
+      "reason": "vendor_still_processing"
     },
     "Perplexity": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "status": "no-evidence",
       "reason": "vendor_record_error"
     }
@@ -1645,7 +1663,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
