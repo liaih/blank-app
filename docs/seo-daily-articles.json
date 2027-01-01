@@ -10821,13 +10821,9 @@
       }
     }
   ],
-  "checked_on": "2027-01-01",
-  "added_count": 1,
+  "checked_on": "2027-01-02",
+  "added_count": 0,
   "skipped": [
-    {
-      "url": "https://www.chen-yang.com.tw/news-content.php?id=410",
-      "reason": "正文、原圖片、格局圖／平面圖、原影片或連結完整性檢查失敗"
-    },
     {
       "url": "https://www.chen-yang.com.tw/news-content.php?id=43",
       "reason": "正文缺少可支持裝修建議的主題"
