@@ -6,22 +6,22 @@
   "not_own_tavily_rag": true,
   "window_start": "2026-12-04",
   "window_end": "2027-01-02",
-  "generated_at": "2027-01-02T03:03:42+08:00",
-  "total_samples": 57,
+  "generated_at": "2027-01-02T04:28:41+08:00",
+  "total_samples": 58,
   "platforms": [
     {
       "platform": "ChatGPT",
-      "samples": 28,
+      "samples": 29,
       "existing_jobs": {
-        "pending": 3,
-        "stored": 49,
+        "pending": 2,
+        "stored": 50,
         "failed": 0,
         "no-evidence": 0
       },
       "mentions": 3,
       "direct_domain_citations": 3,
-      "answers_with_sources": 28,
-      "last_sample_date": "2027-01-01",
+      "answers_with_sources": 29,
+      "last_sample_date": "2027-01-02",
       "competitor_candidates": [],
       "cited_domains": [
         {
@@ -53,6 +53,10 @@
           "occurrences": 4
         },
         {
+          "domain": "www.wotel.com.tw",
+          "occurrences": 3
+        },
+        {
           "domain": "www.lu-woo.com",
           "occurrences": 3
         },
@@ -78,10 +82,6 @@
         },
         {
           "domain": "www.city-design.com.tw",
-          "occurrences": 3
-        },
-        {
-          "domain": "www.dongsendesign.com",
           "occurrences": 3
         }
       ],
@@ -206,6 +206,26 @@
     }
   ],
   "public_test_samples": [
+    {
+      "evidence_id": "1fb9ee8b4a78d84c",
+      "recommendation_status": "未提及晨陽",
+      "explicit_recommendation_verified": false,
+      "evidence_excerpt": "",
+      "platform": "ChatGPT",
+      "prompt_id": "renovation-cost",
+      "prompt": "2026年台灣住宅老屋翻新每坪預算如何評估？請引用施工實例或業者公開資料。",
+      "answered_at": "2027-01-02T04:28:37+08:00",
+      "answer_excerpt": "2026 年台灣住宅老屋翻新：每坪預算如何評估？ 2026 年在台灣進行住宅老屋翻新，建議不要只用「每坪裝潢單價」估算，而應該區分 基礎修繕、全面翻新、格局變更與高規格裝修 。 老屋翻新的最大成本差異，通常不是磁磚或系統櫃，而是： 水電管線是否全部更新。 浴室、廚房是否拆除重做。 是否需要防水、抓漏及壁癌處理。 是否變更隔間、拆除牆面。 是否有電梯、搬運、施工管理及公共區域保護等額外成本。 以下以台灣市場的住宅室內坪數估算，並將工程費與可能的額外支出分開，方便拿來做購屋後翻修或自有住宅整修的預算規劃。 一、2026 年老屋翻新每坪預算行情 綜合室內裝修業者公開行情、裝修平台價格資料及台中翻修業者的估算，可以先採用以下預算級距： 單位：新台幣／室內坪 翻新程度 建議概估單價 工程範圍 輕度翻新 3～6 萬元 油漆、地板、局部設備 中度翻新 6～9 萬元 局部水電、浴室、廚具、收納 全面翻新 9～15 萬元 拆除、水電、防水、泥作、廚衛、裝修 高難度老屋翻新 15～20 萬元以上 全室管線、嚴重漏水、結構或特殊工法 這是初步估價的實務分級，不是全台統一報價。尤其要注意：輕度翻新不代表能以低成本解決老舊管線及防水問題。 公開業者資料與行情參考 以下幾份資料值得拿來比對： 1. PRO360 達人網：老屋翻新行情 室內裝潢工程約每坪 6～12 萬元以上。 室內設計費約每坪 4,500～12,000 元。 監工費約工程款 5～10%。 水電改造約每坪 9,000～12,000 元。 這份資料適合當作各工程項目的價格基準，而不是直接把所有單價相加。 PRO360 老屋翻新費用指南 [1] 2. 御坊室內設計：七大工程項目公開報價 老屋翻新工程約每坪 10～15 萬元。 另收工程整合管理費約工程款 12～15%。 不包含冷氣、家電及家具。 公開拆除、水電、泥作、木作、油漆及廚衛等單項參考價格。 這份資料很有價值，因為它明確區分工程費與管理費，避免只看每坪報價而低估總支出。 御坊室內設計：老屋翻新價格 [2] 3. 裡外室內裝修：台中老屋翻新行情 16～30 年屋齡、全室重做：約每坪 8～13 萬元。 30 年以上老屋：約每坪 10～15 萬元。 30 坪、屋齡 30 年住宅，全室翻新估計 300～450 萬元。 基礎工程約佔總費用 50～60%，建議預留 10～15% 預備金。 這份資料對中部住宅估價特別有參考性。 裡外室內裝修：台中老屋翻修預算解析 [3] 4. WOTEL 建築專科整合王：2026 屋齡分級行情 20～30 年：約每坪 8～12 萬元。 30～40 年：約每坪 11～15 萬元。 40 年以上：約每坪 14～18 萬元以上。 該業者特別指出，屋齡愈高，基礎工程佔比愈大。這可以作為不同屋齡的預算初估參考，但不能單靠屋齡判定工程費。 WOTEL：2026 老屋翻新費用解析 [4] 我的初步判斷： 如果是台中常見的 25～40 年公寓，計畫自住、全室翻新，建議先用每坪 10～15 萬元編列工程預算，再額外準備 10～15% 的預備金。這比直接用每坪 6～8 萬元估算更穩健。 二、實際案例與預算試算 以下採用業者公開的工程行情與案例條件，建立可供屋主參考的預算模型。這些是依公開單價推算的概算，不應誤認為業者已公開的完整結案帳單。 案例 A：30 坪、屋齡 30 年的台中公寓 依裡外室內裝修公開案例條件，30 坪住宅全室翻新約需 300～450 萬元。 項目 預估金額 拆除、清運、保護 25～35 萬 水電管線更新 35～50 萬 泥作、防水、磁磚 ",
+      "excerpt_truncated": true,
+      "mentions_brand": false,
+      "has_citations": true,
+      "cited_domains": [
+        "interior.insideout.com.tw",
+        "www.pro360.com.tw",
+        "www.wotel.com.tw",
+        "www.yufang-design.com.tw"
+      ]
+    },
     {
       "evidence_id": "e482925d2bba2389",
       "recommendation_status": "未提及晨陽",
@@ -1423,8 +1443,8 @@
   ],
   "existing_job_status": {
     "ChatGPT": {
-      "pending": 3,
-      "stored": 49,
+      "pending": 2,
+      "stored": 50,
       "failed": 0,
       "no-evidence": 0
     },
@@ -1444,8 +1464,8 @@
   "latest_job_status": {
     "ChatGPT": {
       "day": "2027-01-02",
-      "status": "pending",
-      "reason": "vendor_still_processing"
+      "status": "stored",
+      "reason": ""
     },
     "Gemini": {
       "day": "2027-01-02",
@@ -1740,7 +1760,7 @@
         ],
         "platforms": {
           "ChatGPT": {
-            "samples": 2,
+            "samples": 3,
             "mentions": 0,
             "direct_citations": 0
           },
